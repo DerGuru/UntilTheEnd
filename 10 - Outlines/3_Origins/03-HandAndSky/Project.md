@@ -322,3 +322,19 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
   - Note (no action): the drill master "looked at … for a while / for a long moment / for a long time" three times — reads as his habit.
 - Not accepted.
 - Resolution 2026-12-04: author revised l.13 to "She did not know where half was. Soon after, three more lay broken around her. After that he stopped handing her spears and handed her a stick." Recheck in context: split sentence fixes the comma; "three more" now follows "handed her another spear" and is confirmed by "stopped handing her spears" — reads as spears. "Soon after" / "After that" adjacent by author intent (deliberate repetition for a casual, offhand tone; confirmed 2026-12-04). CQ-1-04-04-1 passed for SHA-256 AD9B3012852810F160E12ADCD5B3B9D0EC3B617DF74FD97757DC8E71F0D6B934; no open findings.
+
+### Author change 1-04-04 (2026-12-04) — show the wanting
+- Author: "show!" — she repeats the stance over and over, head slightly tilted, holds it, and watches what the qi does (replacing "It surprised her, and she wanted to know why." and "turned the wanting over").
+- Change: new paragraph "She came out of the stance and settled into it again. Then again, and again. Each time she held it a little longer, her head tilted slightly to one side, and watched what her qi did. … When she straightened, it rose again. Around her the others had begun to shake. The drill master walked past her twice and said nothing." The narrator line "It had been a long time since she had wanted to know anything." kept as a one-line paragraph.
+- Checkpoint `900133e`; prior version `Revisions/HandAndSky/1-04-04/2026-12-04_pre-show_C63D1536/`.
+- Recheck: third-month passage read from "There was a stance" through the first night at the scree; no repeated "went back", and-count and serial commas checked, echo of "until their legs shook" intended. CQ-1-04-04-1 conclusions unchanged; chapter remains draft.
+- New SHA-256: `1-04-04` 095BD630E297ADA184AE7113E3BEBCDF1F607DF7E24F3785F489D471D32166E4.
+
+### CQ-1-04-04-2 (2026-12-04) — chapter QA 1-04-04 after show-pass and author edits
+- Scope: full chapter read in its current version (9707C5BE709ED457D1D94DC230BCAF969A1F049E32522CFD536515D8BF199D8E; author edits after 095BD630: "By the hundredth or tenthousandth, I don't remember, …", "Thousands of years later", "Later she understood", "went on to the latrines", lord's grin), word-diff against checkpoint `900133e`.
+- Result: **passed with minor findings** (review only).
+  - M1 l.57: stray hyphen before the quote: -"Cheaper than posts,".
+  - M2 l.45: "tenthousandth" → "ten-thousandth"; the narrator's aside interrupts the sentence and needs marking. Suggestion: "By the hundredth—or the ten-thousandth, I don't remember—the stone did." (genuine interruption, rule 39) or commas "By the hundredth, or the ten-thousandth, I don't remember, the stone did."
+  - M3 l.57: he "came out past the latrines" to the scree, then "went on to the latrines" — direction slightly off. Suggestion: "went back to the latrines" (or the earlier "went to piss").
+  - M4 l.64 (taste): "a grin spreading across his face" — stock phrase; first overt emotion of the lord (so far "something in his face eased"), softens the final beat. Options: "Good," he said, and grinned. / keep plain "Good," he said.
+- Not accepted.
