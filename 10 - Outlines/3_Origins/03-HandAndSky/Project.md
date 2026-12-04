@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded only for `1-02-02` (2026-12-04); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` and `1-02-02` (2026-12-04); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Canonical brief / plan: [03-HandAndSky.md](../03-HandAndSky.md) (§Z merge decisions take precedence; §0 fixed frame; §5 chapter plan; §6 continuity)
@@ -36,7 +36,7 @@
 ## Chapter manifest
 | Order | Chapter ID | Main file | Status | QA check ID | Accepted SHA-256 | Release SHA-256 | Open items |
 |---|---|---|---|---|---|---|---|
-| 1 | 1-01-01 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-01-01.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F7, F8); prior version in Revisions; G-DEV-2 passed; prose rewrite (flow) 2026-12-04 |
+| 1 | 1-01-01 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-01-01.md` | accepted | CQ-1-01-01-1 | 1B696698ED1573344A85DF73456AEE1B987445066B0035D0CE5AE7BAB1A6E3D3 |  | accepted 2026-12-04 (author); snapshot `…/1-01-01/2026-12-04_accepted_1B696698/`; RR draft 1980492 = accepted text |
 | 2 | 1-02-02 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-02-02.md` | accepted | CQ-1-02-02-1 | A3106C2439BA28F8B2EA15DFC8B6FDBA6875E3A3905185CC2B63AD6EF1387048 |  | accepted 2026-12-04 (author); snapshot `…/1-02-02/2026-12-04_accepted_A3106C24/`; RR draft 2060199 = accepted text |
 | 3 | 1-03-03 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-03-03.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 4 | 1-04-04 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-04-04.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
@@ -278,3 +278,10 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Accepted SHA-256: A3106C2439BA28F8B2EA15DFC8B6FDBA6875E3A3905185CC2B63AD6EF1387048; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/1-02-02/2026-12-04_accepted_A3106C24/1-02-02.md` (hash verified).
 - Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md` for this book; outline §6 continuity (tooth, captain, road slabs) matches the written text, no update needed.
 - Downstream: RR draft "Hand And Sky - 02" (2060199) contains this exact text — not stale. Book gates (G-LINE, G-COPY, G-PROOF) and release approval remain open; any later edit to `1-02-02` resets it to draft-after-acceptance and needs re-acceptance.
+
+### CQ-1-01-01-1 / acceptance `1-01-01` (2026-12-04)
+- QA: full chapter reread in its current version (1B696698ED1573344A85DF73456AEE1B987445066B0035D0CE5AE7BAB1A6E3D3, unchanged since the pen fix and G-DEV-4); five reader questions with the link to `1-02-02` (captain, hand, "North", tooth setup follows) — no findings. Frame uses "pen" per canon.
+- Author decision: "HAS 01 ist auch abgenommen" (2026-12-04 15:54).
+- Checkpoint commit `98bafc5`; accepted SHA-256 1B696698ED1573344A85DF73456AEE1B987445066B0035D0CE5AE7BAB1A6E3D3; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/1-01-01/2026-12-04_accepted_1B696698/1-01-01.md` (hash verified).
+- Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline §6 continuity (captain, hand, flails, sleeve boy) matches, no update needed.
+- Downstream: RR draft "Hand And Sky - 01" (1980492) compared paragraph by paragraph with the accepted file (32/32 identical) — not stale. Book gates and release approval remain open.
