@@ -189,3 +189,40 @@ Ab Buch 2 wird retrospektiv aus enormem zeitlichem Abstand erzählt (3. Person l
 **Lagerfeuer-Pausen: max. 2-3 pro Buch** (bestätigt). Sinnvoll an Beat-Grenzen — z.B. nach dem Midpoint und am Buchende. Beispiel-Kapitelend-Beat (benannt): *„Xu Ran, du siehst müde aus. Machen wir morgen weiter."* Nie flächendeckend — der Rahmen ist Atemzug, nicht Gerüst.
 
 **Buch 1 bleibt außerhalb** des Rahmens (3. Person Mei, kein „du") — der Wechsel Mei→„ich"→Xu-Ran-Zuhörer ist selbst bedeutungstragend (vor dem Dao / nach dem Dao).
+
+---
+
+## 7. Die zehn Löschungen (Plan, 04.12.2026)
+
+> Mechanik (Kanon): `.github/instructions/Story/system.instructions.md` → „Erkenntnis-Abwehr: die Löschungen". Kurz: Verzerrungen gibt es seit dem Ursprung; gelöscht wird erst, wenn jemand die **Zuschreibung** ausspricht/aufschreibt (Verzerrung → langfristige Beobachtung → Spur führt zu ihr → Zuschreibung). Vor den Chronisten reichen Umdeuten und Nicht-Fragen (SAB, TLS, *Hand and Sky*). **Status: Entwurf** — Einzelauslöser und Chronisten sind Vorschläge, bis sie in Buch 4/5 ausgeplant sind.
+
+**UTE-Grenzen (bindend):** zehn Fälle = sieben Ruinen + drei Schriftrollen (B5 `5-1-04`–`5-2-05`, `5-4-02-22`); Spanne ≥ ~5.000 Jahre, die ersten drei Fundorte (Bibliothek, Höhlenkomplex, Sternwarte) liegen „roughly five thousand years" auseinander (`5-1-07-07`); jeder Bericht bricht **mitten im Zeichen** ab, ohne Gewalt, ohne Abschied; unter jedem Ort liegt ihre Qi-Signatur; Schriftrollen = Beobachter-Text plus eingerückte Ich-Passagen (Diktat); B6 `6-4-05-27`: „They had been writing about me … Each found me after the person before had been lost." Namen und Gesichter der Chronisten bleiben auch nach dem Blockfall verloren; erhalten sind Geduld, Präzision, „the record mattered more than the recorder". Xu Ran ist der elfte.
+
+**Jede Löschung bricht an einer anderen Facette der B6-Wahrheit ab.** Zusammen sind die zehn abgebrochenen Sätze das, was Yun in B6 zu Ende denkt.
+
+**Schwelle:** Jeder Auslöser unten ist eine **Aussage**, keine Vermutung. Die Chronisten dürfen jahrelang fragen und vermuten (das gibt den Szenen ihren Vorlauf); abgebrochen wird der Satz, der die Antwort festhält (`5-1-07-07`: „Every record stopped before an answer."). Vermutungen lösen vor UTE B4 gar nichts aus, weil die Abwehr bei voller Taubheit noch keinen Kopfschmerz braucht.
+
+| ID | ≈ vE | Buch · Beat | Fund in UTE | Chronist (Funktion + Merkmal) | Auslöser: der abgebrochene Satz | Facette | Rückstand |
+|---|---|---|---|---|---|---|---|
+| **L1** | ~5.500 | B4 · Pinch 2 | Bibliothek, Qi-geätzte Inschriften, tote Schrift (`5-1-04-04`) | der Schreiber (B4 #10), der ihr den Pinsel lehrte; nutzt das Vokabular des Kultivationsmeisters (B4 #11) | Jahrelanger Katalog von Karten-/Erinnerungs-Abweichungen; er gibt der Ursache zum ersten Mal einen Namen | Benennung | „der Himmel" |
+| **L2** | ~4.000 | B4 · Pinch 2 → PT2 | Schriftrolle „The world around me obeys" (`5-2-03-10`) | Diktat-Schreiber; Geschlecht der Subjektin bleibt im Text unbestimmbar | Yun diktiert „as if I am the law" und will das „as if" streichen | Überzeugung = Realität | „Unterwerfung" |
+| **L3** | ~3.800 | B4 · PT2 | unbenannte Ruine A | Landvermesser einer frühen Sekte | Er legt ihre Reiseroute über seinen Katalog der Narben: Die Narben folgen ihr | Ort = sie | „verfluchte Wege" |
+| **L4** | ~3.300 | B4 · PT2 → Resolution | Sternwarte auf Vulkanfels (`5-1-07-07`, letzte Frage: „where did these changes begin?") | Astronomin aus einer Sternleser-Tradition (unsichtbares Erbe der Navigatorin, *Hand and Sky*) | Datiert die erste Abweichung am Himmel auf die Nacht ihrer Ankunft | Ursprung in der Zeit | „der Himmel wandert" (Echo *Hand and Sky* `6-01-28`: „I've never found it slow") |
+| **L5** | ~3.000 | B4 · Resolution | Schriftrolle „vierzig Tage", vor der Konsolidierung, „he"; über der Wasserlinie versiegelt (`5-2-02-09`) | Gefährte mit Streichungen zwischen den Zeilen; versiegelt die Rolle, ohne zu wissen warum (Körperwissen) | Nach dem gescheiterten Kern-Auflösen: „that will is my continuance" → „and that will is mine" | Identität des Willens | „es hat seinen eigenen Willen" |
+| **L6** | ~2.600 | B5 · Hook → PT1 | halb versunkener Tempel, Wasser am Fundament wärmer (`5-1-07-07`) | Tempelhüter, misst Wassertemperatur | Das Wärmegefälle zeigt auf ihren Sitzplatz | Nähe | „heilige Quelle" |
+| **L7** | ~2.000 | B5 · PT1 (Guo-Ära) | Einsiedlerhöhle, Westvorgebirge, Inschrift **mit dem Fingernagel** (`5-1-07-07`) | **Option A (empfohlen): Yun selbst**, nach dem Verlust des letzten Chronisten; niemand sonst ritzt Stein mit dem Nagel. Option B: der Hermit Master (B5 #6) — nur nach Abgleich mit Roots/Silence | Sie schreibt „I" als Subjekt der Abweichungen | Selbstzeugnis | Rückwirkend der Kern von B5 `5-2-05-12` („Or … these are my own records") |
+| **L8** | ~1.500 | B5 · Pinch 1 | Schriftrolle über eine Frau, „I tried to die … As if it knew something I did not", Ränder voller Zustandsnotizen (`5-2-03-10`) | penible Chronistin, schreibt bis an den Rand | Ihre Vorher/Nachher-Notizen zeigen: Die Anomalien folgen Yuns **Angst**, nicht ihrem Willen. Sie schreibt das Wort für „Angst" als Ursache | Panik als Auslöser (die größte Nähe vor B6) | „es wusste etwas, das ich nicht wusste" |
+| **L9** | ~1.100 | B5 · **Pinch 2** | unbenannte Ruine B | **die Jade-Phönix** (B5 #2): überlebt den gebrochenen Kern ohne Kultivierung, will verstehen und wird Yuns Chronistin | Sie sammelt Fälle: Wer an Yun hängt, überlebt das Unüberlebbare (Anker-Regel), wer nicht an ihr hängt, stirbt. Sie schreibt: „…weil sie es nicht will" | Bindung schützt (ihr Wille hält andere fest) | „Glück", „ein Wunder unter dem Kirschbaum". **Darum weiß Yun nicht, dass ihre Bindung Wei schützt**, und versteht in UTE B3 nicht, warum es ihn nicht gerettet hat. ⚠ **Enabling (Qi-Übertragung → zu schnelles Wachstum) ist keine verbotene Zuschreibung:** Zur Zeit der Jade-Phönix hält Yun ihre Nähe für „incidental" (Stufe 1), in UTE B2 `2-4-04-34` erkennt sie es ohne Löschung. |
+| **L10** | ~500 | B5 · Resolution | Höhlenkomplex mit Meditationskammern, Inschrift ~500 J. (`5-1-06-06`); Yun war zuletzt vor ~300 J. dort | Meditationsnovize der Sekte, Zelle neben ihrer | Der Satz würde „es hält sie am Leben" durch „sie hält sich am Leben" ersetzen | Verantwortung | **das „Es"**, das *Embers* trägt („Irgendetwas lässt mich nicht sterben") |
+
+**Darstellung (Vorschlag gegen Abnutzung):** volle Szenen für L1 (die erste), L5 (vierzig Tage), L8 (die größte Nähe), L9 (Jade-Phönix) und L10 (die letzte); L2, L3, L4, L6 und L7 als Raffung der Erzählerin oder als kurze Einzelbilder (die Hand, die mitten im Zeichen stehen bleibt). Jede Löschung braucht eine neue Qualität: wer zuschreibt, was verloren geht, was als Rückstand bleibt.
+
+**POV-Regel:** Die junge Yun versteht nie, was passiert ist. Sie verliert einen Gefährten, von dem sie nicht mehr weiß, dass er einer war; der Chronist verliert, was er gerade schreiben wollte, und legt das Werkzeug ab. Nur die Erzählerin nach dem Blockfall weiß es und benennt es sparsam. Ihre eigene Handschrift (Form, B4 #10) behält sie, den Schreiber nicht.
+
+**Nie gelöscht:** Zhìwēng und Guo (Gleiche, benennen Muster, nie die Ursache).
+
+**Offen:**
+- L5 „he": Lebte Yun damals als Mann in einer Sekte, oder hat der Chronist sie verschleiert?
+- L7: Option A oder B.
+- Wie und warum „each found me after the person before had been lost": Erben die Chronisten etwas voneinander (Notizen, eine Ahnung), oder finden sie sie unabhängig?
+- B4-Outline PT2 („Vereinheitlichung der Ränge") liegt laut B4 #9 bei 800–1.000 vE, also in B5; vor der Ausplanung von B4 klären.

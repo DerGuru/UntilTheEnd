@@ -3,10 +3,10 @@
 ## Working state
 - Working title: *Hand and Sky* (Origins, Book 3; not yet published)
 - Phase: first draft complete (`1-01-01` … `7-04-38`, per outline §6, 07.11.2026); adopted into the project workflow 04.12.2026
-- Plan revision: 0
+- Plan revision: 1 (2026-12-04: outline §Z.7, additions A1–A3, B1–B5)
 - Style revision: 0
 - Last updated: 2026-12-04
-- Next action: line edit (G-LINE) over the whole book, using the G-DEV-2 versions as input; then G-COPY.
+- Next action: finish G-LINE (voice, dialogue, clarity) on the FL-2 versions; optionally reconfirm G-DEV on FL-2 (read-only reread); then G-COPY.
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
@@ -14,7 +14,7 @@
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Canonical brief / plan: [03-HandAndSky.md](../03-HandAndSky.md) (§Z merge decisions take precedence; §0 fixed frame; §5 chapter plan; §6 continuity)
-- Decisions: [03-HandAndSky.md §Z.1, §Z.6, §0](../03-HandAndSky.md) and [§4 open questions](../03-HandAndSky.md); no separate `Decisions.md` yet
+- Decisions: [03-HandAndSky.md §Z.1, §Z.6, §Z.7, §0](../03-HandAndSky.md) and [§4 open questions](../03-HandAndSky.md); no separate `Decisions.md` yet
 - Questions: [03-HandAndSky.md §4](../03-HandAndSky.md); no project `Questions.md` yet
 - Background material: [OriginsBook_03a_Lie.md](<../../../40 - WorkingStuff/OriginsBook_03a_Lie.md>), [OriginsBook_03b_AufstiegUndFall.md](<../../../40 - WorkingStuff/OriginsBook_03b_AufstiegUndFall.md>), [Origins_Zeitachse.md](<../../../40 - WorkingStuff/Origins_Zeitachse.md>)
 - Series canon: `.github/instructions/Story/origins.instructions.md`, `.github/instructions/Characters/zhiweng.instructions.md`
@@ -36,44 +36,44 @@
 ## Chapter manifest
 | Order | Chapter ID | Main file | Status | QA check ID | Accepted SHA-256 | Release SHA-256 | Open items |
 |---|---|---|---|---|---|---|---|
-| 1 | 1-01-01 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-01-01.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F7, F8); prior version in Revisions; G-DEV-2 passed |
-| 2 | 1-02-02 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-02-02.md` | draft |  |  |  | — |
-| 3 | 1-03-03 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-03-03.md` | draft |  |  |  | — |
-| 4 | 1-04-04 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-04-04.md` | draft |  |  |  | — |
-| 5 | 2-01-05 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-01-05.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed |
-| 6 | 2-02-06 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-02-06.md` | draft |  |  |  | — |
-| 7 | 2-03-07 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-03-07.md` | draft |  |  |  | — |
-| 8 | 3-01-08 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-01-08.md` | draft |  |  |  | — |
-| 9 | 3-02-09 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-02-09.md` | draft |  |  |  | — |
-| 10 | 3-03-10 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-03-10.md` | draft |  |  |  | — |
-| 11 | 3-04-11 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-04-11.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed |
-| 12 | 3-05-12 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-05-12.md` | draft |  |  |  | — |
-| 13 | 3-06-13 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-06-13.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F8); prior version in Revisions; G-DEV-2 passed |
-| 14 | 4-01-14 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-01-14.md` | draft |  |  |  | — |
-| 15 | 4-02-15 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-02-15.md` | draft |  |  |  | — |
-| 16 | 4-03-16 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-03-16.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed |
-| 17 | 4-04-17 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-04-17.md` | draft |  |  |  | — |
-| 18 | 4-05-18 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-05-18.md` | draft |  |  |  | — |
-| 19 | 5-01-19 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-01-19.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed |
-| 20 | 5-02-20 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-02-20.md` | draft |  |  |  | — |
-| 21 | 5-03-21 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-03-21.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F8); prior version in Revisions; G-DEV-2 passed |
-| 22 | 5-04-22 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-04-22.md` | draft |  |  |  | — |
-| 23 | 5-05-23 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-05-23.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F2); prior version in Revisions; G-DEV-2 passed |
-| 24 | 5-06-24 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-06-24.md` | draft |  |  |  | — |
-| 25 | 5-07-25 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-07-25.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F6); prior version in Revisions; G-DEV-2 passed |
-| 26 | 5-08-26 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-08-26.md` | draft |  |  |  | — |
-| 27 | 5-09-27 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-09-27.md` | draft |  |  |  | — |
-| 28 | 6-01-28 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-01-28.md` | draft |  |  |  | — |
-| 29 | 6-02-29 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-02-29.md` | draft |  |  |  | — |
-| 30 | 6-03-30 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-03-30.md` | draft |  |  |  | — |
-| 31 | 6-04-31 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-04-31.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F5); prior version in Revisions; G-DEV-2 passed |
-| 32 | 6-05-32 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-05-32.md` | draft |  |  |  | — |
-| 33 | 6-06-33 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-06-33.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F3); prior version in Revisions; G-DEV-2 passed |
-| 34 | 6-07-34 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-07-34.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F1, F8); prior version in Revisions; G-DEV-2 passed |
-| 35 | 7-01-35 | `20 - Chapters/03 - Origins/03 - Hand and Sky/7-01-35.md` | draft |  |  |  | — |
-| 36 | 7-02-36 | `20 - Chapters/03 - Origins/03 - Hand and Sky/7-02-36.md` | draft |  |  |  | — |
-| 37 | 7-03-37 | `20 - Chapters/03 - Origins/03 - Hand and Sky/7-03-37.md` | draft |  |  |  | — |
-| 38 | 7-04-38 | `20 - Chapters/03 - Origins/03 - Hand and Sky/7-04-38.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F8); prior version in Revisions; G-DEV-2 passed |
+| 1 | 1-01-01 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-01-01.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F7, F8); prior version in Revisions; G-DEV-2 passed; prose rewrite (flow) 2026-12-04 |
+| 2 | 1-02-02 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-02-02.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
+| 3 | 1-03-03 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-03-03.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 4 | 1-04-04 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-04-04.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 5 | 2-01-05 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-01-05.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
+| 6 | 2-02-06 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-02-06.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 7 | 2-03-07 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-03-07.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
+| 8 | 3-01-08 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-01-08.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 9 | 3-02-09 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-02-09.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
+| 10 | 3-03-10 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-03-10.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 11 | 3-04-11 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-04-11.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; plan rev 1 (§Z.7 B1); G-DEV-3 passed; scene-guide fix SG-1.2 2026-12-04; flow pass FL-2 2026-12-04 |
+| 12 | 3-05-12 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-05-12.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
+| 13 | 3-06-13 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-06-13.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F8); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
+| 14 | 4-01-14 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-01-14.md` | draft |  |  |  | scene-guide fix SG-1.5 2026-12-04; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 15 | 4-02-15 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-02-15.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 16 | 4-03-16 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-03-16.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 17 | 4-04-17 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-04-17.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 18 | 4-05-18 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-05-18.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 19 | 5-01-19 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-01-19.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
+| 20 | 5-02-20 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-02-20.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 21 | 5-03-21 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-03-21.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F8); prior version in Revisions; plan rev 1 (§Z.7 B2); G-DEV-3 passed; flow pass FL-2 2026-12-04 |
+| 22 | 5-04-22 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-04-22.md` | draft |  |  |  | scene-guide fix SG-1.3 2026-12-04; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 23 | 5-05-23 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-05-23.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F2); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 24 | 5-06-24 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-06-24.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 25 | 5-07-25 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-07-25.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F6); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 26 | 5-08-26 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-08-26.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
+| 27 | 5-09-27 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-09-27.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 28 | 6-01-28 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-01-28.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
+| 29 | 6-02-29 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-02-29.md` | draft |  |  |  | plan rev 1 (§Z.7 B5); G-DEV-3 passed; flow pass FL-2 2026-12-04 |
+| 30 | 6-03-30 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-03-30.md` | draft |  |  |  | plan rev 1 (§Z.7 A2); G-DEV-3 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 31 | 6-04-31 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-04-31.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F5); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
+| 32 | 6-05-32 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-05-32.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 33 | 6-06-33 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-06-33.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F3); prior version in Revisions; plan rev 1 (§Z.7 A1); G-DEV-3 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 34 | 6-07-34 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-07-34.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F1, F8); prior version in Revisions; plan rev 1 (§Z.7 A1); G-DEV-3 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 35 | 7-01-35 | `20 - Chapters/03 - Origins/03 - Hand and Sky/7-01-35.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 36 | 7-02-36 | `20 - Chapters/03 - Origins/03 - Hand and Sky/7-02-36.md` | draft |  |  |  | plan rev 1 (§Z.7 A3, B3, B4); G-DEV-3 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 37 | 7-03-37 | `20 - Chapters/03 - Origins/03 - Hand and Sky/7-03-37.md` | draft |  |  |  | scene-guide fix SG-1.1 2026-12-04; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 38 | 7-04-38 | `20 - Chapters/03 - Origins/03 - Hand and Sky/7-04-38.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F8); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
 
 ## Revision candidates
 | Chapter ID | Candidate file | Based on main SHA-256 | Candidate SHA-256 | Check ID | Decision / snapshot |
@@ -83,8 +83,8 @@
 | Check ID | Type | Planned scope | Actual scope | Result | Date / reviewer | Open findings |
 |---|---|---|---|---|---|---|
 | G-SEC | Section reviews (P1–P7) | Parts 1–7 per outline §Z.2 | — | open | — | not yet run |
-| G-DEV | Book development (G-DEV-1 → G-DEV-2) | Full ordered manuscript `1-01-01` … `7-04-38` | G-DEV-1: all 38 chapters read in full, in manifest order, plus plan comparison. G-DEV-2: 13 revised chapters rechecked (`5-05-23`, `6-07-34` reread in full; other 11 at every changed passage with surrounding paragraphs, word-diff against snapshots confirms no other changes); 25 unchanged chapters hash-identical to G-DEV-1 | passed (G-DEV-2) | 2026-12-04 / Copilot (`manuscript-qa`, developmental/reader mode) | none substantial; see G-DEV-2 below |
-| G-LINE | Line edit | Whole book | — | open | — | ready (G-DEV passed); include G-DEV-2 notes |
+| G-DEV | Book development (G-DEV-1 → G-DEV-2) | Full ordered manuscript `1-01-01` … `7-04-38` | G-DEV-1: all 38 chapters read in full, in manifest order, plus plan comparison. G-DEV-2: 13 revised chapters rechecked (`5-05-23`, `6-07-34` reread in full; other 11 at every changed passage with surrounding paragraphs, word-diff against snapshots confirms no other changes); 25 unchanged chapters hash-identical to G-DEV-1 | passed (G-DEV-3, plan rev 1); inputs changed by flow pass FL-2 (sentence level only, fidelity checked, see FL-2), formally stale until reconfirmed | 2026-12-04 / Copilot (`manuscript-qa`, developmental/reader mode) | none substantial; see G-DEV-2 and G-DEV-3 below |
+| G-LINE | Line edit | Whole book | flow pass FL-2 done (37 chapters, `1-01` rewritten earlier); voice/dialogue/clarity pass not yet run | open (in progress) | 2026-12-04 / Copilot + 8 Line Editor agents | remaining: full line pass incl. SG-1.4, G-DEV-2/-3 notes |
 | G-COPY | Copy edit | Whole book | — | open | — | blocked by G-LINE |
 | G-PROOF | Text proof | Whole book | — | open | — | blocked by G-COPY |
 
@@ -93,6 +93,10 @@
 |---|---|---|
 | Adoption into project workflow without version evidence | all 38 chapters | hashes recorded in G-DEV-1 (2026-12-04); chapter-level QA still not recorded |
 | G-DEV-1 findings F1–F8 | 13 chapters (see manifest) | done 2026-12-04: revised, prior versions in `40 - WorkingStuff/Revisions/HandAndSky/<id>/2026-12-04_pre-G-DEV-1_<hash8>/`; G-DEV-2 passed |
+| Plan revision 1 (§Z.7 A1–A3, B1–B5) | `3-04-11`, `5-03-21`, `6-02-29`, `6-03-30`, `6-06-33`, `6-07-34`, `7-02-36` | done 2026-12-04: revised, prior versions in `…/2026-12-04_pre-plan-rev1_<hash8>/`; G-DEV-3 passed |
+| Canon change 2026-12-04: „Erkenntnis-Abwehr: die Löschungen" (`system.instructions.md` → 3C4AD4BF… incl. threshold refinement „Gewissheit, nicht Vermutung", `origins.instructions.md` → 6BA72D30…) | whole book (knowledge of the stillness) | checked 2026-12-04: no impact. *Hand and Sky* lies before the first erasure (≥ ~5.000 vE); the young Yun never attributes a distortion to herself (levels 1–2: `5-07`, `6-06`, `6-07`, `7-02`); the only narrator attribution (`6-07`, A1) is marked post-Blockfall. G-DEV-3 remains valid. |
+| Terminology 2026-12-04: "the warm" → "qi" (author decision; canon `origins.instructions.md` register, `system.instructions.md` Qi-Texturen, outline §0 Begriffe) | 23 chapters (see manifest) | done: 64 replacements, one deliberate exception (`4-03-16` "The warm had been new then.", memory of childhood); adjective uses unchanged. TLS deliberately unchanged (author: remnants = slip into old thinking). Prior versions in `…/<id>/2026-12-04_pre-qi_<hash8>/`. Recheck: global scan (only adjectives + the exception remain; qi 63×), changed passages read in context (`1-03`, `1-04`, `4-03`, `5-06`, `6-03`, `6-05`); no meaning change, G-DEV-3/SG-1 conclusions unaffected. New hashes: `1-03-03` 16B08A4337BCF964303949A5DD1460C50C7CB89566550CBBA35CDECF75462396, `1-04-04` 5D66F24157820219F86C0B4B38FECA6A9D562B8622CE131C3CD886D851F0772C, `2-02-06` 28BF58B9B0207EC60026F925F2D9E9BFB468622E7C31AEAA96685E7EC46BD798, `3-01-08` 721A57347A39497EA19A42838E5494FC47A63B0810A896010E8BDD51DC64D57F, `3-03-10` 8A8CDD01B8BF041AA94F032D25944A49DEFF2C487A9F1F11070CAE6552B65470, `4-01-14` AC30C35A23DECDC576414920BC86054B847FFF9BDDAAE48D55A6B50AC31C1A23, `4-02-15` BADBAA2F578B3616D03ED663324AE5657FD6373B9438A47BA333B246E3A986EF, `4-03-16` 704ECC3F324A6195252BD00D28AB73847F6B3E5AA6A7C2A011DB1237E2C79FA4, `4-04-17` 04DAABD4DED0B6F567666897D84FFCC034304FA62DBF1E229B6980AADB7852D9, `4-05-18` 7FA8721054C6933517817FA48C4F6B134E601CB26B0E9B8CD7ADB9D3E28D9AAE, `5-02-20` E4A253D797D4746C5E125235C8788B17D9DF7B33BB4A1E808A88918B557096A2, `5-04-22` 7B607B2DB6FD8988051A76B426176A0B6F7BFA1C2D68F0CB10FA132193CC7299, `5-05-23` B5568AB66A647204E27EBFC4A119EAC52B3A47D016215E77FF8C079BC195D037, `5-06-24` E65997E1A9512C2501099FB1D92A5EDEB8EB194C593C687AAE11ED160214D6A2, `5-07-25` DD35F97AB26AB6FFE1EE92D94140518A6060A4EAAC7419E8425D5509361C9522, `5-09-27` C7392404B5AEF818653911A9C83989EE047C7345EBC18D07EE94DB2DEC57717A, `6-03-30` 04EEF83F25DE49FDCCB54B440FFE0AA5D816E3B75EB3AD6B9200A44B6FF904C9, `6-05-32` 0D1402671AC15E1A9C9EDBA5F63D7F8E12D55FCB17BA31587508B189E7F4136E, `6-06-33` 9999A845AA77978D4BC4B9223AAA9399D1F96161BB659BC1EF13E302E1457C01, `6-07-34` CC5FED3775598F2EBE8364DDB8CC689B67A99E9783E9AC9AA117F16E557223F5, `7-01-35` C34AC156826F9686A69E7E468DEA2B4B847CB40A52A54BF09FA1939C6A8BD93C, `7-02-36` BB5EB30A99DFB73E9A34C50487F1CCCEF50618CB257C9388732626A0A06BB2BA, `7-03-37` B5CABAC5E5ECD0C1031BEA99203DE817F6C4D81B038B37E99CF3582E8EEACCE0. Plan/canon: `03-HandAndSky.md` F97DF7B167509C70741B70B5600C3737ABD54027CCFBBE91C6E863AF421990D7, `origins.instructions.md` 128652E8FAAFAD2FEE0C46BC6AB90DEB3AF920C5F9B542B122192D3FA1FA12F4, `system.instructions.md` 58D6655A987F98FB86660EF11BD8438900F5C4B0F09A813B5DAF0DB7B57926A8. |
+| Prose rewrite 1-01-01 2026-12-04 (author: "liest sich ziemlich abgehackt") | 1-01-01 | done: sentence flow only (merged clipped declaratives, fixed the widow "approaching" Mei although already beside her); all events, lines, details, and continuity anchors kept (twelve riders, gray mare, notched ear, eels, goat wall, gold chaff, hand, name, "North", sleeve boy, flails restart); author edits 6211D338 ("as loud as before", "multiple times") carried over in sense. Recheck: full chapter reread, and-chains/serial commas checked, link to 1-02-02 intact. Prior version …/1-01-01/2026-12-04_pre-rewrite_6211D338/. New SHA-256 09B96455C7EB3862315EB6D23B77A1279631A976B42547834815DC83A084305A. |
 
 ### G-DEV-1 (2026-12-04) — findings
 - **F1 (substantial, `6-07-34`):** For seven days Jìng knows the student's ascent is coming and that the summit is "not far enough", but the text never addresses the obvious options (tell him the range, send him to the empty sand, clear the village). The PT2 tragedy rests on an unexplained silence. Smallest fix: one exchange (on the summit or during the seven days) that closes the option legibly, e.g. it can no longer wait / the village refuses.
@@ -198,6 +202,53 @@ Planning/canon/rules used: `03-HandAndSky.md` 86B4DB0936EE2DCBF84057BB8B9014781D
 
 Planning/canon/rules used: unchanged from G-DEV-1 (same hashes).
 
+### G-DEV-3 (2026-12-04) — recheck after plan revision 1 (supersedes G-DEV-2, which is stale for the 7 chapters below)
+- **Changes:** outline §Z.7 A1–A3, B1–B5 (author-approved: all eight, A1 with a narrator line). Prior versions in `40 - WorkingStuff/Revisions/HandAndSky/<id>/2026-12-04_pre-plan-rev1_<hash8>/`.
+- **Scope:** `7-02-36` reread in full; the other 6 changed chapters checked at every changed passage with surrounding paragraphs (word-diff against snapshots: only intended changes); cross-book links checked: `5-07` ("a bill") → `6-07` ("That wasn't luck either"), `6-05`/`6-01` (Nail four fingers, "I've never found it slow") → `7-02` (four and a half) → `7-04` (she does not measure), `6-07` goat-field warning → `7-02` ("She had told someone once"), `4-01` sky → `7-02`, `1-01` gray mare → `3-04`, route `6-02` ↔ `6-03`/`6-04`/`7-02`. 31 unchanged chapters hash-identical to G-DEV-2.
+- **Result:** passed. No new contradictions or knowledge jumps. Removed during recheck: duplication of the hot springs (`6-02` vs. `6-03`), triple "where it always was" (`7-02`), double "Nobody" (`3-04`).
+- **Notes for G-LINE (not blocking):** `6-07` now has two retrospective asides ("Long afterward, when I could finally look at such things, I counted back …", "The stopping was what broke me"); check against the §1.3 guardrail (max. one self-accusation punchline per chapter). `6-03` frame beat presumes series knowledge (Xu Ran's core), readable as a quiet hook for new readers.
+
+| Chapter (changed in G-DEV-3) | SHA-256 |
+|---|---|
+| 3-04-11 | B8BD69EFAFEE37B32D7A3AF0F09F88C43C7BE5E1DACC903FBAA9A4167FDEE9ED |
+| 5-03-21 | 35D819B85A129A4DB4AF45BFA70E7573CB8C6AFE468E065763DC1B3A89847E63 |
+| 6-02-29 | 9F7CD80C7E8B9CC7269024D1C50A2E3395078F46E730E4CA181DCFBC2203480C |
+| 6-03-30 | 45883E796584354D333BBA719EFB14C7F9E3397CAF3994A789BFCB64273771C2 |
+| 6-06-33 | BD66685CC5DD5E94701ECACABC4F0BA769CC4A6D434816647F188514AD38F55E |
+| 6-07-34 | 3D4C1FB083B7B60241BE9773E13E43B3E6732B13A2E778A2EE5E184BA9D6126C (A1 knowledge-boundary fix, see below; previous 8E8CAEAD…) |
+| 7-02-36 | 06DE934FE0F85F04A0CABA3FF669F10F281E3E01D30967D74A753EA1E876CC96 |
+
+All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.md` 992B902BAC384B8C7B945915C199281DF73072ED437FFDD66636B070E5D11495 (plan revision 1, incl. A1 knowledge boundary); canon/rules unchanged.
+- **Post-check fix (2026-12-04, `6-07-34`):** "Later I counted back" could be read as Jìng attributing a distortion to herself within B3, which would contradict the series rule that she does not know she causes the distortions (first erasures only with the chroniclers, B4). Changed to "Long afterward, when I could finally look at such things, I counted back …" (narrator, post-Blockfall). Rechecked: the paragraph and its neighbours; all other in-book knowledge statements about the stillness (`5-07` "I know that now", `6-06`, `6-07` crater, `7-02` Nail) stay on the young Yun's side of the boundary. Prior version in `…/6-07-34/2026-12-04_pre-A1-fix_8E8CAEAD/`.
+
 ## Outputs
 | File | Source chapter IDs and hashes / check IDs | Output SHA-256 | Publication-proof result |
 |---|---|---|---|
+
+### SG-1 (2026-12-04) — scene-drafting-guide check (read-only, input = G-DEV-3 versions)
+- Scope: all 38 chapters against `.github/skills/scene-sequel/scene-drafting-guide.md` (first impression, spatial setup, presence, action→reaction, visible change, exit). Result: largely compliant; no blocking findings.
+- SG-1.1 (medium, `7-01`→`7-03`): the "she could have" reflection closes three chapters in a row; `7-03` l.39 replays the catalogue from `7-01` l.21 (grove / hut / man looking at her face) = recap coda (guide §7, rule 42). Fix: cut the list in `7-03`, keep "She could have stopped it … It was always easier."
+- SG-1.2 (minor, `3-04` l.45): "The steward pressed a mark" can be read as the steward from `3-03` (another man); identity with the clay boy only confirmed in `3-05`. Fix: "The man with the clay pressed a mark" or name him steward in the preceding sentence.
+- SG-1.3 (minor, `5-04` l.55): the girl at the cart wheel enters only after the event; add half a clause when the cart is introduced (l.19).
+- SG-1.4 (minor): explanatory tack-on after the turn in `4-04` l.35 (canon echo of UTE-7, author choice) and `5-09` l.47–49.
+- SG-1.5 (line edit): "I won't give you all of them" opens both `3-04` and `4-01`.
+- **Applied 2026-12-04 (author: "1-3 und 5"):** SG-1.1 `7-03` list cut to "A hand on his chest in the cave, fourteen li out, and whatever the warm took on its way sideways."; SG-1.2 `3-04` "The man with the board pressed a mark"; SG-1.3 `5-04` girl seeded at l.19, l.55 "The small girl was still holding on to the wheel"; SG-1.5 `4-01` "The hands changed. I can give you two more." SG-1.4 left as is (author). Prior versions in `…/<id>/2026-12-04_pre-SG-1_<hash8>/`. Recheck: each changed passage with surrounding paragraphs; no new contradictions; `7-03` keeps the causal link for "She would have been part of it, then."; G-DEV-3 conclusions unaffected. New hashes: `3-04-11` A61111572E9A0FC430E0EE1B9C52E52FEB3B457D1AA0CD0644A16733F7162FEB, `4-01-14` 299DA4E257C225B9BAFA242EFA65B986331C78AA1931C09048EE7DA97FAB3201, `5-04-22` 82C36753DFDE696E905C4D3891B91B7D240F6D037172FFFA3973D95C9434D952, `7-03-37` C538B12D19BB2A45BDD546B2ECDE1F73A79DACDFF79D184E51AA0D37682C61E4.
+
+### FL-1 (2026-12-04) — flow measurement (read-only, input for G-LINE)
+- Rule change: Core/prose-craft anti-clip rule (§4), checklist item (§12), metrics "Short-sentence runs" / "Same-opening runs" (§13); SHA-256 EDCD24CEB93D14C34DD94DC3672886AA10542D96928216384E3824BF8653D375. Developmental gates unaffected; applies from G-LINE on.
+- Scope: all 38 current main files (hashes as recorded above). Metric script (session scratch, not in repo): narration vs dialogue split by quotes, short = ≤ 7 words, runs ≥ 4 short narrative sentences, ≥ 3 same-opening sentences per paragraph.
+- Result: **book-wide pattern, not single chapters.** Narration Ø 9.0–12.6 words (corridor 12–18), short narrative sentences 31–57 %. Best value: 1-01-01 after the rewrite (Ø 12.6, 34 %, no runs) = calibration point for G-LINE.
+- Most clipped (score order): 6-07, 6-04, 6-06, 6-03, 4-05, 7-03, 7-01, 4-03, 1-03, 5-08, 7-02, 6-01. Same-opening runs ("She … She … She …") concentrated in Part 6 (6-06: 9, 6-07: 9).
+- Classification of sample runs: deliberate and allowed (stillness/grief/punch): 5-07 l.9 (ice), 7-01 l.31, 7-03 l.21, 5-08 l.37 (comic beat). Line-edit candidates (quiet passages): 6-07 l.101 (village after the crater), 6-06 l.5 (stop montage), Part 6 same-opening runs generally.
+- Limitation: dialogue tags ("he said.") count as short narration, so dialogue-heavy chapters (6-04, 4-05) are overrated; one-line-paragraph share includes dialogue lines.
+
+### FL-2 (2026-12-04) — flow rewrite of `1-02` … `7-04` (author: "dann müssen die Folgekapitel auch neu geschrieben werden")
+- Method: 8 parallel Line Editor agents (parts 1–2, 3, 4, 5a, 5b, 6a, 6b, 7), shared brief = anti-clip rule (`Core/prose-craft` §4) with `1-01-01` (rewrite) as calibration model; hard constraints: events/details/dialogue verbatim, frame tense, qi terminology, no dividers, rules 33–51. Prior versions: `…/<id>/2026-12-04_pre-flow_<hash8>/` (37 snapshots, hash-verified).
+- Metrics after (FL-1 script): narration Ø 11.1–14.9 (book 12.6; before 9.0–12.0), short narrative sentences 21–40 % (book 30.7 %; before 31–57 %). Remaining runs ≥ 4 only in exempt passages (`2-02` l.31 tooth death, `3-06` l.25, `4-02` l.21 fight, `5-07` l.9 ice, `7-01` l.31, `7-03` l.21). Chapters above 35 % (`4-04`, `5-07`, `6-04`, `6-07`, `7-04`) are explained by speech tags, stillness, and frame passages.
+- Fidelity check (script vs snapshots): all dialogue verbatim (only `5-01` one terminal comma → period after a dropped tag); word-count drift ≤ 1.3 %; numbers and named entities preserved; no new em dashes, dividers, or "the warm"; "and" > 1 only via pairings after one fix.
+- Reviewer corrections applied: reverted deliberate punches (`7-02` "She knew the slow ones.", `7-01` memory fragments, `6-04` "It was easier than not.", `5-08` "She remembered a ring of gray grass"), fixed `6-05` child as "it", `3-01` and-chain, `2-03` ambiguous "low and quick".
+- Reread in full: `1-02-02`, `6-07-34` (no drift). Agent-flagged minor meaning nuances listed in their reports (e.g. `4-01` "but", `4-05` simultaneity, `5-02` stated causes) left for the author / G-LINE.
+- Open for G-LINE: `6-02` "six times" vs `6-03` "fifth crossing" (consistent: fifth of six, confirm); `7-03` "I won't describe those" (rule 33 borderline, narrator speech).
+- Unexpected change: `1-01-01` was modified at 14:37 (not part of FL-2): "while your brush waited" → "while your pen waited" (09B96455… → 9DB00471…). Author edit or agent slip not clear; not reverted. RR draft "Hand And Sky – 01" still says "brush". Needs author decision (book uses "brush" for Xu Ran throughout).
+- **Resolved 2026-12-04 (author: "Xu Ran schreibt mit Pen. So ist es auch in UTE verankert."):** the `1-01` "pen" edit was the author's. Xu Ran's "brush" → "pen" in all frame passages (`1-01`, `2-02`, `3-06`, `5-03`, `6-03`, `6-07`, `7-01`, `7-04`; ink stone kept, "tip" → "nib" in `3-06`); copyists' brushes in `7-02` unchanged. Canon note added to `origins.instructions.md` (Rahmen). RR draft "Hand And Sky – 01" updated (0× brush, saved as draft). Prior versions `…/<id>/2026-12-04_pre-pen_<hash8>/`. New SHA-256: `1-01-01` 1B696698ED1573344A85DF73456AEE1B987445066B0035D0CE5AE7BAB1A6E3D3, `2-02-06` 353A52228D8093699987BF17883159953152AB1A5E6F7EBD6A3F544733379058, `3-06-13` 6FAB953F449DBAB7DDD931AF5B593E1350B681F964E7BCF28980A16BC3C55564, `5-03-21` 9EB7F353B6E0A11FBCDFBA4F8FFCCE91FDF8F1A0DFAFE48A08C5CC4FEF58479A, `6-03-30` A56D8C6C4C04393A87F8547A0A3BFF5EE038B8EE28B2F11EBF4A98666DB3683B, `6-07-34` 6B79DED4B19503D4A8AF0A001914CDB8B773E2E78854AE94E0FC648837A82441, `7-01-35` E90A3B93068874719270E5E643A29DBF8AA7C45E6D2CB114094FB0581FD36A3C, `7-04-38` 7A3ED1EA017F451C47E2DC4DD8CCF11D43EC59F1A0D779E395DF9F6417FF8CA9.
+- Current SHA-256: `1-01-01` 9DB004718E798EE5EAAC89B9DD7D361CC7AEF0CD6A3D9DA2F05B172BE29845A5, `1-02-02` 4B82DB4D9698EF193C2A39AA2F9F8D964CD50857338D4F4510EEB2B2E98DFD4B, `1-03-03` 32FC2DDE1BED2A9FBE9D4E4D1B9DAFDF59959F1CF6E5734ADDD9C8E8E88BB872, `1-04-04` 2883433AED23B16CC18863899AA834C16411B2EDF8F13B278FB1AEBC01343C61, `2-01-05` 32F89A454EF753EEF9BF102236ED9C951DAE12C7F8264A263677460D2778C31F, `2-02-06` EB0E923253996D991FB7D2B1BFAD795F2C56DE5DEE0067CDDB4D4F870334FE26, `2-03-07` C9FE4FE2FD9313C9D5C64C1F176C8ACE1A7890A15AF942820F98DB5EBACD64C7, `3-01-08` E9A033C8599D2612EE2039327B9B494B89D965F515FAC0CABEB74A2B0C75235E, `3-02-09` B9EDEB7D55E5E3265E40BF4B3DA54B732D67AD9B053794B1B1FA83B3A6270B80, `3-03-10` A1B82FEBCDDBE0FD5FA279C6A798D2A54D9DA9B4E6AC0D637A968261D9036E33, `3-04-11` 694266B7B7DE4DE05107C0E2617F2C58DF5161BB108FB65A77E217DEB4693CA3, `3-05-12` 1E5787705A7B819EB3E801728F21BE328E4487359948D19AEB965B45F25ADF22, `3-06-13` C985C5E34807413477CE0A368250128D00033F78C14D3A68B534D21CA5DBD91F, `4-01-14` CC113995E5B5914DE649034761E2F4C7F2FCE25857D4F46796B166159F9CEED1, `4-02-15` B81BBBEAB1E7385835FBDEFAD65EC1A2157FA2227AEE6742E4303BE5A4DFA518, `4-03-16` 62B87639F4E67C2181168DCE8744A56C191963537D491478DE439C28F893A82D, `4-04-17` AE65885BF86500D043A0E23A5BDF90BEFA69E8179F2C7B80B5803F4B8BDD3648, `4-05-18` 53D8732A5148A5E020FB937F3BCA45289FB67525329B066BFB1F99E62E3BFD98, `5-01-19` B3C808DBCEFA623471CCA52C74C152352F80734A3557EC5931AF13500DEA62DF, `5-02-20` 3BC0E16244583ACEA140DDBE47CBEF62A9F5E6D37092F7216723BA4859C0BD8E, `5-03-21` 79E214C3F5F039AFED8412706BC8F7F039560FD92BAAAEADB8DF467AEF46DEC7, `5-04-22` 040FFA1D9E68617C47CA70E473FCD4D4BB3A56D8E7CE141DB18E599DACACAADC, `5-05-23` 3937946EBAA23CE6712AFA6A59E0B525282A19244E61895CAD042FB9F23E31A5, `5-06-24` 8FF1EFDC9713D85821535EB46EDA6608FAB9DCFC289476343985C7C1B87CD162, `5-07-25` 2B23D5493349C9AC369C51F896A4B9D884B821CCB3EBD077417C14B199074912, `5-08-26` 636EE9B9BD8A65EC0569AFF320943BB77C4ADFD07FFEB09EE23A1472612609FD, `5-09-27` 472BF58AD2EBAE1AF56C1004F1841BA44B17B00E3AF16CE372266B5A23EADE14, `6-01-28` 8C6C174DB80BE2613BF068C3CE847D781D8969A1791583E029AF5330C279B0F5, `6-02-29` CCC50E8019D50F06DA27E86671F4DB07588C441BA92ECBCB7DD449E1A3774D91, `6-03-30` DA5773726EC645AFE538120E391DB4A640362F4DA7D548663F766143699A3E58, `6-04-31` 33B170B52C48D068702EDBC7BC452F1B94DCB1632F3C7FE9C903C59C8EC62672, `6-05-32` E8A695554D4B721B0B63E87C466A439CEE73568EEAAED13269F42CD9AEC04B9B, `6-06-33` 7DDD85F95CEF39BA622B80FA5A3E0471951337400B840CDF3AABE9A1DB315C6E, `6-07-34` 046781B08A9477D459111A66241F350FD7D3E75353A066F4B3074CC1BA8838EA, `7-01-35` 14019CC4C38D51B58B5F3E0DCF3A079F6D230048FAD851B2B46B4593575E5708, `7-02-36` 9C68CFE5BE7C4D755ADEE481902DB3947B0CFBAC85E9D771F3070983403ED448, `7-03-37` CDE22804676A469C9C0C7B9D5CD774ED9D5F8FF4F04CADBE11E70BAE5DD54AE1, `7-04-38` 52B251E8255A2BB52949740D0246C18C7236F364774410113817033577141A79.

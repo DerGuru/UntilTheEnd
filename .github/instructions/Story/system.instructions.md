@@ -25,7 +25,7 @@ Yun kennt alle Stufen, interessiert sich aber nicht dafür. Erst ab Immortal+ wi
 **Schlaf & Grundbedürfnisse (Weltregel, festgehalten 03.11.2026):** Sterbliche und Anfänger (Qi Gathering) schlafen normal. Ab Foundation/Core Formation ersetzt tiefe Meditation den Schlaf, Schlafen wird optional. Ein **gebrochener Core** bringt die sterblichen Bedürfnisse zurück (Xu Ran in TWoW: „Er muss ESSEN. Schlafen."). Yun: „I usually don't sleep" — sie ruht in einem meditativen Zwischenzustand (Echoes `4-3-06-23`), schlafen kann sie trotzdem. Wann Mei aufhört zu schlafen: `origins.instructions.md`.
 
 ### Qi-Texturen (Wahrnehmung, festgehalten 06.11.2026)
-Qi ist nicht einheitlich. Mei/Yun spürt Unterschiede als **Textur**. Rein sensorisch: Im Text gibt es keine Element-Begriffe und keine Einteilung, Figuren benennen nur das Empfinden. „The warm" ist Meis Oberbegriff für jedes Qi, die Texturen sind die Unterschiede darin.
+Qi ist nicht einheitlich. Mei/Yun spürt Unterschiede als **Textur**. Rein sensorisch: Im Text gibt es keine Element-Begriffe und keine Einteilung, Figuren benennen nur das Empfinden. „The warm" ist Meis Oberbegriff für jedes Qi bis zur Prägung des Wortes „qi" (TLS `2-02-06`), danach heißt es „qi" (Register: `origins.instructions.md`); die Texturen sind die Unterschiede darin.
 
 **Gaben (was jemand in den Händen trägt) — kanonisch**
 
@@ -108,6 +108,24 @@ Figuren und Yun nennen das Phänomen nie beim wahren Namen — sie umschreiben e
 2. **Akzeptanz ist die Lücke.** Wenn sie echt akzeptiert zu sterben, wird es kurz „ruhig" — die Welt wartet —, dann kommt die Panik zurück und die Korrektur greift. **Die Panik IST der Trigger.** (Erklärt Weis Tod und den B7-Weg.)
 3. **Andere Mächtige sehen kein Siegel**, sondern *eine Lücke* / einen blinden Fleck im Himmel — wie ein Loch in der Buchhaltung.
 4. **Der Hänger reagiert stärker mit mehr Beobachtern** (mehr Beobachtung = mehr Realitätsdruck; sie drückt zurück).
+
+## Erkenntnis-Abwehr: die Löschungen (festgehalten 04.12.2026)
+Die Verzerrungen (Hänger, Luck Debt, Substitution, Scars) gibt es seit dem Ursprungsmoment. Was *verhindert*, dass jemand sie Yun zuschreibt, ist ein eigener Teil desselben Selbstschutzes. Er eskaliert nur so weit wie nötig:
+
+| Stufe | Form | Belege |
+|---|---|---|
+| 1 Umdeuten | Glück, Ausrutschen, Himmel, „es" | TLS `2-01-05` („Lucky"), B3 `6-06-33` („I slipped") |
+| 2 Nicht-Fragen | Die Frage wird nicht zu Ende gedacht; Taubheit trägt das | TLS `2-01-05` („set it down"), B3 `5-07-25` („What pulled you back?" / „I don't know.") |
+| 3 Löschen | passiv, rückwirkend, selektiv | UTE B4–B5; zehn dokumentierte Fälle in der Vergangenheit |
+| 4 Kopfschmerz | aktiv, im Moment, wenn Löschen versagt | UTE `4-5-06-30` („First it erased. Now it hurts.") |
+
+- **Auslöser der Löschung = Zuschreibung als Gewissheit, nicht Beobachtung und nicht Vermutung.** Messen, katalogisieren, vergleichen, vermuten ist erlaubt. Gelöscht wird, wenn jemand (Yun oder ein Mensch, der sie untersucht) dabei ist, als *Antwort* in Worte zu fassen, dass die *Verzerrungen* von ihr ausgehen: aus ihrem Willen, ihrer Angst, ihrem Dasein an diesem Ort (`5-1-07-07`: „Every record stopped before an answer."). Bedingungskette: Verzerrung → langfristige Beobachtung → Spur führt zu ihr → Zuschreibung wird als Aussage ausgesprochen/aufgeschrieben. Die bloße Annäherung (Vermutung, Frage) beantwortet die Abwehr erst ab UTE B4, und nur mit Stufe 4 (`5-2-05-12`: Xu Ran „Maybe it is you" → Yuns Kopfschmerz, keine Löschung).
+- **Nicht verboten:** Wirkungen gewöhnlicher Qi-Kraft. Dass ihr Qi in andere fließt und sie zu schnell wachsen lässt (Enabling), erkennt Yun in UTE B2 ohne Löschung (`2-4-04-34`: „Now my strength flowed into Wei."); früher deutet sie es nur um („incidental"). Geschützt ist allein der Kern: dass ihr Glaube die Realität formt, sie selbst am Leben hält und Gebundene mitschützt (Anker-Regel).
+- **Wirkung:** Getroffen werden Yun *und* die Person, die zuschreibt („other people's forgetting", `5-2-05-12`). Gelöscht wird der Inhalt plus alles, was an der Untersuchung hängt; bei Yun auch der Chronist selbst (deshalb vor B6: „No one has sat beside me with a notebook"). Aufzeichnungen bleiben erhalten und brechen **mitten im Zeichen** ab: keine Gewalt, kein Abschied, das Werkzeug wird einfach abgesetzt. Zurück bleibt eine Ersatzerklärung (Stufe 1) — ihr Glaube an ein äußeres „Es" ist aus diesen Rückständen gewachsen.
+- **Bedingung:** Vollständig wirkt die Löschung nur, solange Yun nicht wissen *will* (Taubheit). Ab UTE B4 leistet die Bindung an Wei Widerstand → partielle Löschung (`4-6-07-41`), dann Stufe 4. Deshalb wird Xu Ran nicht gelöscht, obwohl er ihr die Antwort als Aussage gibt: Er erklärt es ihr „three times" (`5-5-01-25`), gelöscht wird dreimal nur bei Yun. Die geschwächte Abwehr trifft nur noch sie, und sein Notizbuch überdauert.
+- **Chronologie:** Vor den Chronisten reichen Stufe 1–2 (SAB, TLS, *Hand and Sky*: niemand untersucht *sie*; Zeugen benennen nur Muster). Die erste dokumentierte Löschung liegt ≥ ~5.000 vE. Die zehn Fälle (UTE B5: sieben Ruinen, drei Schriftrollen) sind Yuns eigene Vergangenheit mit ihren Chronisten (`6-4-05-27`: „They had been writing about me."); Xu Ran ist der elfte. Zuordnung zu Origins 4/5: `40 - WorkingStuff/Origins_Zeitachse.md` §7.
+- **Blockfall (B6):** gibt Zugang zum Gelöschten zurück, nicht zu dem, was die Zeit erodiert hat (Namen, Gesichter der Chronisten bleiben verloren).
+- **Schreibregel:** Figuren, auch Immortal+ wie Zhìwēng, benennen Muster („a little to the left"), nie die Ursache. Vor B6 schreibt sich Yun keine Verzerrung selbst zu; Wissen darüber gehört in Origins ausdrücklich der Erzählerin nach dem Blockfall.
 
 ## Dao der Fortsetzung
 - Yun hat unbewusst ein **Dao** geschaffen — nicht „Dao des Schwertes", sondern **Dao der Fortsetzung / des Nicht-Endens**. Ursprung: ein Moment purer Angst (*„Nicht jetzt. Bitte nicht."*), millionenfach bestätigt → Weltrecht.
