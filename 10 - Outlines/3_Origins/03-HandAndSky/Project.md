@@ -38,7 +38,7 @@
 |---|---|---|---|---|---|---|---|
 | 1 | 1-01-01 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-01-01.md` | accepted | CQ-1-01-01-1 | 1B696698ED1573344A85DF73456AEE1B987445066B0035D0CE5AE7BAB1A6E3D3 |  | accepted 2026-12-04 (author); snapshot `…/1-01-01/2026-12-04_accepted_1B696698/`; RR draft 1980492 = accepted text |
 | 2 | 1-02-02 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-02-02.md` | accepted | CQ-1-02-02-1 | A3106C2439BA28F8B2EA15DFC8B6FDBA6875E3A3905185CC2B63AD6EF1387048 |  | accepted 2026-12-04 (author); snapshot `…/1-02-02/2026-12-04_accepted_A3106C24/`; RR draft 2060199 = accepted text |
-| 3 | 1-03-03 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-03-03.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 3 | 1-03-03 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-03-03.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04; author edit "This one" 2026-12-04 |
 | 4 | 1-04-04 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-04-04.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 5 | 2-01-05 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-01-05.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
 | 6 | 2-02-06 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-02-06.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
@@ -285,3 +285,18 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Checkpoint commit `98bafc5`; accepted SHA-256 1B696698ED1573344A85DF73456AEE1B987445066B0035D0CE5AE7BAB1A6E3D3; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/1-01-01/2026-12-04_accepted_1B696698/1-01-01.md` (hash verified).
 - Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline §6 continuity (captain, hand, flails, sleeve boy) matches, no update needed.
 - Downstream: RR draft "Hand And Sky - 01" (1980492) compared paragraph by paragraph with the accepted file (32/32 identical) — not stale. Book gates and release approval remain open.
+
+### Author change 1-03-03 (2026-12-04) — "This one"
+- Author: "Mei weiss erst nicht was der Lord meint, als er 'This one' sagt und schaut ihn fragend an."
+- Change: after "This one," Mei looks from the stone back to the lord and waits; he answers "Whatever it is you do … Do it to that."; then "She looked at the stone again." Keeps the method her choice, so "I pointed at one stone" / "You gave me the wall" still lands.
+- Checkpoint commit `5c7527d`; prior version `Revisions/HandAndSky/1-03-03/2026-12-04_pre-this-one_32FC2DDE/`.
+- Recheck: changed passage read in context (from "Now show me what you do" to the lord's verdict); no new contradiction, voice consistent (lord patient, Mei wordless). G-DEV-4 conclusions unaffected. Chapter remains draft (not accepted); no RR draft exists yet.
+- New SHA-256: `1-03-03` E688CE9E1F98674A23647D5B420A431030092E9F5A04EDBE318037F5509B8F76.
+
+### CQ-1-03-03-1 (2026-12-04) — chapter QA 1-03-03
+- Scope: full chapter read in its current version (B62B775A8DB4DFEC16EC203D688003871BB5EF966A215A88F5CB02FFABBA59D7; includes author edits after E688CE9E: "added up coins", "She thought about it honestly", hand "settled"), with the end of 1-02-02 and the opening of 1-04-04. Five reader questions, world fit, continuity.
+- Result: **passed with minor findings** (review only, no text changes).
+  - M1 l.47: "added up coins and found its sum larger" — number agreement ("coins" … "its"); coins appear nowhere else in Origins (clay tally, bronze, "pay you in whatever you like"). Suggestion: "like a man who had tallied a row of marks and found it longer than he expected" (ties to the boy's clay board) or back to "column".
+  - M2 l.71 vs 1-04-04 l.1: "a strip of beaten earth below the north wall" verbatim at the end of 03 and the start of 04. Vary one occurrence.
+  - Note (no action): Mei shows no reaction to the burned guard; reads as intended numbness, the lord's "Next time … only the stone" carries the consequence.
+- Not accepted; awaiting author decision on M1/M2.
