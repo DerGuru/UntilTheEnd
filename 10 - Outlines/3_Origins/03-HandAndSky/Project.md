@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `1-04-04` (2026-12-04); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `2-01-05` (2026-12-04); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -41,7 +41,7 @@
 | 2 | 1-02-02 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-02-02.md` | accepted | CQ-1-02-02-1 | A3106C2439BA28F8B2EA15DFC8B6FDBA6875E3A3905185CC2B63AD6EF1387048 |  | accepted 2026-12-04 (author); snapshot `…/1-02-02/2026-12-04_accepted_A3106C24/`; RR draft 2060199 = accepted text |
 | 3 | 1-03-03 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-03-03.md` | accepted | CQ-1-03-03-1 | 81434F8D82048B7D0C7C35CD08EEA702434F155B227C971A524ABD950DCB59EF |  | accepted 2026-12-04 (author); snapshot `…/1-03-03/2026-12-04_accepted_81434F8D/`; RR draft 2060372 = accepted text |
 | 4 | 1-04-04 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-04-04.md` | accepted | CQ-1-04-04-2/-3 | 0385730D209AD559D22DF6552E019D4E685193793C6D32D4E102C4059327D3F2 |  | accepted 2026-12-04 (author); snapshot `…/1-04-04/2026-12-04_accepted_0385730D/`; RR draft 2060459 = accepted text |
-| 5 | 2-01-05 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-01-05.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
+| 5 | 2-01-05 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-01-05.md` | accepted | CQ-2-01-05-1 | 09C502F9629336B260787CCFEDA1EBA5F9A178268ECBAB7C19BCB750B3B1A00C |  | accepted 2026-12-04 (author); snapshot `…/2-01-05/2026-12-04_accepted_09C502F9/`; RR draft 2060969 = accepted text |
 | 6 | 2-02-06 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-02-06.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 7 | 2-03-07 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-03-07.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
 | 8 | 3-01-08 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-01-08.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
@@ -369,3 +369,10 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - New SHA-256: `2-01-05` 03C0AABDFFB3A7D39BB3F594FF1C9E8E1F05699A5C8CF86690DC2781B084C68B.
 - Follow-up 2026-12-04: author tried "Nobody had heard of her." + one-word paragraph "Yet."; after discussion (isolated "Yet." too loud for Yun's understated voice, pre-empts the battle beat) the author chose "Nobody had heard of her. Not yet." in the same paragraph. Checkpoint `f172250`; prior version `Revisions/HandAndSky/2-01-05/2026-12-04_pre-not-yet_FFD6F667/`. New SHA-256: `2-01-05` 2D8B36029E4DC76064652F4A16FF00F32EC15835653EA6619C01F3CFAAA4AC18.
 - Follow-up 2026-12-04 ("Doors"): author asked what "Doors" refers to (callback to 1-04-04: throat, armpit, groin, back of the knee). To help serial readers, added a gesture: "\"Doors,\" he told her, and touched the side of his own throat, as though she might have forgotten." — recalls the drill and anticipates the thrust under the chin. Checkpoint `20f08d9`; prior version `Revisions/HandAndSky/2-01-05/2026-12-04_pre-doors_2D8B3602/`. New SHA-256: `2-01-05` 09C502F9629336B260787CCFEDA1EBA5F9A178268ECBAB7C19BCB750B3B1A00C.
+
+### CQ-2-01-05-1 / acceptance `2-01-05` (2026-12-04)
+- QA: full chapter read in its current version (09C502F9629336B260787CCFEDA1EBA5F9A178268ECBAB7C19BCB750B3B1A00C) after the night/post fix, "Not yet.", and the "Doors" gesture, with the end of `1-04-04` and the opening of `2-02-06`. Five reader questions: lord's errand and "I follow. That's enough for both of us" (Mei's indifference), tooth boy (payoff of `1-02`), first kill with "Nothing came" and the docked narrator memory (nick under the jaw, wind round the rock), "the next door" → `2-02` continues seamlessly. No findings.
+- Author decision: "abgenommen" (2026-12-04 21:15).
+- Checkpoint commit `77fdbf5`; accepted SHA-256 09C502F9629336B260787CCFEDA1EBA5F9A178268ECBAB7C19BCB750B3B1A00C; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/2-01-05/2026-12-04_accepted_09C502F9/2-01-05.md` (hash verified).
+- Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline §6 continuity (barley town, red hand, tooth boy, first kill) matches.
+- Downstream (per project rule): RR draft "Hand And Sky - 05" (2060969) created and verified (title U+002D, 27/27 paragraphs identical). Book gates and release approval remain open.
