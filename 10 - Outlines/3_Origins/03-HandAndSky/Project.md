@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - No chapter has recorded chapter-level QA; no chapter is author-accepted.
+  - Chapter-level QA and author acceptance recorded only for `1-02-02` (2026-12-04); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Canonical brief / plan: [03-HandAndSky.md](../03-HandAndSky.md) (§Z merge decisions take precedence; §0 fixed frame; §5 chapter plan; §6 continuity)
@@ -37,7 +37,7 @@
 | Order | Chapter ID | Main file | Status | QA check ID | Accepted SHA-256 | Release SHA-256 | Open items |
 |---|---|---|---|---|---|---|---|
 | 1 | 1-01-01 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-01-01.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F7, F8); prior version in Revisions; G-DEV-2 passed; prose rewrite (flow) 2026-12-04 |
-| 2 | 1-02-02 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-02-02.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
+| 2 | 1-02-02 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-02-02.md` | accepted | CQ-1-02-02-1 | A3106C2439BA28F8B2EA15DFC8B6FDBA6875E3A3905185CC2B63AD6EF1387048 |  | accepted 2026-12-04 (author); snapshot `…/1-02-02/2026-12-04_accepted_A3106C24/`; RR draft 2060199 = accepted text |
 | 3 | 1-03-03 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-03-03.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 4 | 1-04-04 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-04-04.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 5 | 2-01-05 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-01-05.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
@@ -271,3 +271,10 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Local wording only, no plan/canon impact; recheck of the edited passages in context: consistent. G-DEV-4 remains valid; these three files supersede their G-DEV-4 input hashes.
 - New SHA-256: `1-02-02` A3106C2439BA28F8B2EA15DFC8B6FDBA6875E3A3905185CC2B63AD6EF1387048, `6-03-30` D095AB45F21697BE3A7C029084B9501AF625F1ABD626FFFD375206C8D07D70E0, `6-06-33` 85F5A0661322FE00D7F12268823BB791FC7C2EB026F0E3FC191DA1465F998A55.
 - RR (2026-12-04): draft "Hand And Sky - 02" (2060199) created from `1-02-02` after the G-DEV-4 fixes (35 paragraphs, verified). Title convention (plain hyphen) recorded in `20 - Chapters/readme.md`.
+
+### CQ-1-02-02-1 / acceptance `1-02-02` (2026-12-04)
+- QA: full chapter read in its current version (A3106C2439BA28F8B2EA15DFC8B6FDBA6875E3A3905185CC2B63AD6EF1387048) after the G-DEV-4 fixes (during the RR upload); five reader questions with the link to `1-01-01` and `1-03-03` (gate, post, dark flagstones), tooth setup → `2-01`/`2-02`, frame line (Xu Ran's ink, pen canon) — no findings. Context inputs unchanged since G-DEV-4 (only `1-02-02`, `6-03-30`, `6-06-33` changed, local wording).
+- Author decision: "HAS 02 ist abgenommen" (2026-12-04 15:32), referring to the version committed by the author in `2d6879e` ("HAS 02"), which serves as the checkpoint commit.
+- Accepted SHA-256: A3106C2439BA28F8B2EA15DFC8B6FDBA6875E3A3905185CC2B63AD6EF1387048; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/1-02-02/2026-12-04_accepted_A3106C24/1-02-02.md` (hash verified).
+- Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md` for this book; outline §6 continuity (tooth, captain, road slabs) matches the written text, no update needed.
+- Downstream: RR draft "Hand And Sky - 02" (2060199) contains this exact text — not stale. Book gates (G-LINE, G-COPY, G-PROOF) and release approval remain open; any later edit to `1-02-02` resets it to draft-after-acceptance and needs re-acceptance.
