@@ -32,6 +32,6 @@ New customizations may only become visible after starting a new chat.
 ## Continuing work and versions
 `<outlines>/<series>/<book>/Project.md` stores the next step, blockers, chapter order, main files, and version-bound checks.
 
-`*_edited.md` and `*_rewritten.md` are candidates. They become the main version only after approval and a secured promotion. Old versions are preserved in revision snapshots. The export reads the chapter register, not simply all Markdown files in a folder.
+`*_edited.md` and `*_rewritten.md` are candidates. They become the main version only after approval and a secured promotion. Old versions are preserved in revision snapshots, and before every edit of existing text a checkpoint commit is created, so changes stay visible and recoverable. The export reads the chapter register, not simply all Markdown files in a folder.
 
 Changes to the text or to relevant planning invalidate affected earlier checks. A green status is valid only for the file versions actually checked.

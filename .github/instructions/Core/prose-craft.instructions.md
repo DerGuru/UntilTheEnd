@@ -52,10 +52,10 @@ applyTo: '**'
 - **In motion / action:** short sentences dominate. Staccato.
 - **In reflection:** longer, meandering sentences, never academic.
 - **Punch sentences:** a single short sentence after longer passages. Rhythm break = emphasis.
+- **Anti-clip rule:** outside action, moments of shock or stillness, and deliberate punch sentences, use at most three short declarative sentences (≤ 7 words) in a row. Combine three or more consecutive sentences with the same opening word or subject (*It had… It had… It had…*) into a comma series, subordinate clause, or apposition, while keeping writing rules 38 (at most one *and*) and 50 (serial comma). Deliberate parallelism stays allowed when it carries an effect. An average inside the corridor does not excuse a clipped quiet passage.
 - **Paragraphs:** short to medium (3–6 sentences standard). One-liners sparingly, for impact. Dialogue passages breathe faster.
 - **Tempo:** slice of life slow and sensory; escalation via shorter sentences; climax = one sentence, then silence.
 - **Anti-drag rule:** even in quiet chapters, a micro-impulse every 2–4 paragraphs (friction, an observation with consequence, a small decision, dialogue friction), so "soft/cozy" never turns static.
-- **Anti-clip rule (writing rule 36):** outside action, stillness passages, and deliberate punch sentences, allow at most three short declarative sentences (≤ 7 words) in a row. Bundle three or more consecutive sentences that open with the same word or subject (*It had… It had… It had…*; *He was… His beard… The top…*) into a list, a subordinate clause, or an apposition, while keeping rules 38 and 50. A deliberate parallelism stays when it carries an effect (*Nobody asked her to leave. Nobody asked her to stay.*). A chapter can sit inside the average-length corridor and still read clipped; check runs, not only averages.
 
 ## 5) Word Choice & Register
 - Register follows the POV character: what they would notice, the words they would reach for. Each character has their own diction.
@@ -164,7 +164,7 @@ applyTo: '**'
 - [ ] Consequences thought through?
 - [ ] Reader intelligence respected? (no over-explaining, not on-the-nose)
 - [ ] Rhythm: punch sentences? Sentence length variance?
-- [ ] Quiet passages free of short-sentence runs and same-opening runs (anti-clip rule)?
+- [ ] Quiet passages free of short-sentence chains and repeated sentence openings?
 - [ ] No info dump?
 - [ ] Does every character sound like themselves?
 - [ ] Does each memory dock? (stimulus → image → memory, mirrors the present, physical anchor)
@@ -183,8 +183,6 @@ applyTo: '**'
 |---|---|---|
 | **Avg. sentence length** | 12–18 words | Medium, high variance |
 | **Sentence length variance** | High | 4–8 (punch) to 30+ (reflection). No monotony. |
-| **Short-sentence runs** | None ≥ 4 outside action | Consecutive narrative sentences ≤ 7 words; action and stillness passages exempt |
-| **Same-opening runs** | None ≥ 3 unless deliberate | Consecutive sentences in one paragraph starting with the same word |
 | **Dialogue share** | ~25–35 % | More in ensemble scenes, less in solo scenes |
 | **Narration** | ~40–50 % | |
 | **Thoughts/interiority** | ~20–30 % | Flows into narration in close POV |
@@ -194,4 +192,6 @@ applyTo: '**'
 | **Rhetorical questions** | Rare (1–3 per chapter) | Only genuine brooding |
 | **Ellipses / break-offs** | Medium | When it gets emotional |
 | **Short punch sentences** | 10–15 % | Placed after long passages |
+| **Short-sentence runs** | No run of ≥ 4 short narration sentences outside action | Short = ≤ 7 words; action, shock, and stillness excepted |
+| **Same-opening runs** | No run of ≥ 3 sentences with the same opening word in a paragraph | Unless deliberate parallelism |
 | **Humour frequency** | Project-defined; no universal quota | Follow the tone mix; never force a joke or undercut an earned low point |

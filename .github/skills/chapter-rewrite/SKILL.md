@@ -15,7 +15,7 @@ Work like a mastering engineer: same voice, same quality as the reference, no pl
 3. `Story/style-dna` and the reference chapters: target style and quality bar.
 
 ## Inputs
-Resolve main versions, order, and current hashes through the active `Project.md` and [version contract](../project-start/workflow.md). Explicitly selected alternatives remain candidates, not canon.
+Resolve main versions, order, and current hashes through the active `Project.md` and [version contract](../project-start/workflow.md). Explicitly selected alternatives remain candidates, not canon. Before rewriting, create the [checkpoint commit](../project-start/workflow.md#checkpoint-commits) of the target chapters so the base state is fixed.
 
 Ask for anything missing before starting.
 - **Target chapters** (required).

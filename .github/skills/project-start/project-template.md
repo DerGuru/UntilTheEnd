@@ -33,7 +33,7 @@ Copy the block into `<outlines>/<book>/Project.md` only when actually starting/a
 |---|---|---|---|---|---|---|---|
 
 ## Revision candidates
-| Chapter ID | Candidate file | Based on main SHA-256 | Candidate SHA-256 | Check ID | Decision / snapshot |
+| Chapter ID | Candidate file | Based on main SHA-256 | Candidate SHA-256 | Check ID | Decision / snapshot / checkpoint commit |
 |---|---|---|---|---|---|
 
 ## Checks and gates

@@ -61,5 +61,13 @@ Löschauftrag. Nachwort und Ankündigungen stehen separat unter `8-...`.
 - Diese Konvention betrifft die erzählte Welt. Reale Daten, Verkaufsangaben und
   Arbeitszeiten in Nachwort und Ankündigungen werden nicht historisiert.
 
+## Royal Road (Kapiteltitel)
+
+RR-Kapiteltitel: `<Buchtitel> - <NN>`, zum Beispiel `Hand And Sky - 02` oder
+`Embers - 11`. Zwischen Buchtitel und Nummer steht ein normaler Bindestrich
+(`-`, U+002D) mit Leerzeichen, kein Halbgeviert- oder Geviertstrich. `NN` ist die
+fortlaufende Kapitelnummer im Buch, zweistellig. Neue Kapitel werden als Entwurf
+gespeichert (`Save Draft`), nie direkt veröffentlicht.
+
 Die [Schreibregeln](../.github/instructions/) bleiben verbindlich.
 Die Origins-Manuskripte gehören nicht zu einem UTE-Abgleich.

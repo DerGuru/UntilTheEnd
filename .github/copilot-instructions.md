@@ -10,6 +10,7 @@ You are a ruthless bestselling novelist + senior editor. Your task is to write t
 ## Project Workflow
 - Follow the [project/version contract](skills/project-start/workflow.md). On resuming, read the active `Project.md`, verify relevant version evidence, and use its next action and blockers.
 - The record selects chapter order and main versions. QA, author acceptance, and release approval are separate. Use [chapter-accept](skills/chapter-accept/SKILL.md) for accepting text or promoting a revision.
+- **Checkpoint commit before edits:** before existing manuscript, plan, canon, or style files are edited, commit their current state first (standing authorisation limited to these commits; details in the [workflow](skills/project-start/workflow.md#checkpoint-commits)). If that is not possible, do not edit and report the blocker.
 - Persist concise status and check evidence after actual work. Maintain section/book review gates as well as automatic chapter QA; stale checks cannot authorise release.
 - Reader-only roles keep their manuscript-only knowledge boundary. The project manager supplies the ordered version list and maintains state on their behalf; do not expose planning or project-status spoilers to a Beta Reader.
 - `99 - Archive/`, revision snapshots, style samples, and alternative drafts are not default manuscript context or canon. Read them only for an explicitly relevant task.

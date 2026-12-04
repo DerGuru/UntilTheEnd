@@ -19,7 +19,7 @@ Ask for anything missing before starting.
 
 Read from disk: `Core/` rules (already loaded), `Story/` and relevant `Characters/` files, the book's plan in `<outlines>/<book>/` (chapter and scene cards of the targets), reference chapters, target chapters.
 
-In an active project, resolve main versions and reference order through `Project.md` and the [version contract](../project-start/workflow.md). Capture each source-main hash before editing.
+In an active project, resolve main versions and reference order through `Project.md` and the [version contract](../project-start/workflow.md). Capture each source-main hash before editing, and first create the [checkpoint commit](../project-start/workflow.md#checkpoint-commits) of the target chapters so the base state of the edit is fixed.
 
 ## Priorities (in this order)
 1. Writing rules and prose craft (non-negotiable).

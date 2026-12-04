@@ -33,7 +33,7 @@ QA success never means author acceptance. Finishing a drafting request means che
 
 ## Updating and invalidating state
 1. After saving a new chapter, register its main path/order as `draft`. After automatic QA, save the check's actual input fingerprints and result. Set `qa-passed` only for a full successful check.
-2. Before changing any existing main text, preserve the previous file in the configured revisions folder when that edit is authorised. Use a unique chapter/version directory; never overwrite an older snapshot. Do not snapshot every local correction during the initial new-chapter QA loop.
+2. Before changing any existing main text, create a [checkpoint commit](#checkpoint-commits), then preserve the previous file in the configured revisions folder when that edit is authorised. Use a unique chapter/version directory; never overwrite an older snapshot. Do not snapshot every local correction during the initial new-chapter QA loop; the single checkpoint commit before its first repair is enough.
 3. A candidate (`*_edited.md`, `*_rewritten.md`, or another explicitly named alternative) is registered separately. It cannot silently replace a main file. Record its source-main hash, candidate hash, and check ID; chat-only proposals are not durable candidates.
 4. Use [chapter-accept](../chapter-accept/SKILL.md) to accept main text or promote a candidate. Preserve the former main version first, verify the promoted bytes, synchronise actual-written registers, and verify/recheck QA inputs before recording current acceptance.
 5. Any text change invalidates that version's QA, acceptance, and release validity until checked/approved again. Retain historical evidence, but do not present its old hash as approval of the new text. A candidate alone does not invalidate the unchanged accepted main version.
@@ -42,6 +42,15 @@ QA success never means author acceptance. Finishing a drafting request means che
 8. Update phase, next action, blockers, and invalidations after meaningful work, not just in the final chat response. Metadata maintenance is authorised; it does not authorise changes to earlier prose or confirmed planning.
 
 Rerunning QA on unchanged accepted text does not require accepting the same text again; retain its acceptance evidence. It does require fresh check evidence when relevant context changed. Synchronising actual-written planning registers can itself change QA inputs: finish that synchronisation, then verify/recheck affected inputs before recording a current pass.
+
+## Checkpoint commits
+Standing author instruction: before existing project text is edited, its current state is committed, so every change stays visible as a diff and can be restored if needed. This authorises exactly these commits; it does not authorise pushing, amending, or any other Git operation.
+- **When:** before an automatic QA repair of a just-drafted chapter (once, committing the draft as written, before the first repair); before any edit or rewrite of an existing manuscript file; before promoting a candidate over a main file; before applying confirmed changes to plan, canon, or style files. Not needed for creating new files, writing candidate files, reports, or status updates in `Project.md`.
+- **How:** commit only the files about to change, so unrelated staged or unstaged work is not swept in: `git add -- <paths>`, then `git commit -m "<message>" -- <paths>`. Message: `Checkpoint before <action>: <chapter IDs or files>`, plus any trailer the environment requires. If those files have no uncommitted changes, no new commit is needed; use the current `HEAD` as the checkpoint.
+- **If it fails:** when the folder is not a Git repository, the commit fails, or the files cannot be isolated safely, do not edit. Report the blocker.
+- **Record:** note the checkpoint commit ID with the snapshot or check record (for example, in the `Decision / snapshot` column), so the pre-edit state is easy to find.
+- **Restore:** compare with `git diff <checkpoint> -- <paths>`. Restoring is an explicit author request and is limited to the named files. Never rewrite history or reset the repository.
+- Commits supplement hashes and revision snapshots; they do not replace them.
 
 ## Review gates
 Use the existing skills and editorial roles. These are workflow checkpoints, not a requirement to launch separate agents.
