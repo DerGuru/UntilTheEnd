@@ -13,6 +13,7 @@
   - Chapter-level QA and author acceptance recorded for `1-01-01` … `1-04-04` (2026-12-04); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
+- Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
 - Canonical brief / plan: [03-HandAndSky.md](../03-HandAndSky.md) (§Z merge decisions take precedence; §0 fixed frame; §5 chapter plan; §6 continuity)
 - Decisions: [03-HandAndSky.md §Z.1, §Z.6, §Z.7, §0](../03-HandAndSky.md) and [§4 open questions](../03-HandAndSky.md); no separate `Decisions.md` yet
 - Questions: [03-HandAndSky.md §4](../03-HandAndSky.md); no project `Questions.md` yet
@@ -359,3 +360,10 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Checkpoint `0d8efcc` (author edit); prior version `Revisions/HandAndSky/2-01-05/2026-12-04_pre-night-fix_BF54A930/`.
 - Recheck: opening read through "He put his hand on her shoulder. 'South.'"; consistent with 1-04-04 (scree, no sleep since first frost). Chapter remains draft; no chapter QA recorded yet.
 - New SHA-256: `2-01-05` 2C84470AFCA051ED822BE380847B416737FDEF8BB27F6B7DFBFA85C01BEA263D.
+
+### Fix 2-01-05 (2026-12-04) — "heard of the lord and not of her"
+- Author: "Was bringt sie dazu?" / "das ist ihr erster Kampf auf einem Schlachtfeld" — Mei has no battle experience to read a deployment from, and there is no talk of her as a weapon yet (the talk in 1-02 is about the cart).
+- Author chose variant C (retrospective narrator): "They had come out to fight in the open rather than wait behind their wall. They had heard of the lord. Nobody had heard of her yet." The "yet" foreshadows 5-01-19 (a town that has heard of her opens its gate) and 5-04-22 (armies turning home).
+- Author edit carried along: "The hills gave out, and by noon on the second day there was only the plain." Checkpoint `aa071a1`; prior version `Revisions/HandAndSky/2-01-05/2026-12-04_pre-heard-of-her_3239640F/`.
+- Recheck: battle approach read from the town's description through "The horn on the wall was still blowing when the lines closed."; no remaining inference by Mei. Chapter remains draft; no chapter QA yet.
+- New SHA-256: `2-01-05` 03C0AABDFFB3A7D39BB3F594FF1C9E8E1F05699A5C8CF86690DC2781B084C68B.
