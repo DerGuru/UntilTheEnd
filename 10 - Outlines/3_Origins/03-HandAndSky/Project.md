@@ -376,3 +376,10 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Checkpoint commit `77fdbf5`; accepted SHA-256 09C502F9629336B260787CCFEDA1EBA5F9A178268ECBAB7C19BCB750B3B1A00C; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/2-01-05/2026-12-04_accepted_09C502F9/2-01-05.md` (hash verified).
 - Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline §6 continuity (barley town, red hand, tooth boy, first kill) matches.
 - Downstream (per project rule): RR draft "Hand And Sky - 05" (2060969) created and verified (title U+002D, 27/27 paragraphs identical). Book gates and release approval remain open.
+
+### CQ-2-02-06-1 (2026-12-04) — chapter QA `2-02-06`
+- Scope: full chapter read in its current version (FC863B0FE016737F0159B48A671C1FD17E3C5F05D06A21164E4E32B0B1B5E2C5; uncommitted author edits vs HEAD: spear scene "pulled herself along it. Her face …", "His tooth was there for her to see.", narrator aside "I'll stop for a moment."), with the end of `2-01-05` and the opening of `2-03-07`. Five reader questions, payoff of `1-02` (tooth: "Write down the tooth … I will need you to remember it later"), `1-03` (stone vs wall → "Now he did not point at all"), `1-04` (doors, stance), numbness/knowledge boundary.
+- Result: **passed** (review only, no text changes). Strongest: the lord's escalation ("All of it"), the soldiers stepping back from Mei, the tooth boy's death with the narrator's "somebody ought to know him … I knew it would not be her", "the hum of the town thinned … as a fact about the air".
+  - Note (taste, l.~48): "A child ran out of one doorway with its hair alight." — "its" for a child; an earlier flow pass avoided "it" for a child. Option: "A small child ran out … hair alight."
+  - Note (no action): gate scene "She set her feet in the stance. Her qi sank." — body path so far shown in the forearms (`1-04`); shoulder push reads as the same stance extended.
+- Not accepted.
