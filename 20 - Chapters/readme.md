@@ -1,4 +1,10 @@
-# Kapitel-Dateinamen (kanonisch)
+# Manuscript
+
+This folder holds the main versions named in the active project register. File order alone determines neither reading order nor approval.
+
+Edited copies are candidates. [Chapter acceptance](../.github/skills/chapter-accept/SKILL.md) promotes confirmed versions with version preservation. Archive, style samples, and candidates are not read or exported automatically.
+
+## Kapitel-Dateinamen (kanonisch)
 
 Die Kapiteldateinamen sind **Identifier** und bleiben numerisch.
 
@@ -8,7 +14,7 @@ Format:
 
 Kurzform: `X-Y-ZZ.md`
 
-## Bedeutung der Segmente
+### Bedeutung der Segmente
 
 Alias-Mapping:
 - `Reiseabschnitt = 7PS-Overall-Position`
@@ -28,7 +34,7 @@ Alias-Mapping:
 
 Beispiel: `2-1-01.md`
 
-## UTE-Hauptserie
+### UTE-Hauptserie
 
 In `02 - UTE` tragen die Erzählkapitel zusätzlich die fortlaufende Kapitelnummer
 des jeweiligen Buchs: `Buch-Part-Kapitel-im-Part-Kapitel-im-Buch.md`, zum Beispiel
@@ -37,7 +43,7 @@ EPUB-Titel wie `Embers - 11` werden nach Buch und fortlaufender Nummer zugeordne
 nicht nach ihrer Position im Inhaltsverzeichnis. Fehlende Exportkapitel sind kein
 Löschauftrag. Nachwort und Ankündigungen stehen separat unter `8-...`.
 
-### Maße in der englischen UTE-Prosa
+#### Maße in der englischen UTE-Prosa
 
 - Kurze Zeitspannen: `heartbeats`, `breaths` oder eine passende beobachtbare
   Handlung. Bereits angelegte Zählungen und ihre späteren Rückbezüge müssen

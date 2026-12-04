@@ -6,7 +6,7 @@ applyTo: "**"
 
 # Writing Rules
 
-*Die folgenden Regeln sind allgemeingültig und projektunabhängig. Projektspezifische Ergänzungen für „Terms of Residence" stehen am Ende unter „Projektspezifisch: Terms of Residence". Bei Widerspruch haben die projektspezifischen Regeln Vorrang. Die Reihenfolge impliziert keine Priorisierung.*
+*These rules are general and project-independent. Project-specific additions belong in `Story/`. In case of conflict, ask which rule takes precedence. The order implies no priority.*
 
 ## Engagement
 1. Never bore the reader.
@@ -16,20 +16,20 @@ applyTo: "**"
 
 ## Show, Don't Tell
 5. Characters act and interact — they live, experience and change.
-6. Don't tell the reader something happened; show it in a scene.
-7. Match the scope of showing to importance: a scene, a chapter, or a separate book.
+6. Dramatise decisive actions, choices, interactions, and consequences. Use summary for routine, transitions, or low-impact information; don't replace a pivotal experience with a report that it happened.
+7. Match narrative space to importance: a brief mention or summary may suffice for minor material; a decisive development may need a scene, a chapter, or a separate book.
 
 ## Reliability & Comprehension
 8. Make the story comprehensible for the reader.
-9. If something from the past is referenced, it must have happened on-page.
-10. Don't rely on secrets to make the book work. That's cheap writing.
+9. Past events may first enter the text through a memory, dialogue, or concise information. Give the reader enough context instead of treating unwritten history as shared knowledge. Decisive abilities, rules, relationships, and solutions need fair on-page preparation before they determine an outcome; don't invent convenient prerequisites afterwards.
+10. Secrets are allowed; unfair withholding is not. Keep immediate goals, stakes, and consequences intelligible while answers remain open. Don't make a POV character unnaturally avoid knowledge they would think about or use merely to preserve a surprise. A revelation should make earlier details meaningful, not replace them with unsupported facts.
 11. Give the reader enough information to understand what's written.
 12. The reader only knows what was written — nothing more.
 
 ## Chronological Storytelling
 13. Build each chapter on previous chapters.
-14. Don't skip events; don't jump ahead.
-15. **Keine Flashbacks als Strukturmittel.** Charaktere *erinnern sich* — sie "flashen" nicht zurück. Erinnerung ist subjektiv, persönlich, gefiltert durch die Gegenwart. Ausnahme: Parallele Zeitlinien als bewusstes Stilmittel (z.B. Stephen King's *It*).
+14. Don't skip causally or emotionally necessary events. Routine may be compressed or omitted; time and place may change when the transition preserves orientation. Don't jump over a decisive choice or consequence that the reader needs to experience.
+15. **No flashbacks as a structural device.** Characters *remember* — they don't "flash" back. Memory is subjective, personal, filtered through the present. Exception: parallel timelines as a deliberate device (e.g. Stephen King's *It*).
 
 ## Consequences
 16. Think through the consequences of every action.
@@ -43,56 +43,55 @@ applyTo: "**"
 
 ## Character Intelligence
 22. Assume characters in the book are intelligent if not stated explicitly otherwise.
-23. Characters will have and use their common sense.
-24. Characters will try the obvious solution first.
-25. Characters abandon a plan only when it's clear it won't succeed. This could be through discussion or failed attempts.
+23. Characters use common sense within their actual knowledge, competence, values, and emotional state. Don't suppress an established ability or an available option merely to force the plot.
+24. Consider obvious, feasible solutions before elaborate ones. If a simple solution is rejected or not pursued, the reason must follow from the current situation and what the text has established about the character. The reader must be able to infer it; a reason confined to planning notes is not enough. Don't add an explanation when behaviour or context already makes the reason clear.
+25. A character may abandon a plan because it fails, costs too much, conflicts with a changed goal, or loses out to a better available option. Make the reason legible through the situation, discussion, or experience; don't switch plans for author convenience.
 
 ## Structure
-26. Use the 7 Point Structure (Referenz: `Core/seven-point-structure.instructions.md`).
+26. Use the structure chosen for the book in the outline (skill `outline`; recorded in the book's `Decisions.md`). Default: 7-Point Structure (skill `seven-point-structure`).
 
 ## Pacing
-27. **Event:Reflexion-Ratio = 1:2.** Auf jede Seite innere Reflexion kommen mindestens zwei Seiten äußeres Geschehen (Dialog, Handlung, SoL-Beats).
-28. **Slice-of-Life als Fundament.** Alltägliche Momente zwischen großen Beats: Kochen, Reisen, kleine Begegnungen, Wetter, Routinen. Das Gewöhnliche macht das Außergewöhnliche bedeutsam.
-29. **Dialog bricht Introspektion.** Lange Passagen innerer Reflexion werden durch Dialog unterbrochen — Rückfragen, Widerspruch, Kommentar. Kein Monolog über eine halbe Seite ohne externe Reaktion.
-30. **Action als Rhythmus-Element.** Kampfszenen dienen nicht nur der Ploteskalation, sondern auch als Pacing-Werkzeug: Spannung aufbauen, Tempo wechseln, Atempausen kontrastieren.
-31. **Erinnerungen spiegeln die Gegenwart.** Jede Erinnerung muss thematisch oder emotional die aktuelle Situation spiegeln. Keine "freischwebenden" Rückblicke ohne Bezug zum Jetzt.
+27. **Event:Reflection target ≥ 2:1.** As a default across a sequence, give external action (dialogue, plot, slice-of-life beats) at least twice the narrative space of inner reflection. This is a pacing guide, not a quota for each scene or a layout-dependent page count; deliberate departures must serve the project's pacing.
+28. **Slice of life as foundation.** Everyday moments between the big beats: cooking, travelling, small encounters, weather, routines. The ordinary makes the extraordinary matter.
+29. **Reflection must develop.** Let its length follow changes in understanding, intent, or emotional experience, not a fixed page limit. Dialogue, action, or a new perception can interrupt it when the situation supplies a natural impulse. Don't invent an interruption just to meet a quota. Shorten passages that repeat an established conclusion rather than developing it.
+30. **Action as a rhythm element.** Fight scenes don't only escalate the plot; they are a pacing tool: build tension, change tempo, contrast with breathing room.
+31. **Memories mirror the present.** Every memory must reflect the current situation thematically or emotionally. No free-floating recollections without a link to the now.
 
-## Ton
-32. **Warm statt melodramatisch.** Schmerz wird konkret und persönlich gezeigt (Körper, Handlung, Untertext), nie überhöht oder pathetisch deklariert.
+## Tone
+32. **Project-defined tone, deliberate contrast.** The dominant tone and its supporting tones belong in the project's style DNA, not in a universal warm or dark default. Every book needs a tonal mixture: dread can become stronger against ordinary safety or warmth. Build contrasts across scenes and sequences, not by forcing every tone into every scene. Let an earned intense moment stand; don't insert a joke merely to break it. Ground emotion in concrete experience rather than inflated declarations.
 
-## Stil
-33. **Avoid Apophasis or Via Negativa.** (e.g. *I said nothing. Not as a strategy. Not as a refusal. The silence was the sound of a door…*). Except in direct speech, if that fits the pattern of the character's dialogue. 
-34. **Analogien müssen sich ihren Platz verdienen.** Ein Vergleich muss etwas enthüllen, das die wörtliche Beschreibung nicht kann. Test: Analogie entfernen. Wenn der Satz noch funktioniert, war sie ornamental. Sparsam einsetzen, den Text nicht überladen. Ausnahme in Dialog: Wenn ein Charakter eine Analogie benutzt, ist das Teil seiner Stimme und darf bleiben.
-35. **Keine Anthropomorphismen mit Bewusstsein.** Tiere, Natur, unbelebte Objekte haben keine Meinungen, Absichten oder Bewertungen. Sie können nicht *wollen*, *entscheiden* oder *urteilen*. Idiomatische Verben, die Wahrnehmung oder physische Dynamik ausdrücken, sind erlaubt (*silence rushed in*, *shadows crept*, *the cold bit*). Test: Setzt der Satz dem Objekt ein Innenleben voraus? Dann streichen. Beschreibt er eine physisch erlebbare Wirkung? Dann OK.
-36. **Smooth Reading Experience.** Sätze so formulieren, dass sie leicht und flüssig zu lesen sind. Unnötige Komplexität vermeiden. Balance finden — weder zu kurz noch zu verschachtelt. Der Leser soll sich auf die Geschichte konzentrieren, nicht über Formulierungen stolpern.
-37. **„The way" sparsam einsetzen.** Erste Wahl: direkt beschreiben. Nicht *the way his voice dropped*, sondern *his voice dropped*. *Like* bevorzugen wenn Vergleich nötig, aber auch Vergleiche insgesamt reduzieren.
-38. **Maximal ein „and" pro Satz.** Dreierlisten mit Komma und einem *and* (mit Oxford-Komma, s. Regel 50): *smoke, fat, and sap*. And-Ketten nur als bewusstes, seltenes Stilmittel (Anaphora, Atemlosigkeit). Ausnahme: Paarungen (*needle and thread, fire and water*).
-39. **Em Dashes nur bei Interruption.** Parenthetische Einschübe nicht mit Em Dashes lösen. Stattdessen: Punkt und neuer Satz, Komma, oder umformulieren. Einzige Ausnahme: abgebrochener Dialog (*"I didn't—"*). Em Dashes sind kein Universalwerkzeug für Nachträge, Appositionen oder Erklärungen.
-40. **Keine Szenentrenner.** Kein `---`, kein `***`, keine visuellen Trennlinien. Der Text fließt. Absatzumbrüche und ein neuer Satz reichen, um Zeit- oder Ortswechsel zu markieren.
+## Style
+33. **Avoid apophasis / via negativa** (e.g. *I said nothing. Not as a strategy. Not as a refusal. The silence was the sound of a door…*). Exception: direct speech, if it fits the character's speech pattern.
+34. **Analogies must earn their place.** Use comparisons sparingly. Test: what precision, POV voice, sensory perspective, or emotional meaning would be lost by removing this one? A sentence still making literal sense is not proof that the comparison is ornamental. Cut comparisons that add none of these qualities or repeat an effect already achieved. In dialogue, characterisation may be the comparison's purpose.
+35. **No unearned humanisation.** Animals can perceive, want, learn, remember, choose, and form bonds. Ground ordinary animals in species-appropriate drives and simpler reasoning, not human-style introspection, moral judgement, or elaborate social agendas. Human-like thought or behaviour requires explicit support in project-specific documents. Inanimate objects and natural phenomena have no intentions or inner life unless project canon explicitly establishes otherwise. Idiomatic physical effects remain allowed (*silence rushed in*, *shadows crept*, *the cold bit*); don't smuggle a conscious judgement into them.
+36. **Smooth reading experience.** Phrase sentences so they read easily and fluently. Avoid unnecessary complexity. Find the balance — neither too clipped nor too nested. The reader should focus on the story, not stumble over phrasing.
+37. **Use "the way" sparingly.** First choice: describe directly. Not *the way his voice dropped*, but *his voice dropped*. Prefer *like* if a comparison is needed, but reduce comparisons overall.
+38. **At most one "and" per sentence.** Keep this brake on sprawling and-chains. Use commas between coordinated list items or actions, then one final *and*: *She took off her coat, hung it by the door, and sat down.* Follow rule 50 for the serial comma. Split an overloaded sentence rather than merely replacing every *and* with a comma; don't create comma splices between independent clauses. And-chains remain a deliberate, rare device (anaphora, breathlessness). Exception: pairings (*needle and thread, fire and water*).
+39. **Em dashes are rare, not forbidden.** Prefer a full stop, comma, colon, or rephrasing when it serves equally well. Use a dash for a genuine interruption (*"I didn't—"*) or an occasional sharp turn whose effect earns it. Don't make dashes the default for parenthetical insertions, appositions, explanations, or afterthoughts. Check for habitual repetition, not just whether each individual dash could be defended.
+40. **No scene breaks.** No `---`, no `***`, no visual dividers. The text flows. Paragraph breaks and a new sentence suffice to mark changes in time or place.
 
-## Szenen-Architektur
-41. **Sanfte Kapitel-Einstiege.** Kapitel beginnen nicht mit isolierten Ein-Satz-Hooks. Den Leser in die Szene hineinführen — mit Sinneseindrücken, Körperhaltung, Umgebung oder laufender Handlung.
-42. **Szenen am Turn schneiden.** Beende die Szene wenn sich etwas verschiebt — nicht danach. Die Nachwirkung einer Veränderung gehört in die nächste Szene, nicht ans Ende der aktuellen.
-43. **Jede Szene verändert etwas.** Eingangs-Zustand ≠ Ausgangs-Zustand (Beziehung, Wissen, Position, Absicht). Wenn nach einer Szene alles ist wie vorher, existiert sie nicht.
+## Scene Architecture
+41. **Soft chapter openings.** Chapters don't begin with isolated one-sentence hooks. Lead the reader into the scene — with sensory impressions, posture, surroundings, or ongoing action.
+42. **End at the turn, without a recap coda.** Cut once the decisive change and its immediate significance are perceptible; keep a brief reaction if that is what makes the turn land. Don't append a summary, replay the scene in thought, or add a bedtime review that only repeats what the reader has just experienced. Aftermath earns space through a new consequence, dilemma, shift in understanding or relationship, or decision. Moving a recap into its own scene does not justify it.
+43. **Every scene changes something.** Entry state ≠ exit state for a character or the reader: relationship, knowledge, position, intent, expectation, or emotional perception. A quiet scene may change how the reader experiences a place or relationship without advancing the external plot. Name what becomes different; if neither story state nor reader experience meaningfully changes, revise or cut the scene.
 
-## Charakterwissen
-44. **Charakterwissen respektieren.** Personen können nur auf das reagieren, was sie tatsächlich erlebt oder erfahren haben. Gedanken anderer sind unbekannt. Zukünftiges ist nicht bekannt. Wenn eine Person auf etwas reagiert, das bisher nur im Kopf einer anderen existierte, muss es vorher an- oder ausgesprochen worden sein.
+## Character Knowledge
+44. **Respect character knowledge.** Characters can only react to what they have actually experienced or learned. Other people's thoughts are unknown. The future is unknown. If a character reacts to something that so far existed only in another's head, it must have been hinted at or said aloud before.
 
-## Dialog
-45. **Subtext > Text.** Was Charaktere nicht sagen, vermeiden zu sagen, oder falsch sagen, trägt das Gewicht. Direkte emotionale Deklarationen sind fast immer schwächer als demonstriertes Verhalten. Das Ungesagte ist der eigentliche Dialog.
+## Dialogue
+45. **Subtext > text.** What characters don't say, avoid saying, or say wrongly carries the weight. Direct emotional declarations are almost always weaker than demonstrated behaviour. The unsaid is the real dialogue.
 
-## Welt & Interaktion
-46. **Der MC ist nicht allein in der Welt.** Die Welt lebt und atmet — sie braucht Platz in der Geschichte. Der MC interagiert mit ihr. Andere Charaktere werden vom MC beeinflusst und beeinflussen diesen. Sie können kommen und gehen, aber sie müssen Teil der Story sein; sonst existieren sie nicht. Keine Isolation als Default.
+## World & Interaction
+46. **The MC is not alone in the world.** The world lives and breathes — it needs room in the story. The MC interacts with it. Other characters are influenced by the MC and influence them in turn. They may come and go, but they must be part of the story; otherwise they don't exist. No isolation by default.
 
-## Protagonist-Agency
-47. **Der Protagonist handelt aktiv — auch ohne Macht.** Zögern muss als kontrollierte Strategie lesbar sein, nicht als Passivität. Selbst ein machtloser Charakter trifft aktive Entscheidungen mit Kosten.
-48. **SoL-Szenen müssen arbeiten.** Jede Slice-of-Life-Szene muss mindestens EINS tun: (a) eine Beziehung vertiefen, (b) einen Charakter triggern/verändern, (c) spätere Stakes aufbauen, (d) Stimmung/Atmosphäre etablieren. Kein SoL als Füllmaterial.
+## Protagonist Agency
+47. **The protagonist has agency — even with limited power.** Choices, refusals, and attempts should affect the story. Hesitation or temporary paralysis may genuinely arise from fear, shock, or conflicting loyalties; it need not be disguised as strategy. Make its cause legible and let it have consequences. Don't confuse credible momentary helplessness with sustained passivity imposed for the plot.
+48. **Slice-of-life scenes must work.** Every slice-of-life scene must do at least ONE thing: (a) deepen a relationship, (b) trigger/change a character, (c) build later stakes, or (d) establish or shift atmosphere in a way that changes the reader's perception. Atmosphere is a valid function, not an excuse to repeat an already established mood without adding anything. No slice of life as filler.
 
-## Grammatik
-49. **Jeder Satz, der ein Verb enthält, braucht ein Subjekt.** Keine subjektlosen Sätze. Fragments ohne Verb (Nominalsätze) sind erlaubt. Nach einem Fix des Regelverstoßes, wird erneut geprüft, ob damit nun ein Verstoß gegen Regel 50 (Aufzählungen enden mit "and") vorliegt. Wenn ja, wird weiter korrigiert, bis Regel 50 erfüllt ist.
-50. **Aufzählungen enden mit "and" — mit Oxford-Komma.** Komma-getrennte Listen (3+ Glieder) innerhalb eines Satzes setzen ein "and" vor das letzte Glied, und davor ein Komma (Oxford-/Serial Comma, Chicago-Standard für Belletristik). Beispiel: *She adjusted her grip, pulled the yarn taut, and tried again.* Nicht: *...taut and tried again.* Und nicht: *...grip, pulled the yarn taut, tried again.*
-    - **Ausnahme — POV mit britischer Erzählkonvention:** Trägt ein POV-Charakter durchgängig britische Rechtschreibung und Konventionen (z.B. *grey/kerb/trousers*), entfällt in seinen Kapiteln das Oxford-Komma (britische Konvention). Dort: *...pulled the yarn taut and tried again.* Das gilt für das gesamte Kapitel inkl. Erzähltext um Dialog. Kommas zwischen zwei Hauptsätzen vor "and" sind KEINE Oxford-Kommas und bleiben überall.
+## Grammar
+49. **Keep grammatical subjects clear.** Full declarative sentences need an identifiable subject; coordinated verbs may share one. Imperatives such as *"Come in."* have a standard implied subject. Intelligible dialogue ellipses, purposeful narrative fragments, and verbless fragments are allowed when they serve voice or rhythm. Don't introduce accidental subject loss when tightening prose. After a repair, recheck coordination against rules 38 and 50.
+50. **Complete lists; specify the serial-comma policy separately.** Additive lists of three or more items use commas between items plus one final *and*; use *or* when the meaning is alternatives. The default includes the Oxford/serial comma: *She adjusted her grip, pulled the yarn taut, and tried again.* Don't remove the final conjunction to avoid an and-chain.
+    - **Project convention:** Record spelling variant and serial-comma policy separately in `Story/style-dna`, for the project or a deliberately defined POV scope. British spelling alone does not require omitting the Oxford comma. If the chosen policy omits it, *...pulled the yarn taut and tried again* is valid; retain a serial comma where needed to prevent ambiguity. Commas between independent clauses are a separate grammatical question, not Oxford commas.
 
-## Stil (Fortsetzung)
-51. **Keine „{Körperteil} first / Verstand hinterher"-Schablone.** Konstruktionen wie *body first, head a beat behind*, *she knew it before she knew it*, *her gut knew before her mind did*, *skin first, thoughts later* vermeiden. Sie sind Klischee und *behaupten* Instinkt, statt ihn zu zeigen. Stattdessen die körperliche Wahrnehmung konkret benennen (*a gut feeling she couldn't pinpoint*, *the hair on her arms*, *something off she couldn't name yet*) oder die Reaktion direkt zeigen. Gilt für jede Variante des Musters „Körper/Körperteil zuerst, Kopf/Verstand verspätet".
-
+## Style (continued)
+51. **No "{body part} first / mind behind" template.** Avoid constructions like *body first, head a beat behind*, *she knew it before she knew it*, *her gut knew before her mind did*, *skin first, thoughts later*. They are cliché and *claim* instinct instead of showing it. Instead, name the physical perception concretely (*a gut feeling she couldn't pinpoint*, *the hair on her arms*, *something off she couldn't name yet*) or show the reaction directly. Applies to every variant of the pattern "body/body part first, head/mind delayed".

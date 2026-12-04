@@ -1,38 +1,37 @@
-## UntilTheEnd – Projektstruktur
+# Until the End — novel project
 
-Dieses Repository ist ein Romanprojekt.  
-Die Ordnerstruktur ist **kanonisch** und sollte in Prompts/Dokumenten genau so referenziert werden.
+XianXia / cultivation fantasy series about an immortal woman who only wants to die. The repository holds the main series (*Until the End*, 7 books), the *Origins* prequels, and the *TWoW* interlude, built on the [Writing template](https://github.com/DerGuru/Writing): plan from the ending backwards, write from approved scene cards, check and specifically improve every new chapter, then revise the whole book.
 
-## Kanonische Top-Level-Ordner
+## Working on a book
+1. In a new chat, read the active project record referenced in the [project instructions](.github/copilot-instructions.md) (currently *Origins 3: Hand and Sky*).
+2. To resume another book, adopt it with `/project-start <book>`; existing plans and chapters are registered, not replaced.
+3. Plan or change plans with `/outline` (idea passes propagate through every level).
+4. Chapters are written from the plan. QA, local repair, and recheck follow automatically before the next chapter.
+5. Use `/chapter-accept <chapter or candidate>` to accept a checked version. QA alone is not author approval.
+6. Go through section and book reviews, line editing, copy editing, and proofreading. Only then approve the exact source versions and compile them with `/kdp-prep`; the output format is checked once more.
 
-- `00 - General/` – Kernbibel (Konzept, Charaktere, Regeln, Weltbau, Meta-Outline)
-- `10 - Outlines/` – Beat-/Outline-Dateien + `SzenenOutlines/`
-- `20 - Chapters/` – ausgeschriebene Kapitel je Buchband
-- `30 - Feedbacks/` – externes/iteratives Feedback
-- `40 - WorkingStuff/` – Arbeitsdokumente, Prompts, Improvement-Tracking
-- `50 - KDP/` – Export/Publishing-Artefakte
-- `60 - Translation/` – Übersetzungsartefakte und Übersetzungsprompts
-- `Covers/` – Cover-Dateien
+New customizations may only become visible after starting a new chat.
 
-## Wichtige Pfade
+## Orientation
+| Location | Purpose |
+|---|---|
+| [Project instructions](.github/copilot-instructions.md) | Active project, roles, binding way of working |
+| [Core rules](.github/instructions/Core/) | General writing rules and prose craft |
+| [Story canon](.github/instructions/Story/) · [Characters](.github/instructions/Characters/) | UTE premise, world mechanics, series outline, Origins, style DNA, character models |
+| [Project workflow](.github/skills/project-start/workflow.md) | Status, version evidence, approval, and check timing |
+| [00 - General](<00 - General/>) | Reference material, not a second binding rule set |
+| [10 - Outlines](<10 - Outlines/>) | Per series/book: plans, project status, and registers |
+| [20 - Chapters](<20 - Chapters/>) | Registered main versions; file naming in its [readme](<20 - Chapters/readme.md>) |
+| [30 - Feedbacks](<30 - Feedbacks/>) | Reader and editorial feedback, audits |
+| [40 - WorkingStuff](<40 - WorkingStuff/>) | Reports, prompts, revision snapshots, and non-canonical style samples |
+| [50 - KDP](<50 - KDP/>) | Compiled and checked publication files, blurbs |
+| [60 - Translation](<60 - Translation/>) | Translations with a traceable source version |
+| `Covers/` | Cover files |
+| [99 - Archive](<99 - Archive/>) | Historical material; excluded by default |
 
-- Outlines: `10 - Outlines/`
-	- Haupt-Outlines: `1-Hook-Outline.md` bis `7-Resolution-Outline.md`
-	- Szenen: `10 - Outlines/SzenenOutlines/<buch>-<part>-Szenen.md`
-- Kapitel: `20 - Chapters/<BuchNr> - <Bandname>/`
-- Arbeits-/Prompt-Dateien: `40 - WorkingStuff/`
+## Continuing work and versions
+`<outlines>/<series>/<book>/Project.md` stores the next step, blockers, chapter order, main files, and version-bound checks.
 
-## Benennungsregeln (Kurz)
+`*_edited.md` and `*_rewritten.md` are candidates. They become the main version only after approval and a secured promotion. Old versions are preserved in revision snapshots. The export reads the chapter register, not simply all Markdown files in a folder.
 
-- Kapitelband-Ordner folgen der numerischen Sortierung (`20 - Chapters/1 - Kindle`, …)
-- 7PS-Outlines sind numerisch + Beat benannt (`1-Hook-Outline.md`, …, `7-Resolution-Outline.md`)
-- Kapiteldateien nutzen als **kanonischen Identifier** das Schema:
-	- `[Reiseabschnitt]-[Streckenabschnitt]-[Kapitel im Streckenabschnitt]`
-	- also: `X-Y-ZZ.md`
-	- Beispiel: `2-1-01.md`
-	- Begriffs-Mapping (Alias):
-		- `Reiseabschnitt = 7PS-Overall-Position`
-		- `Streckenabschnitt = 7PS-Position im Abschnitt`
-		- `Kapitel im Streckenabschnitt = Kapitelnummer`
-	- Mapping Reiseabschnitt: `1=Hook, 2=Plot Turn 1, 3=Pinch 1, 4=Midpoint, 5=Pinch 2, 6=Plot Turn 2, 7=Resolution`
-- Neue Pfadangaben in Dokumenten immer auf die 00/10/20/30/40/50/60-Struktur beziehen.
+Changes to the text or to relevant planning invalidate affected earlier checks. A green status is valid only for the file versions actually checked.

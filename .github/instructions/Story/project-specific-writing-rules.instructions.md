@@ -1,11 +1,11 @@
 ---
 description: 'Mandatory projektspezifische Schreibregeln für UTE — ergänzen die generischen Core-Regeln um Yuns retrospektive Erzählweise, Meta-Momente, das „Kein System im Text"-Gebot, Protagonist-Agency, SoL-Funktionen und den verbindlichen Reiseabschnitt-Ton-Canon.'
-applyTo: '**'
+applyTo: '20 - Chapters/**,10 - Outlines/**'
 ---
 
 # Writing Rules — UTE-spezifisch
 
-*Ergänzt `Core/writing-rules.instructions.md` (generisch). Bei Konflikt zwischen Regeln: den User fragen, welche im konkreten Fall Vorrang hat.*
+*Ergänzt `Core/writing-rules.instructions.md` und `Core/prose-craft.instructions.md` (generisch). Bei Konflikt zwischen Regeln: den User fragen, welche im konkreten Fall Vorrang hat.*
 
 ## Erinnerung & retrospektive Erzählweise
 - **Keine Flashbacks als Strukturmittel — Yun ERINNERT sich.** Erinnerung ist subjektiv, persönlich, durch die Gegenwart gefiltert. Ausnahmen: Erinnerungen dürfen allgemeine Motive klären; parallele Zeitlinien als bewusstes Stilmittel (z.B. *It*) sind erlaubt.
@@ -24,10 +24,10 @@ applyTo: '**'
 - In B6 (Twist): *„Ich bin es. Ich war es immer."* — **nicht** *„Ich bin das System."*
 
 ## Protagonist-Agency (Yun)
-- **Yun handelt aktiv — auch ohne offene Machtnutzung.** Zögern darf nie als Passivität wirken. Pro Part mindestens 2-3 aktive Nicht-Macht-Handlungen: soziale Manipulation (Infos streuen, Routen ändern), physische Grenzen setzen (Tiere fernhalten, Spuren löschen, Barrieren bauen), Entscheidungen mit Kosten (Hilfe = Risiko der Enttarnung). Zögern ist kontrollierte Strategie.
+- **Yun handelt aktiv — auch ohne offene Machtnutzung** (Core-Regel 47). Typische Nicht-Macht-Handlungen: soziale Manipulation (Infos streuen, Routen ändern), physische Grenzen setzen (Tiere fernhalten, Spuren löschen, Barrieren bauen), Entscheidungen mit Kosten (Hilfe = Risiko der Enttarnung). Planungs-Richtwert: mehrere solche Handlungen pro Part. Zögern darf Strategie sein oder echte Ursachen haben (Angst, Schock, Abklemmung); die Ursache muss lesbar sein und Folgen haben.
 
 ## SoL-Szenen (UTE-Funktionen)
-- Jede Slice-of-Life-Szene muss mindestens EINS tun: (a) Wei bindet sich (Beziehung/Verantwortung), (b) Yun wird getriggert (Erinnerungsfragment), (c) spätere Stakes werden aufgebaut (warum Weggehen nicht geht). Kein SoL als Füllmaterial.
+- Core-Regel 48 gilt (inkl. Atmosphäre als Funktion). UTE-typische Ausprägungen: (a) Wei bindet sich (Beziehung/Verantwortung), (b) Yun wird getriggert (Erinnerungsfragment), (c) spätere Stakes werden aufgebaut (warum Weggehen nicht geht). Kein SoL als Füllmaterial.
 
 ## Ton-Canon (Reiseabschnitte)
 - **Serien-Grundstimmung = warm-bittere Retrospektive.** Über alle Bücher: persönliche, bitter-süße Melancholie mit Wärme; die Erzählerin spricht aus innerer Annahme, nicht aus permanenter Selbstzerstörung.
