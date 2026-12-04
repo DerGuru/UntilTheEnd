@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` and `1-02-02` (2026-12-04); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01`, `1-02-02`, `1-03-03` (2026-12-04); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Canonical brief / plan: [03-HandAndSky.md](../03-HandAndSky.md) (§Z merge decisions take precedence; §0 fixed frame; §5 chapter plan; §6 continuity)
@@ -38,7 +38,7 @@
 |---|---|---|---|---|---|---|---|
 | 1 | 1-01-01 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-01-01.md` | accepted | CQ-1-01-01-1 | 1B696698ED1573344A85DF73456AEE1B987445066B0035D0CE5AE7BAB1A6E3D3 |  | accepted 2026-12-04 (author); snapshot `…/1-01-01/2026-12-04_accepted_1B696698/`; RR draft 1980492 = accepted text |
 | 2 | 1-02-02 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-02-02.md` | accepted | CQ-1-02-02-1 | A3106C2439BA28F8B2EA15DFC8B6FDBA6875E3A3905185CC2B63AD6EF1387048 |  | accepted 2026-12-04 (author); snapshot `…/1-02-02/2026-12-04_accepted_A3106C24/`; RR draft 2060199 = accepted text |
-| 3 | 1-03-03 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-03-03.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04; author edit "This one" 2026-12-04 |
+| 3 | 1-03-03 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-03-03.md` | accepted | CQ-1-03-03-1 | 81434F8D82048B7D0C7C35CD08EEA702434F155B227C971A524ABD950DCB59EF |  | accepted 2026-12-04 (author); snapshot `…/1-03-03/2026-12-04_accepted_81434F8D/`; RR draft 2060372 = accepted text |
 | 4 | 1-04-04 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-04-04.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 5 | 2-01-05 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-01-05.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
 | 6 | 2-02-06 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-02-06.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
@@ -301,3 +301,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
   - Note (no action): Mei shows no reaction to the burned guard; reads as intended numbness, the lord's "Next time … only the stone" carries the consequence.
 - Not accepted; author decisions on M1/M2 below.
 - Resolution 2026-12-04: M1 kept by author ("Yun ist im Jetzt, deshalb kann coins bleiben" — narrator's present-day vocabulary), author fixed agreement to "their sum". M2 applied: l.71 now "Beyond an arch, below the north wall, a hoarse man was shouting at forty others with spears."; 1-04-04 keeps the full description. Checkpoint `ae1edf3`; prior version `Revisions/HandAndSky/1-03-03/2026-12-04_pre-M2_E2693559/`. Recheck: chapter ending and 1-04-04 opening read together; no repetition, orientation intact. CQ-1-03-03-1 passed for SHA-256 81434F8D82048B7D0C7C35CD08EEA702434F155B227C971A524ABD950DCB59EF; no open findings.
+
+### Acceptance `1-03-03` (2026-12-04)
+- Author decision: "dann ist S 03 abgenommen, nach RR damit" (2026-12-04 16:08), after CQ-1-03-03-1 and the M2 fix.
+- Checkpoint commit `ee7cac0`; accepted SHA-256 81434F8D82048B7D0C7C35CD08EEA702434F155B227C971A524ABD950DCB59EF (equals the CQ-1-03-03-1 rechecked version); acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/1-03-03/2026-12-04_accepted_81434F8D/1-03-03.md` (hash verified).
+- Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline §6 continuity (lord, captain, burned guard, drill ground) matches.
+- Downstream: RR draft "Hand And Sky - 03" (2060372) created and verified (title with U+002D, 37/37 paragraphs identical). Book gates and release approval remain open.
