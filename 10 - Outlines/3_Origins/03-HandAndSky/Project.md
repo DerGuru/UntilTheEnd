@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01`, `1-02-02`, `1-03-03` (2026-12-04); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `1-04-04` (2026-12-04); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Canonical brief / plan: [03-HandAndSky.md](../03-HandAndSky.md) (§Z merge decisions take precedence; §0 fixed frame; §5 chapter plan; §6 continuity)
@@ -39,7 +39,7 @@
 | 1 | 1-01-01 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-01-01.md` | accepted | CQ-1-01-01-1 | 1B696698ED1573344A85DF73456AEE1B987445066B0035D0CE5AE7BAB1A6E3D3 |  | accepted 2026-12-04 (author); snapshot `…/1-01-01/2026-12-04_accepted_1B696698/`; RR draft 1980492 = accepted text |
 | 2 | 1-02-02 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-02-02.md` | accepted | CQ-1-02-02-1 | A3106C2439BA28F8B2EA15DFC8B6FDBA6875E3A3905185CC2B63AD6EF1387048 |  | accepted 2026-12-04 (author); snapshot `…/1-02-02/2026-12-04_accepted_A3106C24/`; RR draft 2060199 = accepted text |
 | 3 | 1-03-03 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-03-03.md` | accepted | CQ-1-03-03-1 | 81434F8D82048B7D0C7C35CD08EEA702434F155B227C971A524ABD950DCB59EF |  | accepted 2026-12-04 (author); snapshot `…/1-03-03/2026-12-04_accepted_81434F8D/`; RR draft 2060372 = accepted text |
-| 4 | 1-04-04 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-04-04.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04; author request "first post" 2026-12-04 |
+| 4 | 1-04-04 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-04-04.md` | accepted | CQ-1-04-04-2/-3 | 0385730D209AD559D22DF6552E019D4E685193793C6D32D4E102C4059327D3F2 |  | accepted 2026-12-04 (author); snapshot `…/1-04-04/2026-12-04_accepted_0385730D/`; RR draft 2060459 = accepted text |
 | 5 | 2-01-05 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-01-05.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
 | 6 | 2-02-06 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-02-06.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 7 | 2-03-07 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-03-07.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
@@ -346,3 +346,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
   - Trivial: trailing space after "on the shoulder." (l.64).
   - Note (no action unless intended otherwise): without "With his other hand" the reader may picture him taking his hand off Mei to touch the boy; both readings work.
 - Not accepted.
+
+### Acceptance `1-04-04` (2026-12-04)
+- Author decision: "Beides gefixt. HAS 04 abgenommen. Ab damit nach RR" (2026-12-04 16:39). The author restored "With his other hand … and the stylus moved." (both hands at once) and removed the trailing space; the file is byte-identical to the version passed in the CQ-1-04-04-2 resolution, with the author's removals checked in CQ-1-04-04-3.
+- Checkpoint commit `9258f56`; accepted SHA-256 0385730D209AD559D22DF6552E019D4E685193793C6D32D4E102C4059327D3F2; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/1-04-04/2026-12-04_accepted_0385730D/1-04-04.md` (hash verified).
+- Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline §6 continuity (drill master, body path, sleep, lord's hand, boy with clay) matches.
+- Downstream: RR draft "Hand And Sky - 04" (2060459) created and verified (title U+002D, 32/32 paragraphs identical). Book gates and release approval remain open.
