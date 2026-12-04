@@ -352,3 +352,10 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Checkpoint commit `9258f56`; accepted SHA-256 0385730D209AD559D22DF6552E019D4E685193793C6D32D4E102C4059327D3F2; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/1-04-04/2026-12-04_accepted_0385730D/1-04-04.md` (hash verified).
 - Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline §6 continuity (drill master, body path, sleep, lord's hand, boy with clay) matches.
 - Downstream: RR draft "Hand And Sky - 04" (2060459) created and verified (title U+002D, 32/32 paragraphs identical). Book gates and release approval remain open.
+
+### Continuity fix 2-01-05 (2026-12-04) — night at the scree
+- Author: "es wurde vorher etabliert, dass sie nachts ihr Body tempering macht" — "standing by it since dawn … she had seen no reason to be anywhere else" ignored the nightly scree from 1-04-04.
+- Change: "It was where the hand had left her the evening before. She had spent the night at the scree, as she spent every night, and at first light she had come back to the post because she could think of nowhere else to be." Also fixed the dangling "he" created by the author's cut of "before the lord did" → "By the time the lord came out …".
+- Checkpoint `0d8efcc` (author edit); prior version `Revisions/HandAndSky/2-01-05/2026-12-04_pre-night-fix_BF54A930/`.
+- Recheck: opening read through "He put his hand on her shoulder. 'South.'"; consistent with 1-04-04 (scree, no sleep since first frost). Chapter remains draft; no chapter QA recorded yet.
+- New SHA-256: `2-01-05` 2C84470AFCA051ED822BE380847B416737FDEF8BB27F6B7DFBFA85C01BEA263D.
