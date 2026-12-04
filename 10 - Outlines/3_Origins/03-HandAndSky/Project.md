@@ -338,3 +338,11 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
   - M3 l.57: he "came out past the latrines" to the scree, then "went on to the latrines" — direction slightly off. Suggestion: "went back to the latrines" (or the earlier "went to piss").
   - M4 l.64 (taste): "a grin spreading across his face" — stock phrase; first overt emotion of the lord (so far "something in his face eased"), softens the final beat. Options: "Good," he said, and grinned. / keep plain "Good," he said.
 - Not accepted.
+- Resolution CQ-1-04-04-2 (2026-12-04): M1 fixed by author. M2 applied: "By the hundredth—or the ten-thousandth, I don't remember—the stone did." (only em-dash pair in the book; genuine narrator interruption). M3 applied: "went back to the latrines". M4: author removed the grin and asked for an action instead; applied "\"Good,\" he said. With his other hand he touched the boy on the shoulder, and the stylus moved." (echo of 1-03-03, where his touch makes the stylus move after the cut; Mei is recorded like an asset). Checkpoint `7ccc1d5`; prior version `Revisions/HandAndSky/1-04-04/2026-12-04_pre-CQ2-fix_10EBA4F0/`. Recheck: changed lines read in context (stone sequence, drill master at the scree, final scene with boy present); no new contradiction. CQ-1-04-04-2 passed for SHA-256 0385730D209AD559D22DF6552E019D4E685193793C6D32D4E102C4059327D3F2; no open findings. Chapter remains draft.
+
+### CQ-1-04-04-3 (2026-12-04) — chapter QA 1-04-04 after further author edits
+- Scope: full chapter read in its current version (5C174811BCC16112D8C41AF71543050BF4902FAD0803A0F05ECB525ECD54FE57); author edits after 0385730D: "He found that out by testing it, as he tested everything." removed; "In the second month" removed from the split-cheek beat; ending now "\"Good,\" he said and touched the boy on the shoulder." + new paragraph "The stylus moved."
+- Result: **passed**. Removed lines lose nothing needed (the all-night test still shows the testing; the cheek beat sits between month one and "the third month"). The one-line "The stylus moved." lands harder as the final beat.
+  - Trivial: trailing space after "on the shoulder." (l.64).
+  - Note (no action unless intended otherwise): without "With his other hand" the reader may picture him taking his hand off Mei to touch the boy; both readings work.
+- Not accepted.
