@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `2-01-05` (2026-12-04); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `2-02-06` (2026-12-04); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -42,7 +42,7 @@
 | 3 | 1-03-03 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-03-03.md` | accepted | CQ-1-03-03-1 | 81434F8D82048B7D0C7C35CD08EEA702434F155B227C971A524ABD950DCB59EF |  | accepted 2026-12-04 (author); snapshot `…/1-03-03/2026-12-04_accepted_81434F8D/`; RR draft 2060372 = accepted text |
 | 4 | 1-04-04 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-04-04.md` | accepted | CQ-1-04-04-2/-3 | 0385730D209AD559D22DF6552E019D4E685193793C6D32D4E102C4059327D3F2 |  | accepted 2026-12-04 (author); snapshot `…/1-04-04/2026-12-04_accepted_0385730D/`; RR draft 2060459 = accepted text |
 | 5 | 2-01-05 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-01-05.md` | accepted | CQ-2-01-05-1 | 09C502F9629336B260787CCFEDA1EBA5F9A178268ECBAB7C19BCB750B3B1A00C |  | accepted 2026-12-04 (author); snapshot `…/2-01-05/2026-12-04_accepted_09C502F9/`; RR draft 2060969 = accepted text |
-| 6 | 2-02-06 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-02-06.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 6 | 2-02-06 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-02-06.md` | accepted | CQ-2-02-06-1 | FC863B0FE016737F0159B48A671C1FD17E3C5F05D06A21164E4E32B0B1B5E2C5 |  | accepted 2026-12-04 (author); snapshot `…/2-02-06/2026-12-04_accepted_FC863B0F/`; RR draft 2061295 = accepted text |
 | 7 | 2-03-07 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-03-07.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
 | 8 | 3-01-08 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-01-08.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 9 | 3-02-09 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-02-09.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
@@ -383,3 +383,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
   - Note (taste, l.~48): "A child ran out of one doorway with its hair alight." — "its" for a child; an earlier flow pass avoided "it" for a child. Option: "A small child ran out … hair alight."
   - Note (no action): gate scene "She set her feet in the stance. Her qi sank." — body path so far shown in the forearms (`1-04`); shoulder push reads as the same stance extended.
 - Not accepted.
+
+### Acceptance `2-02-06` (2026-12-04)
+- Author decision: "so lassen. abgenommen" (2026-12-04 23:02) — "its hair alight" stays unchanged (CQ-2-02-06-1 note resolved by author).
+- Checkpoint commit `27762a4`; accepted SHA-256 FC863B0FE016737F0159B48A671C1FD17E3C5F05D06A21164E4E32B0B1B5E2C5 (equals the CQ-2-02-06-1 version); acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/2-02-06/2026-12-04_accepted_FC863B0F/2-02-06.md` (hash verified).
+- Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline §6 continuity (barley town burned, tooth boy's death, "Mark it paid") matches.
+- Downstream (per project rule): RR draft "Hand And Sky - 06" (2061295) created and verified (title U+002D, 27/27 paragraphs identical). Book gates and release approval remain open.
