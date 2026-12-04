@@ -427,3 +427,17 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
   - Note (no action): "I could wait for the rest. But I'd rather not." gives no reason; reads as impatience and cost (flux, dicing, the dead), acceptable.
 - Strongest: the first-week attempt with "mortar pale on one face"; the lord's cold logic ("Let them take their city apart for me"); "Not the houses" in `3-02` gains meaning; the end dialogue leads straight into "He made her show him twice."; the frame beat (Xu Ran asks, the sound arrives after the force).
 - Not accepted.
+
+### Resolution CQ-3-01-08-1 F1 (2026-12-04) — variant B: daily attempts
+- Author chose B (she tries every day; `3-02-09` bridge timing moves later). Approved cross-chapter change.
+- `3-01-08`: "Every morning she crossed the bridge and put her fists to the plug. … By the next dawn it was a wall again, with stone in it that still had mortar pale on one face. Behind the wall the roofs came off the houses one by one, and the boy with the clay kept the count from the rise. In the third month the bridge came up, and nobody told her to wade the moat." (replaces the one-time attempt; the count of houses now has a cause and the end dialogue "half the houses must be down to their floors" is prepared). Comma fixed: "They flare, and his pen leaves a line across the page."
+- `3-02-09`: "The bridge over the moat had been pulled up in the third month." (was "in the first week"); the moat full of "the summer's dead" fits (dead thrown in from midsummer, bridge crossed until then).
+- Plan (`03-HandAndSky.md`, SHA-256 2A16884AD069A072E112D78A96F568AF5D0563F93A7FF41DABB7A19B8719CC88): §3.7 and the continuity row "Stadt des östlichen Königs" updated (daily attempts until the bridge is raised in month 3).
+- Checkpoint ``2066ac1``; prior versions ``Revisions/HandAndSky/3-01-08/2026-12-04_pre-daily-attempt_854C79C5/`` and ``…/3-02-09/2026-12-04_pre-daily-attempt_B9EDEB7D/``.
+- Recheck: gate scene → siege paragraph → orchard → end dialogue read in order; `3-02-09` opening (bridge, wading, "Not the houses", "made thin by four months") consistent; other chapters have no bridge/siege reference. CQ-3-01-08-1 F1 resolved for `3-01-08` SHA-256 132F4742F54CE8121074F9C9589EAA7E982CE8BF5E985BBAC90BE66C5A516E80; no open findings. `3-02-09` changed (SHA-256 D494500325CD378247DDEA881576A171169DF0BF8DBB0BCBCA1CE989EB937FA2), no chapter QA yet. Both chapters remain draft.
+
+### CQ-3-01-08-2 (2026-12-04) — chapter QA `3-01-08` after variant B
+- Scope: full chapter read in its current version (132F4742F54CE8121074F9C9589EAA7E982CE8BF5E985BBAC90BE66C5A516E80; identical to the state recorded after the F1 resolution), with the opening of `3-02-09` (bridge, wading, "Not the houses"). Five reader questions.
+- Result: **passed, no findings** (review only, no text changes). The cause chain is now complete: daily attempts → stones dropped and the plug re-piled from houses → "the roofs came off the houses one by one" → the boy's count → "half the houses must be down to their floors" → "I could wait for the rest. But I'd rather not." The bridge raised in the third month fits the moat full of "the summer's dead" and the wading in `3-02-09`.
+  - Note (no action): "In the third month" appears for the bridge and, later, for the orchard find; it reads as the same period (no daytime work → she finds the new figure at night). Intended synchrony is plausible; no link is stated and none is needed.
+- Not accepted. `3-02-09` opening checked only for the changed line; no chapter QA for `3-02-09` yet.
