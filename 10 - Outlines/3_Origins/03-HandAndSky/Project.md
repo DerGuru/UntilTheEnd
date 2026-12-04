@@ -39,7 +39,7 @@
 | 1 | 1-01-01 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-01-01.md` | accepted | CQ-1-01-01-1 | 1B696698ED1573344A85DF73456AEE1B987445066B0035D0CE5AE7BAB1A6E3D3 |  | accepted 2026-12-04 (author); snapshot `…/1-01-01/2026-12-04_accepted_1B696698/`; RR draft 1980492 = accepted text |
 | 2 | 1-02-02 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-02-02.md` | accepted | CQ-1-02-02-1 | A3106C2439BA28F8B2EA15DFC8B6FDBA6875E3A3905185CC2B63AD6EF1387048 |  | accepted 2026-12-04 (author); snapshot `…/1-02-02/2026-12-04_accepted_A3106C24/`; RR draft 2060199 = accepted text |
 | 3 | 1-03-03 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-03-03.md` | accepted | CQ-1-03-03-1 | 81434F8D82048B7D0C7C35CD08EEA702434F155B227C971A524ABD950DCB59EF |  | accepted 2026-12-04 (author); snapshot `…/1-03-03/2026-12-04_accepted_81434F8D/`; RR draft 2060372 = accepted text |
-| 4 | 1-04-04 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-04-04.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 4 | 1-04-04 | `20 - Chapters/03 - Origins/03 - Hand and Sky/1-04-04.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04; author request "first post" 2026-12-04 |
 | 5 | 2-01-05 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-01-05.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
 | 6 | 2-02-06 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-02-06.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 7 | 2-03-07 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-03-07.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
@@ -307,3 +307,18 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Checkpoint commit `ee7cac0`; accepted SHA-256 81434F8D82048B7D0C7C35CD08EEA702434F155B227C971A524ABD950DCB59EF (equals the CQ-1-03-03-1 rechecked version); acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/1-03-03/2026-12-04_accepted_81434F8D/1-03-03.md` (hash verified).
 - Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline §6 continuity (lord, captain, burned guard, drill ground) matches.
 - Downstream: RR draft "Hand And Sky - 03" (2060372) created and verified (title with U+002D, 37/37 paragraphs identical). Book gates and release approval remain open.
+
+### Author change 1-04-04 (2026-12-04) — the first post
+- Author: the exploding first post works only with qi; either make clear she simply had not stopped channelling it, or have the drill master ask for a full-strength strike.
+- Change (second option, with an echo of the first): the drill master points at the nearest post — "Now hit that. Everything you've got. I want to see what I'm working with." — "She gave it what she had given the wall." Post and spear explode; "Now half." — "She did not know where half was." Then the existing three broken spears and the stick. Echoes 1-03-03 ("It had not crossed her mind that there was a difference") and the lord's "where the stone ends"; consistent with "He did not ask what she was" and "as he tested everything".
+- Prior version `Revisions/HandAndSky/1-04-04/2026-12-04_pre-first-post_2883433A/` (chapter was clean at `2a77960`).
+- Recheck: opening through "Lighter" and the third-month passage ("It did not flare, as it did when she pushed it out") read together; no contradiction. Chapter remains draft; no RR draft yet.
+- New SHA-256: `1-04-04` A8B153D2FE6C0A8163E5D1F06554F1229E05C2DDD0B8576EED04716DF723A697.
+
+### CQ-1-04-04-1 (2026-12-04) — chapter QA 1-04-04
+- Scope: full chapter read in its current version (BEBD7C66266F6DD7489CEE330E177A57C26E5F66F464BAF6F26709C62AEF6392; includes the author's edit after A8B153D2: "She did not know where half was and soon after three more lay broken around her. After that …"), with the end of 1-03-03 and the opening of 2-01-05. Five reader questions, canon (form from others, power found herself; sleep displaced by night forms; body path), seasons (autumn arrival → winter → early spring → first warm day).
+- Result: **passed with one minor finding** (review only).
+  - M1 l.13 (author edit): "three more" has no clear noun (posts or spears? "lay broken" reads as posts, "stopped handing her spears" says spears); two independent clauses joined by "and" without comma; "soon after" + "After that" double. Suggestion: "She did not know where half was, and soon three more spears lay broken around her. After that he stopped handing her spears and handed her a stick."
+  - Note (no action): the drill master "looked at … for a while / for a long moment / for a long time" three times — reads as his habit.
+- Not accepted.
+- Resolution 2026-12-04: author revised l.13 to "She did not know where half was. Soon after, three more lay broken around her. After that he stopped handing her spears and handed her a stick." Recheck in context: split sentence fixes the comma; "three more" now follows "handed her another spear" and is confirmed by "stopped handing her spears" — reads as spears. "Soon after" / "After that" adjacent by author intent (deliberate repetition for a casual, offhand tone; confirmed 2026-12-04). CQ-1-04-04-1 passed for SHA-256 AD9B3012852810F160E12ADCD5B3B9D0EC3B617DF74FD97757DC8E71F0D6B934; no open findings.
