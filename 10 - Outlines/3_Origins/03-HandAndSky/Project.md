@@ -447,3 +447,19 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Checkpoint commit `25c5f5e` (also contains the `3-02-09` bridge-timing edit and plan rev 2); accepted SHA-256 132F4742F54CE8121074F9C9589EAA7E982CE8BF5E985BBAC90BE66C5A516E80; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/3-01-08/2026-12-04_accepted_132F4742/3-01-08.md` (hash verified).
 - Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline §3.7 and continuity rows updated in plan revision 2 and match the written text.
 - Downstream (per project rule): RR draft "Hand And Sky - 08" (2061356) created and verified (title U+002D, 30/30 paragraphs identical, accents intact). Book gates and release approval remain open.
+
+### Change `3-02-09` (2026-12-04) — reference to the UTE telling
+- Author question: is the siege mentioned in UTE? Found: UTE `6-5-05-33` (Blockfall memory, internal; Xu Ran sits beside her silently; "A siege that lasted four months until I walked through the gate … burning grain, wet stone, the sweetness of decay in summer heat"); in `7-4-10-38` she tells him only generally ("Armies. Cities. I was a very effective weapon."). The line "I have told you this before … You wrote it down then" did not match UTE as written.
+- Author decision: no rewrite to "I only thought it"; instead a reference that she told him shortly after she erased the sect members (UTE `6-5-04-32`: 139 cultivators "brushed away"; `6-5-05-33`: the empty field).
+- Change: "I have told you this before, in fewer words, not long after I emptied that field of a hundred and thirty-nine cultivators: a siege that lasted four months until I walked through the gate. You wrote it down then. …" (rest unchanged). The telling itself is off-page in UTE; it is now canon for the Origins frame that she told Xu Ran this short version shortly after `6-5-04-32` (before/around `6-5-06-34`).
+- Author edits kept as found: "three paces" (blood), "forty" (no "deep"). Checkpoint ``fbf1d51``; prior version ``Revisions/HandAndSky/3-02-09/2026-12-04_pre-ute-ref_F78F4606/``.
+- Recheck: the aside read in context (city on its knees → aside → lord rides in); no conflict with UTE text. Chapter remains draft; no chapter QA for `3-02-09` yet.
+- New SHA-256: `3-02-09` 94779B26258F59B48A3285CBF94B8D71F922AB1080BE7EABECBE1DA586DDFDB9.
+
+### CQ-3-02-09-1 (2026-12-04) — chapter QA `3-02-09`
+- Scope: full chapter read in its current version (94779B26258F59B48A3285CBF94B8D71F922AB1080BE7EABECBE1DA586DDFDB9), with the end of `3-01-08` and the opening of `3-03-10`; UTE `6-5-04-32` / `6-5-05-33` for the new aside; `1-03-03` (stone/wall), `2-03-07` (field-fire speech). Five reader questions.
+- Result: **passed, no findings** (review only, no text changes).
+  - Payoffs: `1-03-03` "Next time I'll want the stone. Only the stone." → "She had kept it to the gate, the earth, and the men. She had kept it to the stone." and "That is what I meant by the stone."; "Not the houses" → "the roofs beyond it, which had not burned"; `3-01-08` plan (ten paces, turn + breath, bridge raised in the third month, wading the moat "thick with the summer's dead").
+  - New aside: "not long after I emptied that field of a hundred and thirty-nine cultivators" matches UTE `6-5-04-32` (139 cultivators) and `6-5-05-33` (empty field, the same siege in the same words); "You wrote it down then" consistent with the author's decision that she told him a short version after the erasure (before the full telling in B7; `7-4-08-36` "a life I had never told anyone" still holds for the full life).
+  - Note (no action): "People knelt in the street because there was nothing else to do" echoes the trader's "because there's nothing else left to do" (`2-03-07`) — reads as deliberate.
+- Not accepted.
