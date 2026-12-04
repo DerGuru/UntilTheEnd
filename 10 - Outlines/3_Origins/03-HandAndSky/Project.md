@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `2-03-07` (2026-12-04); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `3-01-08` (2026-12-04); all other chapters draft (`3-02-09` carries one local edit, the bridge timing from plan rev 2, and has no chapter QA yet).
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -44,7 +44,7 @@
 | 5 | 2-01-05 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-01-05.md` | accepted | CQ-2-01-05-1 | 09C502F9629336B260787CCFEDA1EBA5F9A178268ECBAB7C19BCB750B3B1A00C |  | accepted 2026-12-04 (author); snapshot `…/2-01-05/2026-12-04_accepted_09C502F9/`; RR draft 2060969 = accepted text |
 | 6 | 2-02-06 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-02-06.md` | accepted | CQ-2-02-06-1 | FC863B0FE016737F0159B48A671C1FD17E3C5F05D06A21164E4E32B0B1B5E2C5 |  | accepted 2026-12-04 (author); snapshot `…/2-02-06/2026-12-04_accepted_FC863B0F/`; RR draft 2061295 = accepted text |
 | 7 | 2-03-07 | `20 - Chapters/03 - Origins/03 - Hand and Sky/2-03-07.md` | accepted | CQ-2-03-07-1 | 799310467FCDD7CA06DACF2185ED2AC3560E87FB400613503C62500E6FB9C3F3 |  | accepted 2026-12-04 (author); snapshot `…/2-03-07/2026-12-04_accepted_79931046/`; RR draft 2061306 = accepted text |
-| 8 | 3-01-08 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-01-08.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 8 | 3-01-08 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-01-08.md` | accepted | CQ-3-01-08-2 | 132F4742F54CE8121074F9C9589EAA7E982CE8BF5E985BBAC90BE66C5A516E80 |  | accepted 2026-12-04 (author); snapshot `…/3-01-08/2026-12-04_accepted_132F4742/`; RR draft 2061356 = accepted text |
 | 9 | 3-02-09 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-02-09.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
 | 10 | 3-03-10 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-03-10.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 11 | 3-04-11 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-04-11.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; plan rev 1 (§Z.7 B1); G-DEV-3 passed; scene-guide fix SG-1.2 2026-12-04; flow pass FL-2 2026-12-04 |
@@ -441,3 +441,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Result: **passed, no findings** (review only, no text changes). The cause chain is now complete: daily attempts → stones dropped and the plug re-piled from houses → "the roofs came off the houses one by one" → the boy's count → "half the houses must be down to their floors" → "I could wait for the rest. But I'd rather not." The bridge raised in the third month fits the moat full of "the summer's dead" and the wading in `3-02-09`.
   - Note (no action): "In the third month" appears for the bridge and, later, for the orchard find; it reads as the same period (no daytime work → she finds the new figure at night). Intended synchrony is plausible; no link is stated and none is needed.
 - Not accepted. `3-02-09` opening checked only for the changed line; no chapter QA for `3-02-09` yet.
+
+### Acceptance `3-01-08` (2026-12-04)
+- Author decision: "abgenommen" (2026-12-04 23:36) after CQ-3-01-08-2 (no findings).
+- Checkpoint commit `25c5f5e` (also contains the `3-02-09` bridge-timing edit and plan rev 2); accepted SHA-256 132F4742F54CE8121074F9C9589EAA7E982CE8BF5E985BBAC90BE66C5A516E80; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/3-01-08/2026-12-04_accepted_132F4742/3-01-08.md` (hash verified).
+- Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline §3.7 and continuity rows updated in plan revision 2 and match the written text.
+- Downstream (per project rule): RR draft "Hand And Sky - 08" (2061356) created and verified (title U+002D, 30/30 paragraphs identical, accents intact). Book gates and release approval remain open.
