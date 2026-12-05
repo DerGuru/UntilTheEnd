@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `3-04-11` (2026-12-04/05); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `3-05-12` (2026-12-04/05); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -48,7 +48,7 @@
 | 9 | 3-02-09 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-02-09.md` | accepted | CQ-3-02-09-1 | 94779B26258F59B48A3285CBF94B8D71F922AB1080BE7EABECBE1DA586DDFDB9 |  | accepted 2026-12-04 (author); snapshot `…/3-02-09/2026-12-04_accepted_94779B26/`; RR draft 2061407 = accepted text |
 | 10 | 3-03-10 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-03-10.md` | accepted | CQ-3-03-10-1 | C889BA67BC58E37EC74D7795844E3B0D9808BA2F826C123B4E1E7B8BDF238065 |  | accepted 2026-12-05 (author); snapshot `…/3-03-10/2026-12-05_accepted_C889BA67/`; RR draft 2061601 = accepted text |
 | 11 | 3-04-11 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-04-11.md` | accepted | CQ-3-04-11-3 | CBBF039BDF12D5029EDB1CC35663BCB11815113379CB4707DBDE9CA0FE2C90E2 |  | accepted 2026-12-05 (author); snapshot `…/3-04-11/2026-12-05_accepted_CBBF039B/`; RR draft 2064594 = accepted text |
-| 12 | 3-05-12 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-05-12.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
+| 12 | 3-05-12 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-05-12.md` | accepted | CQ-3-05-12-1 | 4273C115057DB4323AFEC655A56E478D02BF41D338E14D285FC5D23748C1E2F5 |  | accepted 2026-12-05 (author); snapshot `…/3-05-12/2026-12-05_accepted_4273C115/`; RR draft 2064596 = accepted text |
 | 13 | 3-06-13 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-06-13.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F8); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
 | 14 | 4-01-14 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-01-14.md` | draft |  |  |  | scene-guide fix SG-1.5 2026-12-04; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 15 | 4-02-15 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-02-15.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
@@ -530,3 +530,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
   - Strong: the third hand (boy of nine or ten in "a cloak that had been cut for a man" — the son's death is never stated, the reader infers it, as the plan wants: "die Hand wechselt, sie merkt es kaum"); "It was hot and a little damp. It weighed almost nothing." + the narrator's "I can still feel how damp it was"; "The ford" / "The ford" (the steward teaching the boy the gesture, the order has no crime, no reason); "She let him, because it was easier to stand still." (why she is in the middle of the knot); the area attack with its physical logic (flat bronze surface, jump, eardrums, steam); "Red hands went down with the rest." (no distinction between sides); the far bank throwing down spears "like a hard rain" ends the scene on the effect, not the killing. The cut "Most of them did." leaves the near bank's losses open, which suits "Red hands went down with the rest."
   - Note (no action): "the river below the ford ran red" here + `3-06-13` "By evening the river was running clear again above the gravel bar" — consistent.
 - Not accepted.
+
+### Acceptance `3-05-12` (2026-12-05)
+- Author decision: "abgenommen" (2026-12-05 22:39) after CQ-3-05-12-1 (no findings; author edits and the trim of the turn passage included).
+- Checkpoint commit `44579eb`; accepted SHA-256 4273C115057DB4323AFEC655A56E478D02BF41D338E14D285FC5D23748C1E2F5; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/3-05-12/2026-12-05_accepted_4273C115/3-05-12.md` (hash verified).
+- Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline 4.1 (area, the river) and the succession (third hand: the boy in the cloak cut for a man) match the written text.
+- Downstream (per project rule): RR draft "Hand And Sky - 12" (2064596) created and verified (title U+002D, 23/23 paragraphs identical, accents intact). Book gates and release approval remain open.
