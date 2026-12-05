@@ -483,3 +483,30 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Checkpoint commit `5485643`; accepted SHA-256 C889BA67BC58E37EC74D7795844E3B0D9808BA2F826C123B4E1E7B8BDF238065; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/3-03-10/2026-12-05_accepted_C889BA67/3-03-10.md` (hash verified).
 - Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline §6 continuity (five gifted, baker's boy with the thistle, "Don't burn my posts") matches.
 - Downstream (per project rule): RR draft "Hand And Sky - 10" (2061601) created and verified (title U+002D, 32/32 paragraphs identical, accents intact). Book gates and release approval remain open.
+
+### Change `3-04-11` (2026-12-05) — duration of the village campaign
+- Author: "warum?" on "The campaign stayed in the south for three more summers." Answer: no reason in text or plan; the span only serves plan 3.10 (the founder dies unnoticed). Author decision: the campaign takes more villages and towns in those three summers; the "many towns" of the opening can be different campaigns.
+- Changes: opening "There were other campaigns after the eastern king's city, each with its towns, but I won't give you all of them. … so I'll give you only one village, because it was small." (was "other towns … only the village"); l.27 "The campaign stayed in the south for three more summers. It took a dozen more villages and two walled towns, and Liè was sent into every one. When it came home, …". Author edits kept as found ("as always", "The campaign went south.").
+- Checkpoint ``59a5f7b``; prior version ``Revisions/HandAndSky/3-04-11/2026-12-05_pre-campaign_6806D5ED/``. Plan 3.9/3.10 and continuity rows unaffected (the village is still the first one of the campaign; "Somewhere in those three summers a rider must have come south" still fits).
+- Recheck: opening, the village scene, the return passage and the narrator aside "those three summers" read in order; no contradiction. Chapter remains draft; no chapter QA for `3-04-11` yet.
+- New SHA-256: `3-04-11` 4267CBEEABCF2A99A38EAF5D3498833D13F27587740772F7D8F127559453A3C6.
+
+### CQ-3-04-11-1 (2026-12-05) — chapter QA `3-04-11`
+- Scope: full chapter read in its current version (C5A191D47719DE903A7CAAC2472CD9659F93570B358017254409385A3D3EF025; author edits after 4267CBEE: "dozens more villages and several walled towns. Liè was sent into every one.", "When they came home", "already finished for some time", children "born while she was gone, but … fearful eyes watched her as she returned", dialogue "And after that?" / "Yes.", "All I can tell you, is that the hand got lighter.", "turned her toward"), with the end of `3-03-10` and the opening of `3-05-12`; outline 3.9/3.10. Five reader questions.
+- Result: **passed with one logic finding and three language points** (review only, no text changes).
+  - F1 (contradiction): l.29 "children in the streets who had not been born while she was gone" — says the opposite of the intended meaning. Children "not born while she was gone" were born before she left; the point is children born after she left ("who had not been born when she left"). Fix: "There were children in the streets who had not been born when she left, and somebody had told them what she was." (the added "fearful eyes watched her as she returned" can stay as a separate sentence: "Their eyes followed her up the street.").
+  - Language: "had been already finished for some time" → "had long been finished" / "had already been finished for some time"; "When they came home" (subject was "the campaign") → "When the army came home"; "All I can tell you, is that" → no comma ("All I can tell you is that the hand got lighter."); "and fearful eyes watched her" needs a comma/sentence break.
+  - Note (taste): "It took dozens more villages … Liè was sent into every one." is a good flat summary; it keeps the gore density to the single village (plan 3.9).
+- Strong: the cousin who is killed "while he was still explaining it"; the headman's open hands closing on her arm; "None of them had been needed."; the son's hand "as though he were not sure it would be allowed"; "The cousin?" / "Yes." / "And the village?" / "Yes." / "And after that?" / "Yes." (the third line, your addition, makes her yes a list of killings and the son's learning of the gesture); "Somewhere in those three summers a rider must have come south, and somebody must have told her. … the hand got lighter."; link to `3-05-12` (the son's war, the steward with the board of clay).
+- Not accepted.
+
+### CQ-3-04-11-2 (2026-12-05) — chapter QA `3-04-11` after author fixes
+- Scope: full chapter read in its current version (FC4821439AAF38349199820F92896FA2E43B676F73D9D5FEF2B96F3C6B94B81C; author edits after C5A191D4: "born when she left. Somebody had told them what she was and fearful eyes watched her as she returned.", "When the army came home", "had already been finished for some time", "All I can tell you is that the hand got lighter."), with `3-05-12` opening. Five reader questions.
+- Result: **passed, one trivial punctuation note** (review only, no text changes). F1 (children "born when she left") and the language points of CQ-3-04-11-1 are resolved.
+  - Note: l.29 "Somebody had told them what she was and fearful eyes watched her as she returned." — two independent clauses; comma before "and" ("…what she was, and fearful eyes watched her as she returned.") or full stop. Taste: "fearful eyes watched" is the only slightly stock phrase in the chapter.
+- Not accepted.
+
+### CQ-3-04-11-3 (2026-12-05) — chapter QA `3-04-11`, final
+- Scope: full chapter read in its current version (CBBF039BDF12D5029EDB1CC35663BCB11815113379CB4707DBDE9CA0FE2C90E2; sole change after CQ-3-04-11-2: comma in "Somebody had told them what she was, and fearful eyes watched her as she returned."); end checked against `3-05-12` opening.
+- Result: **passed, no findings** (review only, no text changes). All findings of CQ-3-04-11-1/-2 resolved. "fearful eyes watched" stays as the author's choice.
+- Not accepted.
