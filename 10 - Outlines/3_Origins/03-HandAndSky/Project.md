@@ -650,3 +650,10 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Checkpoint ``2cc891b``; prior version ``Revisions/HandAndSky/4-05-18/2026-12-05_pre-no-blankets_B605D3C7/``.
 - Recheck: chapter read from the evening in the ring to "She went down the mountain."; no leftover "blanket"; fire-making scene intact (cave back wall, flint). Chapter remains draft; no chapter QA for `4-05-18` yet. `4-04-17` acceptance unaffected (file unchanged).
 - New SHA-256: `4-05-18` 95CDB02C0B4E7C7EA43EBF0CDF7D4151D25103902917E8ED2F18AE6848C8C6C2.
+
+### Author change `4-05-18` (2026-12-05) — she notices her own nakedness
+- Author: when he comes out naked she notices that she is naked too, too exhausted to do anything about it; there is nothing there to do anything about it with; and it does not matter to her, in keeping with her numbness. This resolves open point (b) of the previous entry (how she is covered): she is not covered, the text now says so and why.
+- Change: new paragraph after the cup: "Watching him cross the ring, she noticed that she had nothing on either. She was too tired to do anything about it, and there was nothing left on the mountain to do it with. It did not seem to matter. It was a fact about the evening, like the rain." (echo of "She noticed that it was cold" in `4-04-17`).
+- Author edits found at the checkpoint ``e932247`` and kept: l.3/39 "multiple pieces" / "the pieces" (points (a) resolved), no tea leaves ("rough tea" only in the cup; the later pot scene no longer has leaves), "lump of something in the ashes that had almost turned to coal" (point (c) resolved). Prior version ``Revisions/HandAndSky/4-05-18/2026-12-05_pre-naked-beat_21CEC3AD/``.
+- Recheck: the passage between the cup and the cave fire read in order; no contradiction (blankets gone, tinder from the back of the cave). Chapter remains draft; no chapter QA for `4-05-18` yet.
+- New SHA-256: `4-05-18` 9B2F92D21C910E1134A57A0985A7357437D95E38122F49EC05972AFCEDF62E41.
