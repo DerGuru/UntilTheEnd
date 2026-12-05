@@ -614,3 +614,11 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Checkpoint commit `c8b0b2b`; accepted SHA-256 4354C5DD66B8D98210B0A9F1604A5E8EEDB13FA70AD89DA88CAF2055001DB190; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/4-03-16/2026-12-05_accepted_4354C5DD/4-03-16.md` (hash verified).
 - Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline P4 (the days: "What do you want?", "Who pointed you?", "What did you like? Before.") matches. Author notes left as written: "until she broke his wrist and dropped" (CQ note a), "Our fire".
 - Downstream (per project rule): RR draft "Hand And Sky - 16" (2064668) created and verified (title U+002D, 29/29 paragraphs identical, accents intact). Book gates and release approval remain open.
+
+### Author change `4-04-17` (2026-12-05) — her clothes burn too
+- Author: "ihre klamotten sind auch verbrannt" (the old man's robe burns off him in the heat scene; hers must as well, she is at the centre of it).
+- Change: "It went out of her into the ring around her and kept going. Her clothes went at the first breath, to ash, and she did not notice." and "She was lying on her back in a ring of white ash, with nothing on her. She did not remember lying down." Author edit kept as found: "He watched her, and said nothing." (comma).
+- Open follow-up (not changed, not requested): `4-05-18` never shows how she is covered during the three days (only the old man's blanket, a "second blanket" spread on the shelf to sit her on, and her walking away). Possible one-line fix: he wraps her in the second blanket, and on leaving she wears something of his or the blanket. Awaiting the author.
+- Checkpoint ``d235b62`` (state after the author's comma edit and the qi shell, hash F7B8E5D9…); prior version ``Revisions/HandAndSky/4-04-17/2026-12-05_pre-clothes_F7B8E5D9/``. (A first checkpoint ran in parallel with my edit and contained the new sentences; it was replaced before pushing.)
+- Recheck: the heat scene read from "She let go." to "I noticed that it was cold."; no repeat of "nothing" (the later "Then there was none" refers to qi). Chapter remains draft; no chapter QA for `4-04-17` yet.
+- New SHA-256: `4-04-17` 87C7980B9478D4329A980F3F1126FC2A979DFED59BC4A3E97AB23B6BE3A1DA0C.
