@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `5-01-19` (2026-12-04/06); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `5-02-20` (2026-12-04/06); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -56,7 +56,7 @@
 | 17 | 4-04-17 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-04-17.md` | accepted | CQ-4-04-17-1 | 8C3C32F447B8DE5B2318659676FE6CE7D39A5706CBB1F3D304ED02CE03B85035 |  | accepted 2026-12-05 (author, "erst mal abgenommen"); snapshot `…/4-04-17/2026-12-05_accepted_8C3C32F4/`; RR draft 2064690 = accepted text |
 | 18 | 4-05-18 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-05-18.md` | accepted | CQ-4-05-18-1 | 4180468E1FA3BA6882F65C5FC53125C37C3EA0E12435512A55860AF1051B7510 |  | accepted 2026-12-06 (author, "abgenommen"); snapshot `…/4-05-18/2026-12-06_accepted_4180468E/`; RR draft 2064744 = accepted text |
 | 19 | 5-01-19 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-01-19.md` | accepted | CQ-5-01-19-2 | 076056F1C522D6DFA86A6DB53138B7C7A427615AF9D98FC707ECC215C4EFEA81 |  | accepted 2026-12-06 (author, "abgenommen"); snapshot `…/5-01-19/2026-12-06_accepted_076056F1/`; RR draft 2064799 = accepted text; revised 2026-12-04 (G-DEV-1 F4), opening rewritten 2026-12-06 (robe, timeline) |
-| 20 | 5-02-20 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-02-20.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 20 | 5-02-20 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-02-20.md` | accepted | CQ-5-02-20-1 | D38EEE98F9EE7F2DEC34AF093064DA00FB6F1FBD5E44031A17DE1AC0F7FE67A3 |  | accepted 2026-12-06 (author, "abgenommen"); snapshot `…/5-02-20/2026-12-06_accepted_D38EEE98/`; RR draft 2064803 = accepted text |
 | 21 | 5-03-21 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-03-21.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F8); prior version in Revisions; plan rev 1 (§Z.7 B2); G-DEV-3 passed; flow pass FL-2 2026-12-04 |
 | 22 | 5-04-22 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-04-22.md` | draft |  |  |  | scene-guide fix SG-1.3 2026-12-04; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 23 | 5-05-23 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-05-23.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F2); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
@@ -728,3 +728,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Result: **passed, no blockers.** The turn is prepared: the child's weight (`5-01`) is carried through the walk back, the praise ""Well done"" plus the hand ""light, a hand on the back of a chair"" triggers the refusal; ""This time she did not turn"" lands because the book has established the hand turning her (`1-01`, `3-04`). Consequences hold: guards lay down spears and she lets them go, servants run ahead of her, the tablets baked hard, ash, ""Only the old wall of dressed stone"" matches `4-01`; `5-03` opens on the drill ground the next morning.
 - Observations (taste, not fixes): ""There was only ash left."" repeats ""By morning the house on the hill was ash"" two paragraphs earlier (the beat before ""Liè stood in it"" tolerates it; optional cut); ""without hurry"" echoes ""no reason to hurry"" in `5-01` (reads as a deliberate carry-over).
 - Strong: the dry-reeds sound; ""He fell back against the post. The post caught.""; she lets guards and servants go; the baked tablets with every mark still sharp; the flagstones ""where the first hand had found her""; ""Then she walked out through the gate.""
+
+### Acceptance `5-02-20` (2026-12-06)
+- Author decision: "abgenommen" (2026-12-06 00:45) on the current file; no chapter QA existed, so CQ-5-02-20-1 was run first (review only, passed, no blockers) and the chapter was accepted unchanged. Accepted SHA-256 D38EEE98F9EE7F2DEC34AF093064DA00FB6F1FBD5E44031A17DE1AC0F7FE67A3 (identical before checkpoint).
+- Checkpoint commit `19a80f9`; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/5-02-20/2026-12-06_accepted_D38EEE98/5-02-20.md` (hash verified).
+- RR draft: "Hand And Sky - 20", draft ID 2064803 (fiction 167806), 15 paragraphs, text length 1933 = source; not published.
+- Stale: no dependent translations or compiled outputs exist; G-LINE/G-COPY inputs for `5-02-20` changed.
