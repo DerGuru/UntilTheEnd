@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `4-04-17` (2026-12-04/05); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `4-05-18` (2026-12-04/06); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -54,7 +54,7 @@
 | 15 | 4-02-15 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-02-15.md` | accepted | CQ-4-02-15-1 | 7C169F2928D307E684E4737EF44AB00EE4007A846D8601524D3F2C6183340BC8 |  | accepted 2026-12-05 (author); snapshot `…/4-02-15/2026-12-05_accepted_7C169F29/`; RR draft 2064649 = accepted text |
 | 16 | 4-03-16 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-03-16.md` | accepted | CQ-4-03-16-1 | 4354C5DD66B8D98210B0A9F1604A5E8EEDB13FA70AD89DA88CAF2055001DB190 |  | accepted 2026-12-05 (author); snapshot `…/4-03-16/2026-12-05_accepted_4354C5DD/`; RR draft 2064668 = accepted text |
 | 17 | 4-04-17 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-04-17.md` | accepted | CQ-4-04-17-1 | 8C3C32F447B8DE5B2318659676FE6CE7D39A5706CBB1F3D304ED02CE03B85035 |  | accepted 2026-12-05 (author, "erst mal abgenommen"); snapshot `…/4-04-17/2026-12-05_accepted_8C3C32F4/`; RR draft 2064690 = accepted text |
-| 18 | 4-05-18 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-05-18.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 18 | 4-05-18 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-05-18.md` | accepted | CQ-4-05-18-1 | 4180468E1FA3BA6882F65C5FC53125C37C3EA0E12435512A55860AF1051B7510 |  | accepted 2026-12-06 (author, "abgenommen"); snapshot `…/4-05-18/2026-12-06_accepted_4180468E/`; RR draft 2064744 = accepted text |
 | 19 | 5-01-19 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-01-19.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
 | 20 | 5-02-20 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-02-20.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 21 | 5-03-21 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-03-21.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F8); prior version in Revisions; plan rev 1 (§Z.7 B2); G-DEV-3 passed; flow pass FL-2 2026-12-04 |
@@ -683,3 +683,10 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Not accepted.
 
 - Author decisions on CQ-4-05-18-1 (2026-12-06): F1 "It always is." stays cut here (reads awkwardly); the refrain will probably also be removed from `5-06`, `6-06`, `7-04` (open, author to edit). Q1 clothing: resolved in `5-01-19` (new robe taken in the next village, or villagers bring one before she enters the first village, or she does not care); `5-01-19` not yet edited. "and"-chain in "crunched and crumbled and tasted of smoke" stays (deliberate exception to rule 38). Optional points stay as written: "They shared it. She ate it…", "basked in it". Shrug cut stays (the shrug was Zhìwēng's, not hers); "basked in it" is deliberate: the first break in her numbness, and so far the only one, right after exhaustion and still with him. Current file hash after these edits: 4180468E1FA3BA6882F65C5FC53125C37C3EA0E12435512A55860AF1051B7510 (not yet QA-rechecked or accepted; l.39 still reads "third day,her").
+
+### Acceptance `4-05-18` (2026-12-06)
+- Author decision: "abgenommen" (2026-12-06 00:10) after CQ-4-05-18-1 and the author's decisions listed there. Accepted version = current file, SHA-256 4180468E1FA3BA6882F65C5FC53125C37C3EA0E12435512A55860AF1051B7510 (identical to the hash verified before the checkpoint).
+- Checkpoint commit `df99bd8`; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/4-05-18/2026-12-06_accepted_4180468E/4-05-18.md` (hash verified). Earlier snapshot `2026-12-05_pre-reorder_F12633C9/` kept.
+- RR draft: "Hand And Sky - 18", draft ID 2064744 (fiction 167806), 43 paragraphs, text length 5264 = source; not published.
+- Known leftovers accepted as is (author): typo "third day,her" (l.39, missing space) and "Until on the third day" fragment remain for G-COPY/G-PROOF; "It always is." deliberately cut (refrain in `5-06`, `6-06`, `7-04` may be removed by the author, open); clothing after the mountain to be solved in `5-01-19` (open, author).
+- Stale: no dependent translations or compiled outputs exist. G-LINE/G-COPY inputs for `4-05-18` changed (hash differs from the FL-2 tables above).
