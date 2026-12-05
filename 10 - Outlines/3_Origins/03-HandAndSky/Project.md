@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `3-06-13` (2026-12-04/05); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `4-01-14` (2026-12-04/05); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -50,7 +50,7 @@
 | 11 | 3-04-11 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-04-11.md` | accepted | CQ-3-04-11-3 | CBBF039BDF12D5029EDB1CC35663BCB11815113379CB4707DBDE9CA0FE2C90E2 |  | accepted 2026-12-05 (author); snapshot `…/3-04-11/2026-12-05_accepted_CBBF039B/`; RR draft 2064594 = accepted text |
 | 12 | 3-05-12 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-05-12.md` | accepted | CQ-3-05-12-1 | 4273C115057DB4323AFEC655A56E478D02BF41D338E14D285FC5D23748C1E2F5 |  | accepted 2026-12-05 (author); snapshot `…/3-05-12/2026-12-05_accepted_4273C115/`; RR draft 2064596 = accepted text |
 | 13 | 3-06-13 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-06-13.md` | accepted | CQ-3-06-13-1 | EC0CC53CEAB6CC8C91E3F65C29D8D3C0EC087C072E97EF363FF118BC2D237C7E |  | accepted 2026-12-05 (author); snapshot `…/3-06-13/2026-12-05_accepted_EC0CC53C/`; RR draft 2064600 = accepted text |
-| 14 | 4-01-14 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-01-14.md` | draft |  |  |  | scene-guide fix SG-1.5 2026-12-04; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 14 | 4-01-14 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-01-14.md` | accepted | CQ-4-01-14-1 | 48F2A7F1772D46DE212C3B0370A7526797EEC862EE0E807BFF47110E85E84004 |  | accepted 2026-12-05 (author); snapshot `…/4-01-14/2026-12-05_accepted_48F2A7F1/`; RR draft 2064609 = accepted text |
 | 15 | 4-02-15 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-02-15.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 16 | 4-03-16 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-03-16.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 17 | 4-04-17 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-04-17.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
@@ -566,3 +566,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
   - Strong: the time compression of the hands ("I can give you two more … After that I lose count" — the narrator's numbness shown as arithmetic); "the third post on that spot; the dark ring at its foot was the same ring"; "She was seldom needed now … Armies … would see her on the far side of a valley and start for home" (setup for `5-04-22`; fits her new role); the last hand "as he might have rested it on the back of a familiar chair" and "He had never needed to learn why anyone bothered" (the cut "had learned the reasons: he" makes the lord's logic inherited, not learned); the bare ring of trees as foreshadowing (climber → `7-02-36`); "It felt less like a man than like a place where a man had been sitting for a long time."; the two messengers ("Did he kneel?" / "He poured the tea, lord. He was sitting down the whole time."); the lord's "Remove it." with the hand found "still half turned toward his breakfast".
   - Note (no action): "two more" after the boy (hand 3) = the boy grown and his son; "The last of the hands" is the one after "I lose count", so the count stays vague on purpose.
 - Not accepted.
+
+### Acceptance `4-01-14` (2026-12-05)
+- Author decision: "abgenommen" (2026-12-05 22:57) after CQ-4-01-14-1 (no findings; author edits included).
+- Checkpoint commit `03e6b51`; accepted SHA-256 48F2A7F1772D46DE212C3B0370A7526797EEC862EE0E807BFF47110E85E84004; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/4-01-14/2026-12-05_accepted_48F2A7F1/4-01-14.md` (hash verified).
+- Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline P4 (foreshadowing: bare valley, "wanted something from the sky" → `7-02-36`) matches the written text.
+- Downstream (per project rule): RR draft "Hand And Sky - 14" (2064609) created and verified (title U+002D, 16/16 paragraphs identical, accents intact). Book gates and release approval remain open.
