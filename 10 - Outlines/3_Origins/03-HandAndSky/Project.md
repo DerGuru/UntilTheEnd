@@ -516,3 +516,17 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Checkpoint commit `4c40e1c`; accepted SHA-256 CBBF039BDF12D5029EDB1CC35663BCB11815113379CB4707DBDE9CA0FE2C90E2; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/3-04-11/2026-12-05_accepted_CBBF039B/3-04-11.md` (hash verified).
 - Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline 3.9/3.10 and continuity row "Das Dorf" match (the village is the first of the campaign; "dozens more villages and several walled towns" added in the 3-04-11 change entry).
 - Downstream (per project rule): RR draft "Hand And Sky - 11" (2064594) created and verified (title U+002D, 28/28 paragraphs identical, accents intact). Book gates and release approval remain open.
+
+### Author change `3-05-12` (2026-12-05) — trim the turn passage
+- Author: "zu viel" on "She had done the turn a thousand times by then, in a pear orchard, on a hillside, and at the gates of towns. She had always done it toward something. She had never done it all the way round. / She did it now."
+- Change: cut the first sentence (the list of places and the "thousand times", which restated what `3-01`/`3-02` already showed); kept "She had always done the turn toward something. She had never done it all the way round. / She did it now."
+- Checkpoint ``ecebd90`` (author edit "The next war began …"); prior version ``Revisions/HandAndSky/3-05-12/2026-12-05_pre-trim-turn_B036B84A/``.
+- Recheck: passage read from the three spears to "The air went hard."; the set-up for area (circle) vs. distance (gate) stays intact. Chapter remains draft; no chapter QA for `3-05-12` yet.
+- New SHA-256: `3-05-12` 9BD04052A1565C1160A92447E4A217FC22F2B419BACC73B6FDED65E6B76F73C5.
+
+### CQ-3-05-12-1 (2026-12-05) — chapter QA `3-05-12`
+- Scope: full chapter read in its current version (4273C115057DB4323AFEC655A56E478D02BF41D338E14D285FC5D23748C1E2F5; author edits after 9BD04052: "She had always done the turn toward something …" kept, "Their eardrums went, then …", "She pulled the spears out", "Most of them did." cut), with `3-04-11` (son's hand, steward/boy with the clay) and the opening of `3-06-13`; outline 4.1 (area: the river). Five reader questions.
+- Result: **passed, no findings** (review only, no text changes).
+  - Strong: the third hand (boy of nine or ten in "a cloak that had been cut for a man" — the son's death is never stated, the reader infers it, as the plan wants: "die Hand wechselt, sie merkt es kaum"); "It was hot and a little damp. It weighed almost nothing." + the narrator's "I can still feel how damp it was"; "The ford" / "The ford" (the steward teaching the boy the gesture, the order has no crime, no reason); "She let him, because it was easier to stand still." (why she is in the middle of the knot); the area attack with its physical logic (flat bronze surface, jump, eardrums, steam); "Red hands went down with the rest." (no distinction between sides); the far bank throwing down spears "like a hard rain" ends the scene on the effect, not the killing. The cut "Most of them did." leaves the near bank's losses open, which suits "Red hands went down with the rest."
+  - Note (no action): "the river below the ford ran red" here + `3-06-13` "By evening the river was running clear again above the gravel bar" — consistent.
+- Not accepted.
