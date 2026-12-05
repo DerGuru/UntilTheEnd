@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `3-03-10` (2026-12-04/05); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `3-04-11` (2026-12-04/05); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -47,7 +47,7 @@
 | 8 | 3-01-08 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-01-08.md` | accepted | CQ-3-01-08-2 | 132F4742F54CE8121074F9C9589EAA7E982CE8BF5E985BBAC90BE66C5A516E80 |  | accepted 2026-12-04 (author); snapshot `…/3-01-08/2026-12-04_accepted_132F4742/`; RR draft 2061356 = accepted text |
 | 9 | 3-02-09 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-02-09.md` | accepted | CQ-3-02-09-1 | 94779B26258F59B48A3285CBF94B8D71F922AB1080BE7EABECBE1DA586DDFDB9 |  | accepted 2026-12-04 (author); snapshot `…/3-02-09/2026-12-04_accepted_94779B26/`; RR draft 2061407 = accepted text |
 | 10 | 3-03-10 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-03-10.md` | accepted | CQ-3-03-10-1 | C889BA67BC58E37EC74D7795844E3B0D9808BA2F826C123B4E1E7B8BDF238065 |  | accepted 2026-12-05 (author); snapshot `…/3-03-10/2026-12-05_accepted_C889BA67/`; RR draft 2061601 = accepted text |
-| 11 | 3-04-11 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-04-11.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; plan rev 1 (§Z.7 B1); G-DEV-3 passed; scene-guide fix SG-1.2 2026-12-04; flow pass FL-2 2026-12-04 |
+| 11 | 3-04-11 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-04-11.md` | accepted | CQ-3-04-11-3 | CBBF039BDF12D5029EDB1CC35663BCB11815113379CB4707DBDE9CA0FE2C90E2 |  | accepted 2026-12-05 (author); snapshot `…/3-04-11/2026-12-05_accepted_CBBF039B/`; RR draft 2064594 = accepted text |
 | 12 | 3-05-12 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-05-12.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
 | 13 | 3-06-13 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-06-13.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F8); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
 | 14 | 4-01-14 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-01-14.md` | draft |  |  |  | scene-guide fix SG-1.5 2026-12-04; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
@@ -510,3 +510,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Scope: full chapter read in its current version (CBBF039BDF12D5029EDB1CC35663BCB11815113379CB4707DBDE9CA0FE2C90E2; sole change after CQ-3-04-11-2: comma in "Somebody had told them what she was, and fearful eyes watched her as she returned."); end checked against `3-05-12` opening.
 - Result: **passed, no findings** (review only, no text changes). All findings of CQ-3-04-11-1/-2 resolved. "fearful eyes watched" stays as the author's choice.
 - Not accepted.
+
+### Acceptance `3-04-11` (2026-12-05)
+- Author decision: "abgenommen" (2026-12-05 22:31) after CQ-3-04-11-3 (no findings).
+- Checkpoint commit `4c40e1c`; accepted SHA-256 CBBF039BDF12D5029EDB1CC35663BCB11815113379CB4707DBDE9CA0FE2C90E2; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/3-04-11/2026-12-05_accepted_CBBF039B/3-04-11.md` (hash verified).
+- Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline 3.9/3.10 and continuity row "Das Dorf" match (the village is the first of the campaign; "dozens more villages and several walled towns" added in the 3-04-11 change entry).
+- Downstream (per project rule): RR draft "Hand And Sky - 11" (2064594) created and verified (title U+002D, 28/28 paragraphs identical, accents intact). Book gates and release approval remain open.
