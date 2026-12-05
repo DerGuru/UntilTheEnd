@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `4-01-14` (2026-12-04/05); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `4-02-15` (2026-12-04/05); all other chapters draft (`4-04-17` carries one local edit, the qi shell, and has no chapter QA yet).
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -51,7 +51,7 @@
 | 12 | 3-05-12 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-05-12.md` | accepted | CQ-3-05-12-1 | 4273C115057DB4323AFEC655A56E478D02BF41D338E14D285FC5D23748C1E2F5 |  | accepted 2026-12-05 (author); snapshot `…/3-05-12/2026-12-05_accepted_4273C115/`; RR draft 2064596 = accepted text |
 | 13 | 3-06-13 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-06-13.md` | accepted | CQ-3-06-13-1 | EC0CC53CEAB6CC8C91E3F65C29D8D3C0EC087C072E97EF363FF118BC2D237C7E |  | accepted 2026-12-05 (author); snapshot `…/3-06-13/2026-12-05_accepted_EC0CC53C/`; RR draft 2064600 = accepted text |
 | 14 | 4-01-14 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-01-14.md` | accepted | CQ-4-01-14-1 | 48F2A7F1772D46DE212C3B0370A7526797EEC862EE0E807BFF47110E85E84004 |  | accepted 2026-12-05 (author); snapshot `…/4-01-14/2026-12-05_accepted_48F2A7F1/`; RR draft 2064609 = accepted text |
-| 15 | 4-02-15 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-02-15.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 15 | 4-02-15 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-02-15.md` | accepted | CQ-4-02-15-1 | 7C169F2928D307E684E4737EF44AB00EE4007A846D8601524D3F2C6183340BC8 |  | accepted 2026-12-05 (author); snapshot `…/4-02-15/2026-12-05_accepted_7C169F29/`; RR draft 2064649 = accepted text |
 | 16 | 4-03-16 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-03-16.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 17 | 4-04-17 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-04-17.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 18 | 4-05-18 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-05-18.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
@@ -595,3 +595,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - `4-02-15`: "He looked at it too, with his one eye. The other was shut and weeping blood. / \"Sorry about that,\" he said. \"You'll grow another. I've had to. It took me a season.\""; noon turn: "…with his robe smoking and his face and hands blistered. He did not tend them."; dusk: "The eye she had put her thumb into had come open again, red and swollen." Consistent with the palm catch and the qi shell in `4-04-17`.
 - Checkpoint ``d043c84`` (tree state before this edit: CQ-4-02-15-1 version); prior version ``Revisions/HandAndSky/4-02-15/2026-12-05_pre-body-fix_A0CE207A/``.
 - Recheck: the day (palm → chest → arm/eye → noon turn → afternoon → dusk) read in order; no contradiction with `4-03-16` (her slower mending), `4-04-17` (qi shell) or `4-05-18`. `4-04-17` still without chapter QA. CQ-4-02-15-1 passed for SHA-256 7C169F2928D307E684E4737EF44AB00EE4007A846D8601524D3F2C6183340BC8; no open findings.
+
+### Acceptance `4-02-15` (2026-12-05)
+- Author decision: "15 abgenommen" (2026-12-05 23:15) after CQ-4-02-15-1 and its F1 resolution (the version rechecked in the resolution entry).
+- Checkpoint commit `199f5d1` (also contains the `4-04-17` qi-shell edit and Project.md entries); accepted SHA-256 7C169F2928D307E684E4737EF44AB00EE4007A846D8601524D3F2C6183340BC8; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/4-02-15/2026-12-05_accepted_7C169F29/4-02-15.md` (hash verified).
+- Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline 4.x (first day, name question) matches. Canon follow-up still pending the author's decision: `zhiweng.instructions.md` / `Backstory_Yun_Zhiweng.md` wording "Er regeneriert" (classical, qi-based recovery now shown in the text).
+- Downstream (per project rule): RR draft "Hand And Sky - 15" (2064649) created and verified (title U+002D, 35/35 paragraphs identical, accents intact). Book gates and release approval remain open.
