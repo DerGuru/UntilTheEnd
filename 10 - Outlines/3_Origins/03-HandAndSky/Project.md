@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `3-05-12` (2026-12-04/05); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `3-06-13` (2026-12-04/05); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -49,7 +49,7 @@
 | 10 | 3-03-10 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-03-10.md` | accepted | CQ-3-03-10-1 | C889BA67BC58E37EC74D7795844E3B0D9808BA2F826C123B4E1E7B8BDF238065 |  | accepted 2026-12-05 (author); snapshot `…/3-03-10/2026-12-05_accepted_C889BA67/`; RR draft 2061601 = accepted text |
 | 11 | 3-04-11 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-04-11.md` | accepted | CQ-3-04-11-3 | CBBF039BDF12D5029EDB1CC35663BCB11815113379CB4707DBDE9CA0FE2C90E2 |  | accepted 2026-12-05 (author); snapshot `…/3-04-11/2026-12-05_accepted_CBBF039B/`; RR draft 2064594 = accepted text |
 | 12 | 3-05-12 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-05-12.md` | accepted | CQ-3-05-12-1 | 4273C115057DB4323AFEC655A56E478D02BF41D338E14D285FC5D23748C1E2F5 |  | accepted 2026-12-05 (author); snapshot `…/3-05-12/2026-12-05_accepted_4273C115/`; RR draft 2064596 = accepted text |
-| 13 | 3-06-13 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-06-13.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F8); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
+| 13 | 3-06-13 | `20 - Chapters/03 - Origins/03 - Hand and Sky/3-06-13.md` | accepted | CQ-3-06-13-1 | 878829180BAD2CDBAD34D54A3BAF44E84F6FB76D6B1036501D17DA2991DAD51F |  | accepted 2026-12-05 (author); snapshot `…/3-06-13/2026-12-05_accepted_87882918/`; RR draft 2064600 = accepted text |
 | 14 | 4-01-14 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-01-14.md` | draft |  |  |  | scene-guide fix SG-1.5 2026-12-04; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 15 | 4-02-15 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-02-15.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 16 | 4-03-16 | `20 - Chapters/03 - Origins/03 - Hand and Sky/4-03-16.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F4); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
@@ -551,3 +551,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
   - M2 (taste, l.21): "stood at the waterline with the others, waiting on the captains' count, and she watched his head come round" — the cause of his head turning (her laughter) is no longer stated, since "heard her" was cut; it follows from the preceding paragraph, so the effect reads as intended. If the author wants the link explicit: "…and at her laugh she watched his head come round" or restore "heard her".
   - Strong: the aftermath as a physical landscape (scorched half-circles, rings thicker toward the edge, a third smell "like the air after lightning"); "the hums … had gone out one circle at a time, and the weight had gone with them" (the numbing becomes lightness, then the laugh, plan 4.2: "Lachen"); the soldier mini-scene (the neighbor looks at his feet, later holds the shield, no comment) shows the reaction of her own side with no narrated emotion; the cut of "She could not have said when that was." is right (the telling aside would have explained the laugh's end); the frame (the ink drop falling, "He does not blot it", the stick laid on the fire, "Yun waits until the sound of the pen is steady") is the quietest and best frame beat of the book so far.
 - Not accepted.
+
+### Acceptance `3-06-13` (2026-12-05)
+- Author decision: "abgenommen" (2026-12-05 22:48) after CQ-3-06-13-1. M1 (trailing space after "It was done. " in the file) and M2 (cause of the soldier's head turn left implicit) not changed by the author; the file is accepted as QA'd (the trailing space does not reach RR, the pasted paragraph is trimmed).
+- Checkpoint commit `413ee79`; accepted SHA-256 878829180BAD2CDBAD34D54A3BAF44E84F6FB76D6B1036501D17DA2991DAD51F; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/3-06-13/2026-12-05_accepted_87882918/3-06-13.md` (hash verified).
+- Registers: no separate `Knowledge.md` / `Timeline.md` / `Promises.md`; outline 4.1/4.2 (the ford, the laugh) match the written text.
+- Downstream (per project rule): RR draft "Hand And Sky - 13" (2064600) created and verified (title U+002D, 21/21 paragraphs identical, accents intact). Book gates and release approval remain open. Copy-edit (G-COPY) will pick up the trailing space.
