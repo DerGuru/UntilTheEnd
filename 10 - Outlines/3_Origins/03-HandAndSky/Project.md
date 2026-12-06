@@ -768,3 +768,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Scope: full chapter (SHA-256 9D70C3CF820CC4140824DC33746E102D296F617A94088C49E1AD49101B6AC36C; diff to checkpoint `28b621d` = only my F4 edit; the author's lines 5 and 7 were not changed since CQ-5-04-22-1's follow-up, possibly unsaved edits in the editor).
 - Result: content passed; F1, F3(partly) and F4 resolved. **Open (language, small):** l.5 ""the first time of her aimless walking"" → ""in""; l.7 ""There were voices, too. This is the first I remember, which by now is not quite the same as the first, but close enough."" has no antecedent for ""the first I remember"" and repeats ""voices"" from l.9; the stick link to `5-03-21` is not taken up (author's choice). Optional: ""She heard flails when she was about to enter a valley"" while she is ""on a ridge above"" (reads fine).
 - Not accepted.
+
+### CQ-5-04-22-3 (2026-12-06 21:58) — chapter QA recheck `5-04-22`
+- Scope: full chapter (SHA-256 F51ADADE3B559970D637352429D6554ED0C88B004860A0E80BF2787E049CAA3B). Author edits since CQ-5-04-22-2: ""There were voices, too."" moved into the second paragraph, ""the first time in her aimless walking"", frame line ""This is the first I remember sitting down, which by now is not quite the same as the first, but close enough."" My F4 edit (""Some lay moaning where they had fallen. A few did not move at all."") had been overwritten by the author's save (editor buffer) and was re-applied once (checkpoint `2947611`).
+- Result: **passed, no open findings.** Language points of CQ-5-04-22-1/-2 resolved; the frame line now has an antecedent (sitting down); stick link to `5-03-21` dropped by the author's choice. Survivors: most alive, a few open, one man in the stream.
+- Observations: ""voices"" appears in l.5 and again in l.9 (""She heard voices, then more voices""): reads as the first sound from the ridge and then the men coming out, fine.
+- Not accepted.
