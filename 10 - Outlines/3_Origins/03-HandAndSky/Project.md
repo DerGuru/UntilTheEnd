@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `5-03-21` (2026-12-04/06); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `5-04-22` (2026-12-04/06); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -58,7 +58,7 @@
 | 19 | 5-01-19 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-01-19.md` | accepted | CQ-5-01-19-2 | 076056F1C522D6DFA86A6DB53138B7C7A427615AF9D98FC707ECC215C4EFEA81 |  | accepted 2026-12-06 (author, "abgenommen"); snapshot `…/5-01-19/2026-12-06_accepted_076056F1/`; RR draft 2064799 = accepted text; revised 2026-12-04 (G-DEV-1 F4), opening rewritten 2026-12-06 (robe, timeline) |
 | 20 | 5-02-20 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-02-20.md` | accepted | CQ-5-02-20-1 | D38EEE98F9EE7F2DEC34AF093064DA00FB6F1FBD5E44031A17DE1AC0F7FE67A3 |  | accepted 2026-12-06 (author, "abgenommen"); snapshot `…/5-02-20/2026-12-06_accepted_D38EEE98/`; RR draft 2064803 = accepted text |
 | 21 | 5-03-21 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-03-21.md` | accepted | CQ-5-03-21-1 | 1743655E5A9D7FFEAB6CD62DD24D41172FB5AEC619497F692ACB188BE91B76EF |  | accepted 2026-12-06 (author, "abgenommen"); snapshot `…/5-03-21/2026-12-06_accepted_1743655E/`; RR draft 2064817 = accepted text; revised 2026-12-04 (G-DEV-1 F8); prior version in Revisions; plan rev 1 (§Z.7 B2); G-DEV-3 passed; flow pass FL-2 2026-12-04 |
-| 22 | 5-04-22 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-04-22.md` | draft |  |  |  | scene-guide fix SG-1.3 2026-12-04; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 22 | 5-04-22 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-04-22.md` | accepted | CQ-5-04-22-3 | F51ADADE3B559970D637352429D6554ED0C88B004860A0E80BF2787E049CAA3B |  | accepted 2026-12-06 (author, "abgenommen"); snapshot `…/5-04-22/2026-12-06_accepted_F51ADADE/`; RR draft 2068284 = accepted text; scene-guide fix SG-1.3 2026-12-04; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 23 | 5-05-23 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-05-23.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F2); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 24 | 5-06-24 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-06-24.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 25 | 5-07-25 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-07-25.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F6); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
@@ -774,3 +774,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Result: **passed, no open findings.** Language points of CQ-5-04-22-1/-2 resolved; the frame line now has an antecedent (sitting down); stick link to `5-03-21` dropped by the author's choice. Survivors: most alive, a few open, one man in the stream.
 - Observations: ""voices"" appears in l.5 and again in l.9 (""She heard voices, then more voices""): reads as the first sound from the ridge and then the men coming out, fine.
 - Not accepted.
+
+### Acceptance `5-04-22` (2026-12-06)
+- Author decision: "abgenommen" (2026-12-06 21:57) after CQ-5-04-22-1…-3. Accepted SHA-256 F51ADADE3B559970D637352429D6554ED0C88B004860A0E80BF2787E049CAA3B (identical to the QA'd hash of CQ-5-04-22-3; survivors edit confirmed on disk).
+- Checkpoint commit `e1c9ed5`; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/5-04-22/2026-12-06_accepted_F51ADADE/5-04-22.md` (hash verified).
+- RR draft: "Hand And Sky - 22", draft ID 2068284 (fiction 167806), 31 paragraphs, text length 6342 = source; not published.
+- Stale: no dependent translations or compiled outputs exist; G-LINE/G-COPY inputs for `5-04-22` changed.
