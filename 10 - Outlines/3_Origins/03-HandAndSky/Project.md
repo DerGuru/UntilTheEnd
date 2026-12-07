@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `5-04-22` (2026-12-04/06); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `5-05-23` (2026-12-04/07); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -59,7 +59,7 @@
 | 20 | 5-02-20 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-02-20.md` | accepted | CQ-5-02-20-1 | D38EEE98F9EE7F2DEC34AF093064DA00FB6F1FBD5E44031A17DE1AC0F7FE67A3 |  | accepted 2026-12-06 (author, "abgenommen"); snapshot `…/5-02-20/2026-12-06_accepted_D38EEE98/`; RR draft 2064803 = accepted text |
 | 21 | 5-03-21 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-03-21.md` | accepted | CQ-5-03-21-1 | 1743655E5A9D7FFEAB6CD62DD24D41172FB5AEC619497F692ACB188BE91B76EF |  | accepted 2026-12-06 (author, "abgenommen"); snapshot `…/5-03-21/2026-12-06_accepted_1743655E/`; RR draft 2064817 = accepted text; revised 2026-12-04 (G-DEV-1 F8); prior version in Revisions; plan rev 1 (§Z.7 B2); G-DEV-3 passed; flow pass FL-2 2026-12-04 |
 | 22 | 5-04-22 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-04-22.md` | accepted | CQ-5-04-22-3 | F51ADADE3B559970D637352429D6554ED0C88B004860A0E80BF2787E049CAA3B |  | accepted 2026-12-06 (author, "abgenommen"); snapshot `…/5-04-22/2026-12-06_accepted_F51ADADE/`; RR draft 2068284 = accepted text; scene-guide fix SG-1.3 2026-12-04; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
-| 23 | 5-05-23 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-05-23.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F2); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 23 | 5-05-23 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-05-23.md` | accepted | CQ-5-05-23-3 | 275103ADA2CA39A4653C3639BCD25C91A951A822AC794A8017695E8AF3DCC5BA |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/5-05-23/2026-12-07_accepted_275103AD/`; RR draft 2071739 = accepted text; kill motivated 2026-12-07 (author); revised 2026-12-04 (G-DEV-1 F2); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 24 | 5-06-24 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-06-24.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 25 | 5-07-25 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-07-25.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F6); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 26 | 5-08-26 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-08-26.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
@@ -807,3 +807,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Scope: full chapter reread (SHA-256 275103ADA2CA39A4653C3639BCD25C91A951A822AC794A8017695E8AF3DCC5BA; only change vs. CQ-5-05-23-2: ""She looked at it and tilted her head."" → ""She tilted her head."").
 - Result: **passed, no findings.** The repetition of ""looked/looking"" noted in CQ-5-05-23-2 is gone (""kept looking at it"" now continues the look from ""It was beautiful"").
 - Not accepted; awaiting author.
+
+### Acceptance `5-05-23` (2026-12-07)
+- Author decision: "abgenommen" (2026-12-07 21:33) after CQ-5-05-23-1…-3. Accepted SHA-256 275103ADA2CA39A4653C3639BCD25C91A951A822AC794A8017695E8AF3DCC5BA (identical to the QA'd hash of CQ-5-05-23-3).
+- Checkpoint commit `3cc2cbc`; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/5-05-23/2026-12-07_accepted_275103AD/5-05-23.md` (hash verified). Pre-edit snapshot `2026-12-07_pre-motivation_5A64E2EE/` kept.
+- RR draft: "Hand And Sky - 23", draft ID 2071739 (fiction 167806), 20 paragraphs, text length 3795 = source; not published.
+- Stale: no dependent translations or compiled outputs exist; G-LINE/G-COPY inputs for `5-05-23` changed.
