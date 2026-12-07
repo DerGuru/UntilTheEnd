@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `6-01-28` (2026-12-04/07); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `6-02-29` (2026-12-04/08); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -65,7 +65,7 @@
 | 26 | 5-08-26 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-08-26.md` | accepted | CQ-5-08-26-2 | 973BC40EFEEA79C4B0ADE098FF428A0B0B861C22546A76A5E05541769217FA8C |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/5-08-26/2026-12-07_accepted_973BC40E/`; RR draft 2072211 = accepted text; reworked 2026-12-07 (stick, aside scene, marks, frame; author); flow pass FL-2 2026-12-04 |
 | 27 | 5-09-27 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-09-27.md` | accepted | CQ-5-09-27-1 | E3F9899D37F15A2CA3056CC608069F09145486C7847F1D5657F936535850870A |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/5-09-27/2026-12-07_accepted_E3F9899D/`; RR draft 2072222 = accepted text; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 28 | 6-01-28 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-01-28.md` | accepted | CQ-6-01-28-3 | 367227D053F263770F35538386E2AA926C656C71C735506016E9E14940BE9B96 |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/6-01-28/2026-12-07_accepted_367227D0/`; RR draft 2072267 = accepted text; sleep beat reworked 2026-12-07 (author); flow pass FL-2 2026-12-04 |
-| 29 | 6-02-29 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-02-29.md` | draft |  |  |  | plan rev 1 (§Z.7 B5); G-DEV-3 passed; flow pass FL-2 2026-12-04 |
+| 29 | 6-02-29 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-02-29.md` | accepted | CQ-6-02-29-2 | A4F61FA677E347B408E7FAE74EC356620CA001D4F9E4759265D0D621B8A46F00 |  | accepted 2026-12-08 (author, "abgenommen"); snapshot `…/6-02-29/2026-12-08_accepted_A4F61FA6/`; RR draft 2072306 = accepted text; opening reworked 2026-12-07/08 (author); plan rev 1 (§Z.7 B5); G-DEV-3 passed; flow pass FL-2 2026-12-04 |
 | 30 | 6-03-30 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-03-30.md` | draft |  |  |  | plan rev 1 (§Z.7 A2); G-DEV-3 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 31 | 6-04-31 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-04-31.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F5); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
 | 32 | 6-05-32 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-05-32.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
@@ -968,3 +968,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Scope: full chapter (SHA-256 A4F61FA677E347B408E7FAE74EC356620CA001D4F9E4759265D0D621B8A46F00; vs. CQ-6-02-29-1 the author fixed: ""Nobody asked who she was."", ""so that she could see past her."" (l.31), ""…regrew it."" without ""while she went"").
 - Result: **passed, no findings requiring action.** F2 and F3 resolved. F1 partly: ""so that she could see past her"" has no leftover ""the"" and reads correctly from context (the old woman turns her donkey sideways so that she, the loader, can see past her, the old woman), but ""she…her"" can be read both ways for a moment; optional: ""so that the girl could see past her"". Cosmetic: trailing spaces after ""thorn trees. "" (l.29) and ""in the spring. "" (l.57).
 - Not accepted; awaiting author.
+
+### Acceptance `6-02-29` (2026-12-08)
+- Author decision: "abgenommen" (2026-12-08 00:07) after CQ-6-02-29-1 and CQ-6-02-29-2. Accepted SHA-256 A4F61FA677E347B408E7FAE74EC356620CA001D4F9E4759265D0D621B8A46F00 (identical to the QA'd hash of CQ-6-02-29-2).
+- Checkpoint commit `d0f7778`; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/6-02-29/2026-12-08_accepted_A4F61FA6/6-02-29.md` (hash verified). Pre-edit snapshot `2026-12-07_pre-opening_CCC50E80/` kept.
+- RR draft: "Hand And Sky - 29", draft ID 2072306 (fiction 167806), 31 paragraphs, text length 6169 = source; not published. The first upload attempt was interrupted before saving (checked: no duplicate draft exists).
+- Stale: no dependent translations or compiled outputs exist; G-LINE/G-COPY inputs for `6-02-29` changed.
