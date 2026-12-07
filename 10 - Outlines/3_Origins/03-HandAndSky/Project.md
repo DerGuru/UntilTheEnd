@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `5-06-24` (2026-12-04/07); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `5-07-25` (2026-12-04/07); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -61,7 +61,7 @@
 | 22 | 5-04-22 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-04-22.md` | accepted | CQ-5-04-22-3 | F51ADADE3B559970D637352429D6554ED0C88B004860A0E80BF2787E049CAA3B |  | accepted 2026-12-06 (author, "abgenommen"); snapshot `…/5-04-22/2026-12-06_accepted_F51ADADE/`; RR draft 2068284 = accepted text; scene-guide fix SG-1.3 2026-12-04; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 23 | 5-05-23 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-05-23.md` | accepted | CQ-5-05-23-3 | 275103ADA2CA39A4653C3639BCD25C91A951A822AC794A8017695E8AF3DCC5BA |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/5-05-23/2026-12-07_accepted_275103AD/`; RR draft 2071739 = accepted text; kill motivated 2026-12-07 (author); revised 2026-12-04 (G-DEV-1 F2); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 24 | 5-06-24 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-06-24.md` | accepted | CQ-5-06-24-1 | D284E57D71AF35765199BE9AABEB4526FCE81673B1A04736057B262C63AA6501 |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/5-06-24/2026-12-07_accepted_D284E57D/`; RR draft 2072123 = accepted text; dialogue reworked 2026-12-07 (Zhìwēng can die); qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
-| 25 | 5-07-25 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-07-25.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F6); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 25 | 5-07-25 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-07-25.md` | accepted | CQ-5-07-25-1 | E7EF557C90527E43D798ACBFB07A3595D0E09790FB3D4A61720FA870FE09C500 |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/5-07-25/2026-12-07_accepted_E7EF557C/`; RR draft 2072142 = accepted text; kettle beat 2026-12-07 (author); revised 2026-12-04 (G-DEV-1 F6); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 26 | 5-08-26 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-08-26.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
 | 27 | 5-09-27 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-09-27.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 28 | 6-01-28 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-01-28.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
@@ -850,3 +850,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Timeline: nights in the crevasse (2), day 3 pressing, ""that night and the next"" (3, 4), ""On the third night"" (the roar) reads as night 5 or ambiguous; no contradiction found.
 - Strong: ""This, then, she thought.""; ""It was very slow. She had wanted it slow.""; the held drop of water and the flakes; ""His eyes were not still. They were on her.""; ""Hm,"" he said, but did not ask again.
 - Not accepted.
+
+### Acceptance `5-07-25` (2026-12-07)
+- Author decision: "abgenommen" (2026-12-07 22:17) after CQ-5-07-25-1. Accepted SHA-256 E7EF557C90527E43D798ACBFB07A3595D0E09790FB3D4A61720FA870FE09C500. The file differed from the QA'd hash (61B8ED20…) by one trivial edit after the QA: ""tired from multiple days of fighting"" → ""tired from days of fighting"" (QA suggestion F1); no content change, so the QA result carries over. The author kept ""miraculously"" (F2) and ""her fingers clumsily found the shape"" (emphasis on ""clumsily"" is intended: unfamiliar to her).
+- Checkpoint commit `2d07b3e` (message amended before any push); acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/5-07-25/2026-12-07_accepted_E7EF557C/5-07-25.md` (hash verified). Pre-edit snapshot `2026-12-07_pre-fire_5B758853/` kept.
+- RR draft: "Hand And Sky - 25", draft ID 2072142 (fiction 167806), 38 paragraphs, text length 6236 = source; not published.
+- Stale: no dependent translations or compiled outputs exist; G-LINE/G-COPY inputs for `5-07-25` changed.
