@@ -780,3 +780,30 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Checkpoint commit `e1c9ed5`; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/5-04-22/2026-12-06_accepted_F51ADADE/5-04-22.md` (hash verified).
 - RR draft: "Hand And Sky - 22", draft ID 2068284 (fiction 167806), 31 paragraphs, text length 6342 = source; not published.
 - Stale: no dependent translations or compiled outputs exist; G-LINE/G-COPY inputs for `5-04-22` changed.
+
+### Edit `5-05-23` (2026-12-07, author instruction: motivation for the kill)
+- Author: at ""She killed it with one blow to the neck."" she should look at the animal and think about what it would be like to no longer be; otherwise unmotivated.
+- Done: new paragraph before the kill (the runner is the last of its kind and does not know; she tries to think what ""to be here, and then not to be, with nothing left over"" is, cannot get hold of it, ""The runner would know it soon enough. She would not.""), plus the one-line paragraph ""She wanted to see it happen."" before the kill. Checkpoint `fe7265e` (author's uncommitted edits, hash 5A64E2EE…), pre-edit snapshot `40 - WorkingStuff/Revisions/HandAndSky/5-05-23/2026-12-07_pre-motivation_5A64E2EE/5-05-23.md` (hash verified). New SHA-256 1D96248D577FDDC604B8EBDF764BA4301604F683CCFCE01078EA9FD87A45776B. Chapter remains draft; no chapter QA for `5-05-23` yet. Note for QA: the night passage (""She envied it… If anyone knew how a thing like her was finished…"") now builds on this thought; check for redundancy.
+
+### CQ-5-05-23-1 (2026-12-07) — chapter QA `5-05-23`
+- Scope: full chapter read (SHA-256 8D85E7734521ACE5626C5B54F3030FDB54A804FD4FB413D35BA1A75183B942E6; diff to checkpoint `fe7265e`: author's rewrite of my motivation paragraph (""She looked at it and mused. …""), cut ""It was finished, the whole kind of it, with nothing left over."", cut ""She had walked a whole day to make sure it was the last, and she had known before she lifted her hand."" and ""because I made certain first"", ""Morning came with vultures on the rise… toward mountains""), with `4-02-15` l.43 (""You'll grow another. I've had to.""), `4-03-16` (""I don't know""), `5-04-22`, opening of `5-06-24`. Five reader questions.
+- Result: **passed, no blocker; small language points** (review only, no text changes).
+  - Motive now holds: the runner is beautiful and she cannot feel it; she tries to imagine ""to be here, and then not to be at all""; ""She wanted to see it happen."" explains the kill, the bone breaking (""because she wanted to know what was inside""), the three breaths of ""enough"", and the envy at night (earlier the envy came from nowhere). The repeated ""with nothing left over"" is gone from the night passage (only once now). The check that it is the last (a whole day of feeling around the rise) remains in the earlier paragraph.
+  - F1: ""She looked at it and mused. … She kept looking at it for a long time"": ""mused"" is flat and the verb ""looked"" repeats; smallest fix: ""She looked at it for a long time, trying to think what that was.""
+  - F2: ""walked north, toward mountains"" (article dropped): `5-06-24` returns to the same mountain (""She had walked this path before""); ""toward the mountains"" reads right.
+  - F3: trailing space after ""until the flies found it. "" (l.33).
+  - F4 (optional): ""I've killed a great many things since, for less reason. … That one I've kept."" after the cut of ""because I made certain first"": now the reason is the motive paragraph; reads fine; ""for less reason"" works against the new reason (curiosity) better than against the old one.
+  - Taste: ""For three breaths, perhaps, it was enough. The sound of the bone and the smell."" (fragment) is rhythm, fine.
+- Strong: the runner's description (six legs, light as a bird on a branch); the whole day ringing the rise to be sure; ""Then the wind came back over the grass. So did the nothing.""; the link to Zhìwēng (""If anyone knew how a thing like her was finished, it would be him"" / `4-02-15` ""I've had to"") that sends her north to `5-06`.
+- Not accepted.
+
+### CQ-5-05-23-2 (2026-12-07) — chapter QA recheck `5-05-23`
+- Scope: full chapter reread (SHA-256 B924D6F16A00F4335CE5E7C9F1AE2D7BE716C07B873ECF1B22477A5691A38475; vs. CQ-5-05-23-1 the author changed: ""She looked at it and mused."" → ""…and tilted her head."", ""toward mountains"" → ""back to the mountains"", trailing space after ""found it."" removed). Context as in CQ-5-05-23-1 (`4-02-15` ""I've had to"", `5-06-24` opening).
+- Result: **passed, no findings requiring action** (review only, no text changes). F1 resolved differently (gesture instead of ""mused""), F2 (""back to the mountains"") and F3 resolved. The motive chain holds (beautiful, not felt → imagines not-being → ""She wanted to see it happen."" → kill → bone → three breaths → nothing returns → envy → Zhìwēng).
+- Remaining (taste): ""She looked at it and tilted her head. … She kept looking at it for a long time"" repeats ""looked/looking"" within three sentences; the head-tilt reads as animal-like curiosity and fits the runner mirroring her.
+- Not accepted.
+
+### CQ-5-05-23-3 (2026-12-07) — chapter QA recheck `5-05-23`
+- Scope: full chapter reread (SHA-256 275103ADA2CA39A4653C3639BCD25C91A951A822AC794A8017695E8AF3DCC5BA; only change vs. CQ-5-05-23-2: ""She looked at it and tilted her head."" → ""She tilted her head."").
+- Result: **passed, no findings.** The repetition of ""looked/looking"" noted in CQ-5-05-23-2 is gone (""kept looking at it"" now continues the look from ""It was beautiful"").
+- Not accepted; awaiting author.
