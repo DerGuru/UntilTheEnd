@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `5-08-26` (2026-12-04/07); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `5-09-27` (2026-12-04/07); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -63,7 +63,7 @@
 | 24 | 5-06-24 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-06-24.md` | accepted | CQ-5-06-24-1 | D284E57D71AF35765199BE9AABEB4526FCE81673B1A04736057B262C63AA6501 |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/5-06-24/2026-12-07_accepted_D284E57D/`; RR draft 2072123 = accepted text; dialogue reworked 2026-12-07 (Zhìwēng can die); qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 25 | 5-07-25 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-07-25.md` | accepted | CQ-5-07-25-1 | E7EF557C90527E43D798ACBFB07A3595D0E09790FB3D4A61720FA870FE09C500 |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/5-07-25/2026-12-07_accepted_E7EF557C/`; RR draft 2072142 = accepted text; kettle beat 2026-12-07 (author); revised 2026-12-04 (G-DEV-1 F6); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 26 | 5-08-26 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-08-26.md` | accepted | CQ-5-08-26-2 | 973BC40EFEEA79C4B0ADE098FF428A0B0B861C22546A76A5E05541769217FA8C |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/5-08-26/2026-12-07_accepted_973BC40E/`; RR draft 2072211 = accepted text; reworked 2026-12-07 (stick, aside scene, marks, frame; author); flow pass FL-2 2026-12-04 |
-| 27 | 5-09-27 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-09-27.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
+| 27 | 5-09-27 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-09-27.md` | accepted | CQ-5-09-27-1 | E3F9899D37F15A2CA3056CC608069F09145486C7847F1D5657F936535850870A |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/5-09-27/2026-12-07_accepted_E3F9899D/`; RR draft 2072222 = accepted text; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 28 | 6-01-28 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-01-28.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
 | 29 | 6-02-29 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-02-29.md` | draft |  |  |  | plan rev 1 (§Z.7 B5); G-DEV-3 passed; flow pass FL-2 2026-12-04 |
 | 30 | 6-03-30 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-03-30.md` | draft |  |  |  | plan rev 1 (§Z.7 A2); G-DEV-3 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
@@ -899,3 +899,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
   - Continuity: ring 500 paces here vs 200 paces in `5-05` (smaller, earlier ascent; no conflict); ""followed the talk east all summer"" matches `5-08` (early summer departure east); `6-01` opens ""After the charcoal valley she went south"".
 - Strong: ""like a fire built in a hurry with green wood""; the white stag the burners leave offerings for and he eats its heart; ""He was polite, and he paid in meat.""; the ring creeping hour by hour; ""the last birds left the trees all at once and went north in a long black scarf""; ""He did not look down.""; ""Nobody looked up at her rock.""
 - Not accepted.
+
+### Acceptance `5-09-27` (2026-12-07)
+- Author decision: "abgenommen" (2026-12-07 23:08) after CQ-5-09-27-1. Accepted SHA-256 E3F9899D37F15A2CA3056CC608069F09145486C7847F1D5657F936535850870A. The file differed from the QA'd hash (7EC9DDFF…) by one trivial edit after the QA: ""He killed the stag right the first day"" → ""right on the first day"" (QA finding F1); no content change, so the QA result carries over.
+- Checkpoint commit `9d1e423`; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/5-09-27/2026-12-07_accepted_E3F9899D/5-09-27.md` (hash verified).
+- RR draft: "Hand And Sky - 27", draft ID 2072222 (fiction 167806), 21 paragraphs, text length 4860 = source; not published.
+- Stale: no dependent translations or compiled outputs exist; G-LINE/G-COPY inputs for `5-09-27` changed.
