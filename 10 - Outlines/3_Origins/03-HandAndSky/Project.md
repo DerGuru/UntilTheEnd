@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `5-09-27` (2026-12-04/07); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `6-01-28` (2026-12-04/07); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -64,7 +64,7 @@
 | 25 | 5-07-25 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-07-25.md` | accepted | CQ-5-07-25-1 | E7EF557C90527E43D798ACBFB07A3595D0E09790FB3D4A61720FA870FE09C500 |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/5-07-25/2026-12-07_accepted_E7EF557C/`; RR draft 2072142 = accepted text; kettle beat 2026-12-07 (author); revised 2026-12-04 (G-DEV-1 F6); prior version in Revisions; G-DEV-2 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 26 | 5-08-26 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-08-26.md` | accepted | CQ-5-08-26-2 | 973BC40EFEEA79C4B0ADE098FF428A0B0B861C22546A76A5E05541769217FA8C |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/5-08-26/2026-12-07_accepted_973BC40E/`; RR draft 2072211 = accepted text; reworked 2026-12-07 (stick, aside scene, marks, frame; author); flow pass FL-2 2026-12-04 |
 | 27 | 5-09-27 | `20 - Chapters/03 - Origins/03 - Hand and Sky/5-09-27.md` | accepted | CQ-5-09-27-1 | E3F9899D37F15A2CA3056CC608069F09145486C7847F1D5657F936535850870A |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/5-09-27/2026-12-07_accepted_E3F9899D/`; RR draft 2072222 = accepted text; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
-| 28 | 6-01-28 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-01-28.md` | draft |  |  |  | flow pass FL-2 2026-12-04 |
+| 28 | 6-01-28 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-01-28.md` | accepted | CQ-6-01-28-3 | 367227D053F263770F35538386E2AA926C656C71C735506016E9E14940BE9B96 |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/6-01-28/2026-12-07_accepted_367227D0/`; RR draft 2072267 = accepted text; sleep beat reworked 2026-12-07 (author); flow pass FL-2 2026-12-04 |
 | 29 | 6-02-29 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-02-29.md` | draft |  |  |  | plan rev 1 (§Z.7 B5); G-DEV-3 passed; flow pass FL-2 2026-12-04 |
 | 30 | 6-03-30 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-03-30.md` | draft |  |  |  | plan rev 1 (§Z.7 A2); G-DEV-3 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 31 | 6-04-31 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-04-31.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F5); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
@@ -939,3 +939,10 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Author decision on CQ-6-01-28-2 F1: whether it happened before does not matter; it is the first time on the page (no clause added).
 - Result: **one small error left.** ""That night that the old woman fell asleep on her donkey."" has a leftover ""that"" and no main verb (fragment); ""That night the old woman fell asleep on her donkey."" fixes it. A trailing space remains at the end of that line. Everything else as in CQ-6-01-28-2 (resolved; ""the woman walking beside her donkey"" stays by the author).
 - Not accepted.
+
+### Acceptance `6-01-28` (2026-12-07)
+- Author decision: "abgenommen" (2026-12-07 23:36) after CQ-6-01-28-1…-3. Accepted SHA-256 367227D053F263770F35538386E2AA926C656C71C735506016E9E14940BE9B96. The file differed from the QA'd hash (DAFA4611…) by the author's edits after CQ-6-01-28-3: ""That night that the old woman…"" → ""That night the old woman fell asleep on her donkey."" (the QA finding) and l.9 ""For the first weeks the old woman paid her no attention, until one night on the steppe she found her awake by the dead fire"" (replaces ""paid the loader no attention""); no content change beyond the QA's points. A trailing space after ""on her donkey."" remains in the file (not visible on RR) for G-COPY.
+- Checkpoint commit `6db6cb8`; acceptance snapshot `40 - WorkingStuff/Revisions/HandAndSky/6-01-28/2026-12-07_accepted_367227D0/6-01-28.md` (hash verified). Pre-edit snapshot `2026-12-07_pre-sleep_5959A3D3/` kept.
+- RR draft: "Hand And Sky - 28", draft ID 2072267 (fiction 167806), 32 paragraphs, text length 5368 = source; not published.
+- Open (not for this chapter): the boy in the caravan list stays (needed for `6-02-29`).
+- Stale: no dependent translations or compiled outputs exist; G-LINE/G-COPY inputs for `6-01-28` changed.
