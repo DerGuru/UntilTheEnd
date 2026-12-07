@@ -923,3 +923,19 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
   - Timeline: fortnight in the sand (this chapter) → storm on the twentieth day (`6-02`): consistent.
 - Strong: ""Nobody looks at nothing that hard.""; the cord of knots (a well, a turn, a place to rest); ""You've got eyes like a hawk and you'd walk into the sea looking for the mountains.""/""Badly.""; ""Four fingers.""; ""Hm, she said. Then she went back to sleep.""
 - Not accepted.
+- Follow-up CQ-6-01-28-1 (2026-12-07 23:34): author confirmed finding 4 (geography): "she found the Nail, the Bow, and the Sisters low in the east where they ought to be" → "she found the Nail low in the north and the Bow and the Sisters coming up in the east, where they ought to be." (checkpoint `7c3d251`, incl. the author's edit "She thought about waking the old woman."). Findings 1 and 2 resolved by the author; 3 ("pondered" typo state, "first time") and the trailing space still to check. New SHA-256 A3ADCCA369579E16245E9D74358A2B92641D12C2137B25B3A938327DE0832E12. Not accepted.
+
+### CQ-6-01-28-2 (2026-12-07) — chapter QA recheck `6-01-28`
+- Scope: full chapter (SHA-256 A3ADCCA369579E16245E9D74358A2B92641D12C2137B25B3A938327DE0832E12; since CQ-6-01-28-1 the author/I changed: ""She thought about waking the old woman. Instead she walked at the front."", the Nail geography (my edit, confirmed by the author), the ending ""then at the woman walking beside her donkey"" (was ""the loader""); typos of the intermediate ""pondered, whether to waker her"" are gone).
+- Result: **passed, two small points** (review only, no text changes).
+  - F1 (author's wish not on the page): the old woman's bad day-sleep is there (""could not sleep in the heat. She lay under her awning, turning over and over""), but that it is the first time is not stated (my clause was cut, ""In all the years… never happened"" removed); without it a reader may take it for an ordinary restless day. A clause (""…turning over and over, which had never happened to her before"") would restore it.
+  - F2: ""So it happened that night that the old woman fell asleep on her donkey. "" is clumsy and ends with a trailing space; ""That night she fell asleep on her donkey."" is plain and sets the next paragraph.
+  - Minor: ""then at the woman walking beside her donkey"" is understandable (old woman's view, ""her donkey"") but ""the woman"" next to ""The old woman"" in the same sentence is slightly blunt; ""the girl"" (echo of ""Good girl"") would carry the old woman's view; the author's choice.
+  - Resolved: F1/F2/F4 of CQ-6-01-28-1 (contradiction ""usually woke her"", pronouns, Nail in the north vs east). Open earlier question (the boy in the caravan list, needed for `6-02-29`) unchanged.
+- Not accepted.
+
+### CQ-6-01-28-3 (2026-12-07) — chapter QA recheck `6-01-28`
+- Scope: full chapter (SHA-256 DAFA4611EBAE247E355D6B1BE371E387A54727DB74A43C569809301D45ED7386; only change vs. CQ-6-01-28-2: ""So it happened that night that the old woman fell asleep on her donkey."" → ""That night that the old woman fell asleep on her donkey."").
+- Author decision on CQ-6-01-28-2 F1: whether it happened before does not matter; it is the first time on the page (no clause added).
+- Result: **one small error left.** ""That night that the old woman fell asleep on her donkey."" has a leftover ""that"" and no main verb (fragment); ""That night the old woman fell asleep on her donkey."" fixes it. A trailing space remains at the end of that line. Everything else as in CQ-6-01-28-2 (resolved; ""the woman walking beside her donkey"" stays by the author).
+- Not accepted.
