@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `6-03-30` (2026-12-04/08); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `6-04-31` (2026-12-04/08); all other chapters draft.
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -67,7 +67,7 @@
 | 28 | 6-01-28 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-01-28.md` | accepted | CQ-6-01-28-3 | 367227D053F263770F35538386E2AA926C656C71C735506016E9E14940BE9B96 |  | accepted 2026-12-07 (author, "abgenommen"); snapshot `…/6-01-28/2026-12-07_accepted_367227D0/`; RR draft 2072267 = accepted text; sleep beat reworked 2026-12-07 (author); flow pass FL-2 2026-12-04 |
 | 29 | 6-02-29 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-02-29.md` | accepted | CQ-6-02-29-2 | A4F61FA677E347B408E7FAE74EC356620CA001D4F9E4759265D0D621B8A46F00 |  | accepted 2026-12-08 (author, "abgenommen"); snapshot `…/6-02-29/2026-12-08_accepted_A4F61FA6/`; RR draft 2072306 = accepted text; opening reworked 2026-12-07/08 (author); plan rev 1 (§Z.7 B5); G-DEV-3 passed; flow pass FL-2 2026-12-04 |
 | 30 | 6-03-30 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-03-30.md` | accepted | CQ-6-03-30-1 | BC38E1C1E6B47C6DCB60683999D4D72CFD278F65A19A178ECE54207C0BE4F537 |  | accepted 2026-12-08 (author, "abgenommen"), re-accepted 2026-12-08 after the timeline edit (evening departure, return to the village); snapshots `…/6-03-30/2026-12-08_accepted_1D7BECCF/` (first) and `…/6-03-30/2026-12-08_accepted2_BC38E1C1/` (current); RR draft 2075216 = current text; frame (Xu Ran's core, herder, no-time clause) reworked 2026-12-08 (author); plan rev 1 (§Z.7 A2); G-DEV-3 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
-| 31 | 6-04-31 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-04-31.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F5); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
+| 31 | 6-04-31 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-04-31.md` | accepted | CQ-6-03-31-3 | 8D7DDF71EAAF4899A7987AF7BA49F0791BE173008F774DFC3D00D90DB4119A20 |  | accepted 2026-12-08 (author, "abgenommen"); snapshot `…/6-04-31/2026-12-08_accepted_8D7DDF71/`; RR draft 2075294; opening reworked 2026-12-08 (arrival at the well, hum first; night march / day sleep), name scene and ninth-night trigger by the author; revised 2026-12-04 (G-DEV-1 F5); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04 |
 | 32 | 6-05-32 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-05-32.md` | draft |  |  |  | qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 33 | 6-06-33 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-06-33.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F3); prior version in Revisions; plan rev 1 (§Z.7 A1); G-DEV-3 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 34 | 6-07-34 | `20 - Chapters/03 - Origins/03 - Hand and Sky/6-07-34.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F1, F8); prior version in Revisions; plan rev 1 (§Z.7 A1); G-DEV-3 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
@@ -1017,3 +1017,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 
 ### CQ-6-03-31-3 (2026-12-08) — chapter QA `6-04-31` (second recheck)
 - SHA-256 E33D2EC3B145EDC30F6E010B2F55FAF4B211F4841D521DEB13910B9B7C7620CD. Review-only. The author tightened the name scene (no "haywire", no repetition, no "Becoming a new woman?"; "calm or rather still" now carries the meaning of Jìng). CQ-6-03-31-2 point (a) resolved. Still open and minor: (b) two "and" in the arrival sentence, (c) "the whole day" vs day sleep, (d) optional village/herder. No blocker; not accepted.
+
+### Acceptance `6-04-31` (2026-12-08)
+- Author decision: "abgenommen" (2026-12-08 22:42) after CQ-6-03-31-1/-2/-3 and the author's decisions (name scene tightened; open point (b) two "and" stays; (c) "for seven nights" done by the author; (d) not needed). Accepted SHA-256 8D7DDF71EAAF4899A7987AF7BA49F0791BE173008F774DFC3D00D90DB4119A20 (QA'd text E33D2EC3… plus one changed phrase in the ninth-night paragraph).
+- Checkpoint commit `ebed2a6`; snapshot `40 - WorkingStuff/Revisions/HandAndSky/6-04-31/2026-12-08_accepted_8D7DDF71/6-04-31.md` (hash verified).
+- RR draft: "Hand And Sky - 31", draft ID 2075294 (fiction 167806), 48 paragraphs, 6308 characters = source; not published; exactly one draft "31".
+- Stale: no dependent translations or compiled outputs; G-LINE/G-COPY inputs for `6-04-31` changed.
