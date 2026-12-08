@@ -114,7 +114,7 @@ Ein Kletterer vor dem Durchbruch, nah an der Karawanenroute. Diesmal greift sie 
 **6.6 Der Krater** (neu, PT2).
 - Der Schüler bricht durch. Sie stoppt ihn. Die Kraft gräbt eine Schüssel in den Berg, Lava, sie mittendrin. *„I had been in it. My body should have ended there."* (`4-5-02-34`). Hänger.
 - Er stirbt. Später: der Kratersee, vierhundert Jahre bis er voll ist, Tempel, Pilger. *„None of them knew they were praying on a grave."*
-- *„The stopping was what broke me, not the climbing."* (`1-3-05-21`). Nach dem Krater fällt Jìng weg; die Erzählung sagt wieder „she". Die Erzählerin erinnert Jìng. Seinen Namen hat sie vergessen und sagt das Xu Ran auch.
+- ~~*„The stopping was what broke me, not the climbing."* (`1-3-05-21`)~~ **Entfallen (Autor, 2026-12-08: „Das fühlte sich falsch an."):** steht nicht in `6-07-34`; der Kanonsatz bleibt in UTE (`1-3-05-21`), B3 nimmt ihn nicht vorweg. Nach dem Krater fällt Jìng weg; die Erzählung sagt wieder „she". Die Erzählerin erinnert Jìng. Seinen Namen hat sie vergessen und sagt das Xu Ran auch. Rahmen-Anker: Yun *„A lake fills the bowl now."* / Xu Ran *„The lake. With the temples."* (er kennt ihn aus 7-02).
 
 #### P7 — RESOLUTION: „Der Beobachter auf dem Hügel" (~8.500–8.000 vE)
 
