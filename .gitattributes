@@ -1,0 +1,2 @@
+# Generated Claude Code wrappers are compared byte-for-byte with the generator output (LF).
+.claude/** text eol=lf
