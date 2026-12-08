@@ -12,10 +12,29 @@ XianXia / cultivation fantasy series about an immortal woman who only wants to d
 
 New customizations may only become visible after starting a new chat.
 
+## Using Claude Code
+
+Start Claude Code in the repository root. [CLAUDE.md](CLAUDE.md) imports the shared project and Core instructions; the canonical rules, skills, and roles remain in [.github/](.github/). No separate book configuration is maintained for Claude.
+
+- [.claude/skills/](.claude/skills/) exposes the same 19 skills as `/name`, including the five manual-only workflows.
+- [.claude/agents/](.claude/agents/) exposes the four editorial/reader roles with mapped Claude tools and the source role's skill preloads.
+- Nested entry points in [planning](<10 - Outlines/CLAUDE.md>) and [manuscript](<20 - Chapters/CLAUDE.md>) explain which UTE canon files to load for the target paths. They contain no `@` imports on purpose, so a delegated Beta Reader cannot pick up canon through them.
+- The Beta Reader requires Claude Code **2.1.271+** for `omitClaudeMd` and must run as a delegated subagent, not via `--agent`. This omits initial project instructions, not all possible later context; a contaminated read must be stopped and reported.
+
+The wrappers are generated, so Python is needed only to regenerate or test them. After changing source frontmatter or adding a skill/role, run (Python 3.10+, standard library only):
+
+```powershell
+python .claude\sync-from-github.py
+python -B -m unittest discover -s .claude -p "test_*.py"
+```
+
+Edit the sources in `.github/`, not the generated wrappers. Remove obsolete wrappers explicitly after renaming or deleting sources; the [generator](.claude/sync-from-github.py) does not delete files. For a runtime smoke check, start a fresh Claude session, confirm the imported files with `/context`, check the skills in the `/` menu, and verify the four roles with `/agents`.
+
 ## Orientation
 | Location | Purpose |
 |---|---|
 | [Project instructions](.github/copilot-instructions.md) | Active project, roles, binding way of working |
+| [Claude Code entry point](CLAUDE.md) · [.claude/](.claude/) | Imports and generated adapters for the same shared instructions |
 | [Core rules](.github/instructions/Core/) | General writing rules and prose craft |
 | [Story canon](.github/instructions/Story/) · [Characters](.github/instructions/Characters/) | UTE premise, world mechanics, series outline, Origins, style DNA, character models |
 | [Project workflow](.github/skills/project-start/workflow.md) | Status, version evidence, approval, and check timing |
