@@ -1023,3 +1023,8 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Checkpoint commit `ebed2a6`; snapshot `40 - WorkingStuff/Revisions/HandAndSky/6-04-31/2026-12-08_accepted_8D7DDF71/6-04-31.md` (hash verified).
 - RR draft: "Hand And Sky - 31", draft ID 2075294 (fiction 167806), 48 paragraphs, 6308 characters = source; not published; exactly one draft "31".
 - Stale: no dependent translations or compiled outputs; G-LINE/G-COPY inputs for `6-04-31` changed.
+
+### CQ-6-05-32-1 (2026-12-08) — chapter QA `6-05-32`
+- Scope: `6-05-32` in full; connections read: `6-01-28` (cord, Nail, four fingers, squint), `6-02-29`, `6-03-30`, `6-04-31`, `6-06-33`/`6-07-34` (seventeen, goat field, cord). SHA-256 71D7F15B174842310A6F0FC5E30F28F24BC5EDB79331D55CDE83275F314340B1 (author-edited version; the narrator's cord-in-the-river frame was cut by the author, no later chapter refers to it). Review-only.
+- Result: no blocker; strong chapter (the seventeen emerge from the boy counting on his fingers, the cord and the Nail pay off, the ending lands). Open: (1) "But must be more." has no subject (rule 49; probably "But there must be more."); (2) "almost two handfuls … doubled" gives about 18, but the boy counts seventeen ("nearly doubled"); (3) her purpose is no longer stated since "She needed the opposite." was cut: why she turns the forms around (stopping without pushing down, after the holy man and the herder) is only inferable; (4) optional: "She noticed that she did not" (cry) was cut, the numbness signal is now only the flat "She did not cry."
+- Not accepted; author decisions pending.
