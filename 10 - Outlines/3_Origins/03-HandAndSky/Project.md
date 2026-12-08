@@ -1047,3 +1047,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Checkpoint commit `6ff4108`; snapshot `40 - WorkingStuff/Revisions/HandAndSky/6-06-33/2026-12-08_accepted_8D8E6E6E/6-06-33.md` (hash verified).
 - RR draft: "Hand And Sky - 33", draft ID 2075393 (fiction 167806), 36 paragraphs, 4782 characters = source; not published; exactly one draft "33".
 - Stale: `6-07-34` and `7-04-38` (adjusted in plan rev 3, QA pending); no translations or compiled outputs exist.
+
+### CQ-6-07-34-1 (2026-12-08) — chapter QA `6-07-34` (after plan revision 3)
+- Scope: `6-07-34` in full; connections: `6-05-32` (seventeen, goat field), `6-06-33` (decision, "Then I'll decide"), `6-03-30` (holy man), `7-02-36` (lake with temples). SHA-256 7436EED961C5B3E22F1556AAEAADBA943FD19FE02568564D2FFCA7048922EA30 (author-edited version). Review-only.
+- Result: no blocker. Strong chapter: the growth now reads as twenty years of rings she did not look at (A1 dropped, plan rev 3), the village sum (a hundred hums, not over the ridge by sunrise) contrasts with her own sum in the river bend, "She did not choose it, and she had not come up the mountain to die." fits `6-06-33`, the Hänger and the shell are clear, the name falls away.
+- Open: (1) the frame end starts cold: Xu Ran's "The lake. With the temples." has no antecedent in this chapter (the crater becoming a lake is only told in `7-02-36`), so the reader cannot place it; one line of Yun before it (e.g. that a lake fills the bowl now) would anchor it; (2) the plan anchor "The stopping was what broke me. Not the climbing." (§Z 6.6, canon echo `1-3-05-21`) is no longer anywhere in the book; if the cut is intentional, update the plan row; (3) optional: after `6-06-33` ("Then I'll decide") her decision on the summit is shown only by action; (4) optional: "as a tide comes in" is a sea image for a mountain-and-desert narrator.
+- Not accepted; author decisions pending.
