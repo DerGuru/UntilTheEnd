@@ -1059,3 +1059,9 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Checkpoint commit `58b6e84`; snapshot `40 - WorkingStuff/Revisions/HandAndSky/6-07-34/2026-12-08_accepted_CFF45DAC/6-07-34.md` (hash verified).
 - RR draft: "Hand And Sky - 34", draft ID 2075432 (fiction 167806), 60 paragraphs, 8046 characters = source; not published; exactly one draft "34".
 - Stale: `7-04-38` (adjusted in plan rev 3, QA pending); no translations or compiled outputs exist.
+
+### CQ-7-01-35-1 (2026-12-08) — chapter QA `7-01-35`
+- Scope: `7-01-35` in full; connections: `6-06-33` ("I'm done going after them" / "One I know"), `6-07-34` (village, wake them), outline §Z 7.1. SHA-256 0C05EFEDAFDF4A04643A8820F2EC203FF1DC8559F02EDFD46BCA7962AF4E96E0 (author-edited version). Review-only.
+- Result: no hard blocker; strong chapter. The wrist-hold pays off `6-06-33`, the market/children game carry the stakes, the narrator slip ("Don't write that down. No. Write it down.") lands, the turmeric ending image works.
+- Open: (1) broken sentence: "to know how long it had." lacks its object (writing rule 49; probably "how long it had left"); (2) the reason she does not stop it or at least warn the city is only inferable (list of past costs, last item the summit): `6-07-34` explicitly rejects waking the village (not over the ridge by sunrise), here the obvious option of shouting the city awake is not addressed, and the scale (20–30 thousand) makes the reader ask why this one is different from the village she saved in `6-07-34`; one sentence for the evacuation option and one making the cause legible (fear after the summit, or the vow of `6-06-33`) would close it; (3) minor geography: "The sun went down behind her" while she faces north from a hill north of the city (sun sets to the left/right, not behind).
+- Not accepted; author decisions pending.
