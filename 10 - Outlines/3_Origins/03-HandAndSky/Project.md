@@ -6,7 +6,7 @@
 - Plan revision: 4 (2026-12-09: `7-02-36`/`7-03-37` talk, fail, leave in three days instead of three years of watching; before: rev 3 = 2026-12-08: `6-06-33` conversation with Zhìwēng instead of a death attempt, A1 dropped, cave chain removed; before: rev 2 = 2026-12-04 siege logic in §3.7, rev 1 = outline §Z.7, additions A1–A3, B1–B5)
 - Style revision: 0
 - Last updated: 2026-12-04
-- Next action: finish G-LINE (voice, dialogue, clarity) on the FL-2 versions; G-DEV reconfirmed (G-DEV-4); then G-COPY.
+- Next action (2026-12-09): all 38 chapters accepted and uploaded as RR drafts. Chapters changed by plan revisions 3 and 4 (`6-06-33`, `6-07-34`, `7-01-35`, `7-02-36`, `7-03-37`, `7-04-38`) and the late edits make the earlier G-DEV/G-LINE results stale: rerun G-DEV (book-level development gate) on the accepted versions, then G-LINE (voice, dialogue, clarity), G-COPY (collect trailing spaces and minor points from CQ entries), G-PROOF, and the Beta Reader gate.
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
