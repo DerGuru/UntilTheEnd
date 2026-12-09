@@ -10,7 +10,7 @@
 - Then: section reviews (G-SEC) can be recorded from G-DEV-2 if the author wants them separately; otherwise G-DEV-2 covers the developmental criteria book-wide.
 - Blockers / decisions needed:
   - Chapter order and main paths not yet confirmed by the author (manifest was taken from the outline §5 and the files present; G-DEV-1/-2 read in this order).
-  - Chapter-level QA and author acceptance recorded for `1-01-01` … `7-03-37` (2026-12-04/09); all other chapters draft.
+  - Chapter-level QA and author acceptance recorded for `1-01-01` … `7-04-38` (2026-12-04/09); all chapters accepted (38 of 38).
   - Style profile for this book not calibrated (see *Paths*).
 - Decision 2026-12-04 (author: "Setze alle Punkte um"): Core rule 40 applies to this book; no `---` before frame passages (G-DEV-1 F8).
 - Decision 2026-12-04 (author: "für dieses Projekt gilt, wenn ich ein Kapitel abgenommen habe, kommt es auch als Draft auf RR"): every author acceptance includes uploading the accepted text as a Royal Road **draft** (fiction 167806, title `Hand And Sky - NN` with plain hyphen per `20 - Chapters/readme.md`), verified paragraph by paragraph against the accepted file and recorded with its draft ID. Never publish. A later change to an accepted chapter also requires updating its RR draft.
@@ -74,7 +74,7 @@
 | 35 | 7-01-35 | `20 - Chapters/03 - Origins/03 - Hand and Sky/7-01-35.md` | accepted | CQ-7-01-35-1 | 0C05EFEDAFDF4A04643A8820F2EC203FF1DC8559F02EDFD46BCA7962AF4E96E0 |  | accepted 2026-12-09 (author, "abgenommen"); snapshot `…/7-01-35/2026-12-09_accepted_0C05EFED/`; RR draft 2075456; qi terminology 2026-12-04; flow pass FL-2 2026-12-04 |
 | 36 | 7-02-36 | `20 - Chapters/03 - Origins/03 - Hand and Sky/7-02-36.md` | accepted | CQ-7-02-36-1 | 0CC931083B34EDE8A4B0CFFAAD79BA023AFFA517A008EC3EA8101BE936B7A041 |  | accepted 2026-12-09 (author, "abgenommen"); re-accepted 2026-12-09 after the author removed "East," from "Then go farther. Over the pass."; snapshots `…/7-02-36/2026-12-09_accepted_7B1FE189/` (first) and `…/7-02-36/2026-12-09_accepted2_0CC93108/` (current); RR draft 2075550 = current text; plan rev 4 (talk, fail, leave); plan rev 1 (§Z.7 A3, B3, B4); G-DEV-3 passed; qi terminology 2026-12-04; flow pass FL-2 2026-12-04; G-DEV stale (plan rev 4) |
 | 37 | 7-03-37 | `20 - Chapters/03 - Origins/03 - Hand and Sky/7-03-37.md` | accepted | CQ-7-03-37-2 | BCAA10A28FB37391A7D342D0B97CCF59144C3E6A3A6CFF3EFB99E7844BE9023D |  | accepted 2026-12-09 (author, "abgenommen"); snapshot `…/7-03-37/2026-12-09_accepted_BCAA10A2/`; RR draft 2075608; plan rev 4 (wave at her edge, child, no closing comment); scene-guide fix SG-1.1 2026-12-04; qi terminology 2026-12-04; flow pass FL-2 2026-12-04; G-DEV stale (plan rev 4) |
-| 38 | 7-04-38 | `20 - Chapters/03 - Origins/03 - Hand and Sky/7-04-38.md` | draft |  |  |  | revised 2026-12-04 (G-DEV-1 F8); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04; plan rev 3 (2026-12-08): rewritten per idea pass, QA pending; G-DEV-3 stale |
+| 38 | 7-04-38 | `20 - Chapters/03 - Origins/03 - Hand and Sky/7-04-38.md` | accepted | CQ-7-04-38-1 | 68B9950D71930312A8562883A2BE1555C4DBE3F22586991DDE79210762788AF0 |  | accepted 2026-12-09 (author, "abgenommen"); snapshot `…/7-04-38/2026-12-09_accepted_68B9950D/`; RR draft 2075628; plan rev 3 (same cave, no weather echo), rule of the survivors now "twenty li"; revised 2026-12-04 (G-DEV-1 F8); prior version in Revisions; G-DEV-2 passed; flow pass FL-2 2026-12-04; plan rev 3 (2026-12-08): rewritten per idea pass, QA pending; G-DEV-3 stale |
 
 ## Revision candidates
 | Chapter ID | Candidate file | Based on main SHA-256 | Candidate SHA-256 | Check ID | Decision / snapshot / checkpoint commit |
@@ -1102,3 +1102,14 @@ All other chapters: hashes as in the G-DEV-2 table. Plan input: `03-HandAndSky.m
 - Checkpoint commit `440f3d4`; snapshot `40 - WorkingStuff/Revisions/HandAndSky/7-03-37/2026-12-09_accepted_BCAA10A2/7-03-37.md` (hash verified).
 - RR draft: "Hand And Sky - 37", draft ID 2075608 (fiction 167806), 16 paragraphs, 3458 characters = source; not published; exactly one draft "37".
 - Stale: `7-04-38` (QA pending); no translations or compiled outputs exist.
+
+### CQ-7-04-38-1 (2026-12-09) — chapter QA `7-04-38` (after plan revisions 3 and 4)
+- Scope: `7-04-38` in full; connections: `7-03-37` (library, child), `7-02-36` ("More than twenty"), `6-06-33` (cave, doorstep, "slippery"), `6-07-34`. Review-only on the author's acceptance request. SHA-256 before the fix F13D8E7E48B23C7BDC4492DF55369DEA2D6835E5391EA78F954EEF3AADCB89A4.
+- Result: no blocker. The teacher with the scarred palm is the child of `7-03-37` grown up (the rod in the niche, the burned paper), the survivors' rules ("twenty li", "every spark is written down") answer the wave, the cave scene follows plan rev 3 (same cave, "Still damp" / "It always is"), the frame closes with the Nail measuring.
+- One finding: the survivors' rule was changed to "twenty li" but "He got the ninety wrong" remained, with no referent; asked the author, who fixed it himself before acceptance (now "He did and she made him say it again and again until he did not have to think about it.").
+
+### Acceptance `7-04-38` (2026-12-09)
+- Author decision: "abgenommen" (2026-12-09 01:09) on the current file after CQ-7-04-38-1 and the author's own fix of the "ninety" slip. Accepted SHA-256 68B9950D71930312A8562883A2BE1555C4DBE3F22586991DDE79210762788AF0.
+- Checkpoint commit `f8f1cbb`; snapshot `40 - WorkingStuff/Revisions/HandAndSky/7-04-38/2026-12-09_accepted_68B9950D/7-04-38.md` (hash verified).
+- RR draft: "Hand And Sky - 38", draft ID 2075628 (fiction 167806), 45 paragraphs, 5769 characters = source; not published; exactly one draft "38".
+- Status: all 38 chapters of the manifest are accepted. Next: section/book review gates (G-SEC, G-LINE, G-COPY, G-PROOF, Beta Reader) as recorded above; open optional points ("It always is." refrain, trailing spaces, CQ minor points) stay for those gates.
